@@ -1,0 +1,374 @@
+{
+  "date": "2026-11-26",
+  "n_fetched": 136,
+  "papers": [
+    {
+      "id": "2611.34235",
+      "title": "Ancilla-Assisted Accelerated Readout of Transmon Qubits",
+      "authors": [
+        "Christopher Corlett",
+        "Noah Linden",
+        "Paul Skrzypczyk"
+      ],
+      "abstract": "We present a scheme for accelerating dispersive readout of superconducting transmon qubits. Dispersive readout works by weakly coupling the target transmon to a resonator, such that the resonator experiences a state-dependent frequency shift, which can then be read out. Our scheme introduces an ancillary transmon coupled to the same resonator. By appropriately correlating its state with that of the target transmon (using a fast CNOT gate), we show that the resonator frequency shift is approximately doubled, halving the required measurement duration to maintain the same quality. We present analytical results within the dispersive approximation, before employing and extending the recently introduced technique of branch analysis to account for ionization and other nonlinearities. Using this, and taking into account realistic noise and gate times, we show that our scheme allows measurement durations smaller by a factor of approximately 0.6, demonstrating that it offers a viable route for accelerating measurements of transmon qubits.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-11-25",
+      "score": 0.94066434164246,
+      "similar_to": [
+        {
+          "title": "Enhancing Dispersive Readout of Superconducting Qubits Through Dynamic Control of the Dispersive Shift: Experiment and Theory",
+          "id": "2307.07765",
+          "similarity": 0.9088228940963745
+        },
+        {
+          "title": "Fast, high-fidelity transmon readout with intrinsic Purcell protection via nonperturbative cross-Kerr coupling",
+          "id": "2601.04975",
+          "similarity": 0.9008916616439819
+        }
+      ],
+      "summary": {
+        "summary": "We present a scheme for accelerating dispersive readout of superconducting transmon qubits. Dispersive readout works by weakly coupling the target transmon to a resonator, such that the resonator experiences a state-dependent frequency shift, which can then be read out.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.33854",
+      "title": "Reproducible distributions of energy-relaxation times in superconducting qubits from broadband SWAP spectroscopy",
+      "authors": [
+        "Joaquin Minguzzi",
+        "John Clai Owens",
+        "Maximilien F. Debbas",
+        "Ana Valdés-Curiel",
+        "Ming-Han Chou",
+        "Haifeng Qiao",
+        "Shahriar Aghaeimeibodi",
+        "Oskar Painter",
+        "Matthew H. Matheny",
+        "Loren J. Swenson"
+      ],
+      "abstract": "The distribution of the qubit energy-relaxation time (T1) in a superconducting quantum processor affects its logical error rates. However, reports on qubit fabrication quality focus on the median or best-case T1 from measurements that are not reproducible due to resonant coupling to two-level system (TLS) defects whose frequencies fluctuate in time. Here, we sweep the frequency f01 of a flux-tunable qubit over several GHz with SWAP spectroscopy, quoting the quality factor Q = 2 pi f01 T1 to make T1 comparable across frequencies. We show that the cumulative distribution of Q pooled over the sweep is reproducible across four thermal cycles spanning 326 days, up to the reshuffling of strongly coupled TLSs. In contrast to repeated measurements at a single frequency, the medians of the broadband Q distributions spread by an order of magnitude less over 3 days. The distance between the cumulative distributions of repeats comes close to its sampling floor only for the broadband sweeps. The broadband Q distribution further resolves small coherence differences between identically designed qubits on two dies of the same wafer. These results establish the broadband Q distribution as a reproducible metric for qubit fabrication quality.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-11-25",
+      "score": 0.8824562873853454,
+      "similar_to": [
+        {
+          "title": "Fluctuations of Energy-Relaxation Times in Superconducting Qubits",
+          "id": "1809.01043",
+          "similarity": 0.8838098049163818
+        },
+        {
+          "title": "Scalable and Site-Specific Frequency Tuning of Two-Level System Defects in Superconducting Qubit Arrays",
+          "id": "2503.04702",
+          "similarity": 0.8582223653793335
+        }
+      ],
+      "summary": {
+        "summary": "The distribution of the qubit energy-relaxation time (T1) in a superconducting quantum processor affects its logical error rates. However, reports on qubit fabrication quality focus on the median or best-case T1 from measurements that are not reproducible due to resonant coupling to two-level system (TLS) defects whose frequencies fluctuate in time.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.33299",
+      "title": "Quditology: harnessing many levels for quantum information processing",
+      "authors": [
+        "Abhijit Chakraborty",
+        "Zheng Shi",
+        "Noah Goss",
+        "Irfan Siddiqi",
+        "Barry C. Sanders",
+        "Christine A. Muschik"
+      ],
+      "abstract": "Quantum computing offers the prospect of surpassing classical computation on certain tasks by leveraging quantum coherence and entanglement. However, a significant gap remains between current quantum hardware and the requirements to transcend what classical computers can achieve, with decoherence limiting the capacity of storing quantum information and the number of logical steps that can be executed reliably. In the long term, fault tolerance bridges this gap, but simply changing the numerical base from binary to higher base d is a viable way to 'squeeze more juice'---get more quantum information processing---from a quantum computer of given size. Additionally, for quantum simulations, qudits offer a natural encoding scheme for high-dimensional physical degrees of freedom. Here, we review recent experimental progress in high-fidelity preparation, control, and measurement of qudits across various platforms such as trapped ions, superconducting circuits, solid-state nuclear spins, photonic systems, and neutral atoms. We highlight early demonstrations of qudit-based quantum simulation, computation and error suppression enabled by these developments, heralding the transition of qudits from conceptual constructs to viable building blocks for quantum technologies. Finally, we outline key challenges and potential future directions for scalable qudit quantum information processing.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-11-24",
+      "score": 0.805964332893045,
+      "similar_to": [
+        {
+          "title": "Qudit Dynamical Decoupling on a Superconducting Quantum Processor",
+          "id": "2407.04893",
+          "similarity": 0.8854142427444458
+        },
+        {
+          "title": "Demonstrating Quantum Error Correction that Extends the Lifetime of Quantum Information",
+          "id": "1602.04768",
+          "similarity": 0.8619808554649353
+        }
+      ],
+      "summary": {
+        "summary": "Quantum computing offers the prospect of surpassing classical computation on certain tasks by leveraging quantum coherence and entanglement. However, a significant gap remains between current quantum hardware and the requirements to transcend what classical computers can achieve, with decoherence limiting the capacity of storing quantum information and the number of logical steps that can be executed reliably.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.34891",
+      "title": "Neural Network Decoders For Qubit Loss",
+      "authors": [
+        "J. Wilson Staples",
+        "Winston Fu",
+        "Yihe Dong",
+        "Jeff D. Thompson"
+      ],
+      "abstract": "Qubit loss is a significant source of error in many quantum hardware platforms, requiring circuits that periodically replace or reset qubits to maintain fault-tolerance. When the reset process includes loss-resolving measurements, this information can improve decoding and substantially reduce overhead compared to the case where this information is not available. Prior work has demonstrated loss-tolerant circuits for the surface code that show significantly improved thresholds and subthreshold scaling by incorporating loss information. However, the computational complexity of loss simulation and decoding, which falls outside of the usual stabilizer framework, has limited extending these studies to high-rate qLDPC codes, which are already challenging to decode in the absence of loss. In this work, we present a loss-aware convolutional neural-network (CNN) decoder framework that circumvents this challenge. Training is enabled by a novel sampler, \\texttt{slim}, which achieves a throughput for circuits with Pauli noise and loss that is comparable to the state-of-the-art for pure Pauli noise. On the surface code with loss, the decoder matches the accuracy of computationally expensive most-likely error (MLE) decoders at much lower latency. For the $[[144,12,12]]$ bivariate bicycle (Gross) code, we study a walking syndrome extraction circuit with Pauli and loss errors. For physical error rates $p<1\\%$, we observe a more than $10^3$-fold lower logical error rate for a pure loss model, relative to a pure Pauli error model at the same physical error rate, along with significantly enhanced sub-threshold error rate scaling. This demonstrates that loss-dominated error models can also significantly improve performance in a high-rate qLDPC code, and provides a simulation and decoder training platform that can be extended to other codes and algorithmic gadgets.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-11-25",
+      "score": 0.6967664073575452,
+      "similar_to": [
+        {
+          "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+          "id": "2308.07915",
+          "similarity": 0.842880368232727
+        },
+        {
+          "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+          "id": "2207.06431",
+          "similarity": 0.8423099517822266
+        }
+      ],
+      "summary": {
+        "summary": "Qubit loss is a significant source of error in many quantum hardware platforms, requiring circuits that periodically replace or reset qubits to maintain fault-tolerance. When the reset process includes loss-resolving measurements, this information can improve decoding and substantially reduce overhead compared to the case where this information is not available.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.34135",
+      "title": "Real-Time Cryo-CMOS Photon-Number Readout from a Single SNSPD",
+      "authors": [
+        "Niklas Lamberty",
+        "Dileep V. Reddy",
+        "Aishi Barua",
+        "Martin J. Stevens",
+        "Tim J. Bartley"
+      ],
+      "abstract": "Measurements leveraging the intrinsic photon-number resolution of Superconducting Nanostrip Single-Photon Detectors (SNSPDs) have recently gained traction due to the simplicity of the detector design. Intrinsic photon-number measurement schemes using SNSPDs encode the photon-number information in picosecond signal timing; these systems thus require high bandwidth readout and sensitive electrical measurement equipment. We show a cryogenic electronic circuit operating close to the SNSPD in the cryostat, which can isolate single-photon detection events directly from the SNSPD signal. This reduces the latency of the photon-number readout to (13.9 $\\pm$ 0.3) ns, which enables feedforward operations based on intrinsic photon-number measurements with low latency.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-11-25",
+      "score": 0.6440309839267652,
+      "similar_to": [
+        {
+          "title": "System Characterization of Dispersive Readout in Superconducting Qubits",
+          "id": "2402.00413",
+          "similarity": 0.8254793882369995
+        },
+        {
+          "title": "Real-time detection of correlated quasiparticle tunneling events in a multi-qubit superconducting device",
+          "id": "2602.01945",
+          "similarity": 0.8077445030212402
+        }
+      ],
+      "summary": {
+        "summary": "Measurements leveraging the intrinsic photon-number resolution of Superconducting Nanostrip Single-Photon Detectors (SNSPDs) have recently gained traction due to the simplicity of the detector design. Intrinsic photon-number measurement schemes using SNSPDs encode the photon-number information in picosecond signal timing; these systems thus require high bandwidth readout and sensitive electrical measurement equipment.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.33590",
+      "title": "A scalable dense silicon qubit architecture with logical operations",
+      "authors": [
+        "Masahiro Tadokoro",
+        "Tetsuo Kodera"
+      ],
+      "abstract": "Fault-tolerant quantum computing (FTQC) requires a large number of physical qubits to encode logical qubits with sufficiently low error rates. Silicon spin qubits are a promising platform because of their small footprint, compatibility with semiconductor manufacturing technologies, and demonstrated high-fidelity operations. However, realizing a scalable architecture that supports quantum error correction, qubit transport, wiring, and logical gate operations remains a major challenge. Here, we propose a scalable dense silicon spin qubit architecture designed to support large-scale FTQC. The architecture consists of qubit memories, data qubit lanes, and cross junctions. Qubit memories store logical qubits encoded using the rotated surface code and support logical single-qubit operations. Data qubit lanes enable high-speed one-dimensional spin shuttling for connectivity between logical qubits, while cross junctions provide routing functionality and implement transversal logical CNOT gates. Using experimentally demonstrated silicon spin qubit parameters, we evaluate logical error rates as a function of code distance and estimate that a code distance of at least 21 is required to achieve logical error rates below $10^{-10}$ per syndrome cycle. We further analyze wiring constraints based on CMOS-compatible multiplexed control schemes and show that, with optimized wiring efficiency, more than 120,000 logical qubits could be integrated on a 100 mm $\\times$ 100 mm chip. These results provide a practical roadmap toward large-scale FTQC based on silicon spin qubit technology.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall",
+        "physics.app-ph"
+      ],
+      "published": "2026-11-25",
+      "score": 0.6248899672377445,
+      "similar_to": [
+        {
+          "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+          "id": "2207.06431",
+          "similarity": 0.8692479133605957
+        },
+        {
+          "title": "A digitally controlled silicon quantum processing unit",
+          "id": "2604.16216",
+          "similarity": 0.863132119178772
+        }
+      ],
+      "summary": {
+        "summary": "Fault-tolerant quantum computing (FTQC) requires a large number of physical qubits to encode logical qubits with sufficiently low error rates. Silicon spin qubits are a promising platform because of their small footprint, compatibility with semiconductor manufacturing technologies, and demonstrated high-fidelity operations.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    }
+  ],
+  "all_scores": [
+    0.9407,
+    0.8825,
+    0.806,
+    0.6968,
+    0.644,
+    0.6249,
+    0.3953,
+    0.3779,
+    0.3075,
+    0.2797,
+    0.251,
+    0.2353,
+    0.224,
+    0.1975,
+    0.1854,
+    0.1762,
+    0.1751,
+    0.1746,
+    0.1667,
+    0.1554,
+    0.1464,
+    0.1443,
+    0.1427,
+    0.1406,
+    0.1404,
+    0.1385,
+    0.13,
+    0.1296,
+    0.1161,
+    0.1156,
+    0.1149,
+    0.1128,
+    0.1115,
+    0.1042,
+    0.0986,
+    0.0964,
+    0.0941,
+    0.0906,
+    0.0871,
+    0.0865,
+    0.0846,
+    0.0841,
+    0.0823,
+    0.0759,
+    0.0744,
+    0.0714,
+    0.0691,
+    0.0691,
+    0.0675,
+    0.0651,
+    0.0631,
+    0.0603,
+    0.0592,
+    0.0579,
+    0.0553,
+    0.053,
+    0.0524,
+    0.0514,
+    0.0473,
+    0.0457,
+    0.0454,
+    0.0451,
+    0.0434,
+    0.0398,
+    0.039,
+    0.0387,
+    0.0385,
+    0.0375,
+    0.0372,
+    0.0368,
+    0.0354,
+    0.0354,
+    0.0335,
+    0.0335,
+    0.0331,
+    0.0325,
+    0.0325,
+    0.0322,
+    0.0319,
+    0.0316,
+    0.0312,
+    0.0292,
+    0.0286,
+    0.0269,
+    0.0245,
+    0.0244,
+    0.0234,
+    0.023,
+    0.0226,
+    0.0223,
+    0.0215,
+    0.0193,
+    0.0191,
+    0.0191,
+    0.0179,
+    0.0171,
+    0.0169,
+    0.0165,
+    0.0163,
+    0.0162,
+    0.0159,
+    0.0153,
+    0.0149,
+    0.0147,
+    0.0147,
+    0.0147,
+    0.0146,
+    0.0139,
+    0.0131,
+    0.0129,
+    0.0127,
+    0.0122,
+    0.011,
+    0.0103,
+    0.0101,
+    0.0096,
+    0.0095,
+    0.0092,
+    0.009,
+    0.0085,
+    0.0085,
+    0.0083,
+    0.0079,
+    0.0074,
+    0.0073,
+    0.0071,
+    0.0057,
+    0.0056,
+    0.0051,
+    0.0049,
+    0.0045,
+    0.0041,
+    0.0025,
+    0.0024,
+    0.002,
+    0.0012
+  ]
+}
