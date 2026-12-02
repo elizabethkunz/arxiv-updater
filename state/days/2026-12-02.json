@@ -1,0 +1,629 @@
+{
+  "date": "2026-12-02",
+  "n_fetched": 235,
+  "papers": [
+    {
+      "id": "2611.40907",
+      "title": "Characterisation of Superconducting Qubits up to 2 K",
+      "authors": [
+        "Songyuan Zhao",
+        "Valentino Seferai",
+        "Wridhdhisom Karar",
+        "Martin Weides"
+      ],
+      "abstract": "Superconducting transmons are conventionally operated at millikelvin temperatures, motivating the development of Josephson-junction technologies with larger superconducting energy gaps. In this study, we fabricate Nb/Al/AlOx/Al/Nb multilayer transmons and investigate their microwave response between 50 mK and 2 K. Usadel-equation calculations using literature-based material parameters predict a proximity-enhanced gap in a 10 nm Al layer of approximately 85% of the bulk Nb value. At 50 mK, a device with an 8.755 GHz qubit transition exhibits energy-relaxation times of 1.5-2.5 us and Ramsey dephasing times of 2.0-3.0 us. Time-domain measurements track the evolution of these coherence times to 400 mK. Power-dependent resonator spectroscopy reveals an identifiable dispersive signature up to 2 K, albeit with substantial deterioration near the highest temperature. The dressed-resonance frequency shift and inverse quality-factor change exhibit Bose-Einstein-like temperature dependences, consistent with a driven open-system circuit-QED model. In contrast, an Al-based reference circuit measured in the same cryostat shows substantial degradation by 500 mK. These results establish the persistence of a coupled microwave response at elevated temperature.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.supr-con",
+        "physics.app-ph"
+      ],
+      "published": "2026-11-30",
+      "score": 0.9358216812572668,
+      "similar_to": [
+        {
+          "title": "New material platform for superconducting transmon qubits with coherence times exceeding 0.3 milliseconds",
+          "id": "2003.00024",
+          "similarity": 0.8783546686172485
+        },
+        {
+          "title": "Surface participation and dielectric loss in superconducting qubits",
+          "id": "1509.01854",
+          "similarity": 0.8717695474624634
+        }
+      ],
+      "summary": {
+        "summary": "Superconducting transmons are conventionally operated at millikelvin temperatures, motivating the development of Josephson-junction technologies with larger superconducting energy gaps. In this study, we fabricate Nb/Al/AlOx/Al/Nb multilayer transmons and investigate their microwave response between 50 mK and 2 K.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.41325",
+      "title": "Reduced leakage in single-qubit transmon gates driven by single flux quantum pulses",
+      "authors": [
+        "Lucas A. Rogers",
+        "Oleg Mukhanov",
+        "Maxim G. Vavilov"
+      ],
+      "abstract": "We propose a design for single flux quantum (SFQ) control sequences for transmon qubits that effects fast single-qubit gates via geometric leakage suppression. We apply a sequence composed of an integer number of subsequences of two or more SFQ pulses, or kicks, applied approximately over the qubit period and spaced by $T_{12}$ divided by the pulse count, where $T_{12}$ is the transition period between the first and second excited states. This novel geometrically-motivated subsequence structure cancels the lowest-order transition amplitude into the second excited state. At zero offset charge this results in the single-period leakage into the second excited state scaling quartically in the SFQ pulse strength, while the computational rotation accumulates linearly. This permits strong kicks and thus allows for fast gates with low coherent error without the engineering overhead associated with pulse shaping or complex on-chip electronics. For $X$ gates implemented on a representative transmon, we achieve coherent gate error below $10^{-4}$ at gate times $<15$ ns, with $X/2$ gates achieving error below $10^{-4}$ at 4.3--6.3 ns. Conventional single-kick sequences require 50 ns to reach $10^{-3}$ and do not reach $10^{-4}$ within 130 ns. We calculate the detuning required for the subsequence repetition period relative to the qubit period, which is proportional to the square of the kick strength, and consider the sensitivity of the gate relative to offset charge noise, clock-frequency mismatch, timing jitter and pulse loss. Total coherent error is brought into the vicinity of $10^{-7}$ with ideal sequences, which is far below the decoherence threshold with practical devices.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-11-30",
+      "score": 0.9014813514493927,
+      "similar_to": [
+        {
+          "title": "Suppressing Counter-Rotating Errors for Fast Single-Qubit Gates with Fluxonium",
+          "id": "2406.08295",
+          "similarity": 0.8761798143386841
+        },
+        {
+          "title": "Separate Control of Transient Leakage Exposure and Endpoint Leakage in Fast Transmon Gates",
+          "id": "2607.05779",
+          "similarity": 0.8757081031799316
+        }
+      ],
+      "summary": {
+        "summary": "We propose a design for single flux quantum (SFQ) control sequences for transmon qubits that effects fast single-qubit gates via geometric leakage suppression. We apply a sequence composed of an integer number of subsequences of two or more SFQ pulses, or kicks, applied approximately over the qubit period and spaced by $T_{12}$ divided by the pulse count, where $T_{12}$ is the transition period between the first and second excited states.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.40118",
+      "title": "A Step-by-Step Superconducting Quantum Chip Design Tutorial: from Theory to Simulation",
+      "authors": [
+        "Hiu Yung Wong",
+        "James Saslow",
+        "Shreyan Juvvadi"
+      ],
+      "abstract": "This paper provides a step-by-step tutorial on superconducting qubit chip design. It covers the design of the coplanar waveguide, feedline, resonator, flux-bias line, transmon qubit, and the interactions among these components. Finally, the design of a 3-qubit chip with two coupled qubits is demonstrated. Each design is accompanied by basic physics and engineering theory, followed by simulations and calculations using Ansys High Frequency Structure Simulator (HFSS), Q3D Extractor, Maxwell 3D Design, and/or Quantum Metal. YouTube videos are produced to demonstrate the setup and simulation procedures for each section, and the Quantum Metal source code and HFSS projects are available on GitHub. Each section contains suggested exercises for students to practice the theory and skills learned. The pyEPR package, run through Quantum Metal, is used to calculate transmon-resonator cross-Kerr and transmon anharmonicity. After the tutorial, the students will have a better understanding of the concepts and calculations of the scattering matrix, quality factor, qubit lifetime, magnetic flux quantum, cross-Kerr, and anharmonicity. They will also master the skills and know-how to perform eigenmode, scattering-matrix, magnetostatic, and energy-participation-ratio (EPR) simulations and calculations.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-11-29",
+      "score": 0.8338881610938834,
+      "similar_to": [
+        {
+          "title": "A Review of Design Concerns in Superconducting Quantum Circuits",
+          "id": "2411.16967",
+          "similarity": 0.8543996214866638
+        },
+        {
+          "title": "A Quantum Engineer's Guide to Superconducting Qubits",
+          "id": "1904.06560",
+          "similarity": 0.8444554805755615
+        }
+      ],
+      "summary": {
+        "summary": "This paper provides a step-by-step tutorial on superconducting qubit chip design. It covers the design of the coplanar waveguide, feedline, resonator, flux-bias line, transmon qubit, and the interactions among these components.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.40759",
+      "title": "Realization of Quantum Switch with Superconducting Qubits",
+      "authors": [
+        "Z. H. Yang",
+        "Z. T. Wang",
+        "Kaixuan Huang",
+        "Jingning Zhang",
+        "H. K. Xu",
+        "Hao Li",
+        "Kui Zhao",
+        "Wei-Guo Ma",
+        "S. K. Zhao",
+        "Yulong Feng",
+        "Jiaxiu Han",
+        "Guangming Xue",
+        "Kai Xu",
+        "Haifeng Yu",
+        "Heng Fan",
+        "S. P. Zhao"
+      ],
+      "abstract": "We report the experimental realization of quantum switch with superconducting qubits, which employs a logical qubit encoding scheme that extends the Hilbert space containing both vacuum and logical basis states within the two-qubit computational space. We experimentally emulate the quantum communication processes through noisy channels and show the enhanced communication achieved by employing quantum switch. Clear enhancement in quantum communication capacity is also experimentally demonstrated. Importantly, we show that our approach can be used for solving the promise problems in the general \\(N\\)-switch scenario and serve as a scalable platform for the study of quantum computational advantage.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-11-30",
+      "score": 0.7858755338534705,
+      "similar_to": [
+        {
+          "title": "Superconducting Qubits: Current State of Play",
+          "id": "1905.13641",
+          "similarity": 0.8516629934310913
+        },
+        {
+          "title": "Lattice surgery for near-term experimental logical qubit entanglement creation in planar architectures",
+          "id": "2606.15190",
+          "similarity": 0.851484477519989
+        }
+      ],
+      "summary": {
+        "summary": "We report the experimental realization of quantum switch with superconducting qubits, which employs a logical qubit encoding scheme that extends the Hilbert space containing both vacuum and logical basis states within the two-qubit computational space. We experimentally emulate the quantum communication processes through noisy channels and show the enhanced communication achieved by employing quantum switch.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.40022",
+      "title": "Substrate Screening for Compact Electron-on-Neon Multiqubit Architectures",
+      "authors": [
+        "Toshiaki Kanai",
+        "Chuanwei Zhang"
+      ],
+      "abstract": "Scaling up electron-on-neon devices requires controllable coupling and suppressed crosstalk. We quantify substrate screening of Coulomb interactions and exchange couplings on thin solid neon films. Metallic screening permits appreciable exchange between nearby qubits while suppressing coupling to more distant electrons. Comparison with experiment provides model-dependent constraints on trapping configurations. These results motivate a compact multiqubit architecture that combines the existing superconducting resonator platform with metallic screening and local gate control.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ],
+      "published": "2026-11-29",
+      "score": 0.7787287151117703,
+      "similar_to": [
+        {
+          "title": "Quantum crosstalk cancellation for fast entangling gates and improved multi-qubit performance",
+          "id": "2106.00675",
+          "similarity": 0.8250374794006348
+        },
+        {
+          "title": "A Review of Design Concerns in Superconducting Quantum Circuits",
+          "id": "2411.16967",
+          "similarity": 0.824847400188446
+        }
+      ],
+      "summary": {
+        "summary": "Scaling up electron-on-neon devices requires controllable coupling and suppressed crosstalk. We quantify substrate screening of Coulomb interactions and exchange couplings on thin solid neon films.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.41826",
+      "title": "A quantum store-and-forward switch achieving order-of-magnitude throughput gains from combining logical ebits on atom-cavity arrays",
+      "authors": [
+        "Willers Yang",
+        "Nayana P. Tiwari",
+        "Tina Oberoi",
+        "Dahlia Ghoshal",
+        "Justus C. Brüggenjürgen",
+        "Alexander R. Korsch",
+        "Carl Meeuw",
+        "Hannes Bernien",
+        "Frederic T. Chong"
+      ],
+      "abstract": "Fault-tolerant application scale quantum (FASQ) computation requires a quantum error correcting code (QECC) to reach target fidelity, yet quantum networks are built to route physical entangled pairs (ebits), with each logical qubit costing a couple to over hundreds of physical ebits depending on the protocol. We present a logical-level, code-combining switch that pools and routes logical ebits rather than physical ones: it combines the logical ebits of connected nodes into high-rate QECCs chosen per link and traffic class via code-switching, performs error-correction and swaps logical ebits in batch. The design spans three levels: at the physical level, we give the design and modeling of a hardware on a cavity-coupled neutral-atom array that achieves storage, computation and entanglement generation on a single device; at the logical level, an explicit code-switching protocol based on ultra-high-rate codes and surgery; and at the network level, a logical entanglement routing protocol that can be distributed, along with a logical network simulator and performance analysis on real and synthetic traces. On the Abilene backbone with 30 users per city and 1% Bell-pair infidelity, the switch sustains 25.8x the capacity of the baseline that routes physical ebits at the FASQ target of $10^{-12}$ and 56.2x at the early fault-tolerant target of $10^{-6}$ with 3% infidelity, 25.7x and 27.2x that of a repeater that can distill every link, and 2.0x to 58.3x across 12 settings over three topologies. Overall, the switch does for entanglement routing what store-and-forward switching did for classical data packets: by pooling, re-encoding, and routing logical ebits, it lets many users share a scarce link more efficiently, so a physical link with the same ebit generation rate can carry an order of magnitude more logical traffic.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-11-30",
+      "score": 0.7153367585099277,
+      "similar_to": [
+        {
+          "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+          "id": "2207.06431",
+          "similarity": 0.8561047315597534
+        },
+        {
+          "title": "Exponential suppression of bit or phase flip errors with repetitive error correction",
+          "id": "2102.06132",
+          "similarity": 0.8553727865219116
+        }
+      ],
+      "summary": {
+        "summary": "Fault-tolerant application scale quantum (FASQ) computation requires a quantum error correcting code (QECC) to reach target fidelity, yet quantum networks are built to route physical entangled pairs (ebits), with each logical qubit costing a couple to over hundreds of physical ebits depending on the protocol. We present a logical-level, code-combining switch that pools and routes logical ebits rather than physical ones: it combines the logical ebits of connected nodes into high-rate QECCs chosen per link and traffic class via code-switching, performs error-correction and swaps logical ebits in batch.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.39023",
+      "title": "Data-driven signal-idler discrimination for faster qubit readout with a traveling-wave parametric amplifier",
+      "authors": [
+        "Javier Navarro Montilla",
+        "Aneirin J. Baker",
+        "Narendra Acharya",
+        "Vivek Chidambaram"
+      ],
+      "abstract": "Superconducting parametric amplifiers enable fast, high-fidelity qubit readout through near-quantum-limited amplification. In phase-preserving parametric amplification, amplification of the signal is accompanied by the generation of a correlated idler at a different frequency, as required by energy conservation. Although the idler carries qubit-state information, it is typically discarded. Here, we demonstrate qubit-state discrimination using both the signal and idler generated by a Josephson traveling-wave parametric amplifier (TWPA). We simultaneously acquire the two output modes and combine their measured quadratures using four-dimensional linear discriminant analysis (LDA), which determines the relative signal-idler weights directly from the measured state centroids and covariance. Under the same acquisition protocol, joint signal-idler discrimination reaches the plateau fidelity of $F=0.973$ at $T_{\\mathrm{int}}\\approx1.39\\,μ\\mathrm{s}$, compared with $1.71\\,μ\\mathrm{s}$ for signal-only discrimination, corresponding to an approximately $19\\,\\%$ reduction in the required integration time. These results establish joint signal-idler LDA as a simple data-driven approach for exploiting information that is otherwise discarded, which reduces the integration time required for superconducting-qubit readout.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-11-28",
+      "score": 0.697266123627665,
+      "similar_to": [
+        {
+          "title": "Phase-sensitive cascade quantum amplifier with nearly noiseless operation",
+          "id": "2608.25645",
+          "similarity": 0.868736982345581
+        },
+        {
+          "title": "A near-quantum-limited Josephson traveling-wave parametric amplifier",
+          "id": null,
+          "similarity": 0.8569506406784058
+        }
+      ],
+      "summary": {
+        "summary": "Superconducting parametric amplifiers enable fast, high-fidelity qubit readout through near-quantum-limited amplification. In phase-preserving parametric amplification, amplification of the signal is accompanied by the generation of a correlated idler at a different frequency, as required by energy conservation.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.41752",
+      "title": "GraphSpec: Whole-Chip Hamiltonian Spectroscopy by Graph Coloring",
+      "authors": [
+        "Amy F. Brown",
+        "Daniel A. Lidar"
+      ],
+      "abstract": "Efficient and accurate characterization of the Hamiltonian of a network of interconnected qubits is essential for calibration, control, error correction, and quantum algorithms. As qubit counts grow, serial approaches to spectroscopy and calibration become inefficient and less reliable, which motivates their parallelization. In this work we present Graph Spectroscopy (GraphSpec), a scalable protocol to extract all one- and two-body coefficients of a static $Z$-type Hamiltonian across a hardware graph of arbitrary connectivity, using a number of whole-chip measurement settings bounded linearly in the distance-2 chromatic number of the graph, the minimum number of colors needed to color a graph's vertices so that distinct vertices at graph distance at most two have different colors. With ideal instantaneous pulses, modified chromatic-Hadamard dynamical decoupling (CHaDD) sequences isolate the selected coefficients at the end of every completed sequence cycle. Using this protocol, we extract detunings and couplings on the subgraph of the 84-qubit Rigetti Ankaa-3 processor induced by its operable qubits, and we test the extracted detunings by applying the corresponding corrective drive frequency shifts. This reduces the spread of the detuning estimates of the updated qubits by a factor of 4 in a single subsequent whole-chip GraphSpec scan. GraphSpec thus serves calibration as well as characterization, and the extracted parameters can inform updates of device simulation models.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-11-30",
+      "score": 0.66228699145027,
+      "similar_to": [
+        {
+          "title": "System Characterization of Dispersive Readout in Superconducting Qubits",
+          "id": "2402.00413",
+          "similarity": 0.834344208240509
+        },
+        {
+          "title": "Branch-resolved Pauli-block spectroscopy of residual conditional phase in two-qubit gates",
+          "id": "2607.10249",
+          "similarity": 0.8327983617782593
+        }
+      ],
+      "summary": {
+        "summary": "Efficient and accurate characterization of the Hamiltonian of a network of interconnected qubits is essential for calibration, control, error correction, and quantum algorithms. As qubit counts grow, serial approaches to spectroscopy and calibration become inefficient and less reliable, which motivates their parallelization.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.39932",
+      "title": "Error-Resilient Ground-State Preparation through Dual-Bath Cooling",
+      "authors": [
+        "Akash Malemath",
+        "Yannick Werner",
+        "Alexey Bochkarev",
+        "Sabine Müller",
+        "Paul Lukowicz",
+        "Nikolaos Palaiodimopoulos",
+        "Maximilian Kiefer-Emmanouilidis"
+      ],
+      "abstract": "Error-resilient quantum algorithms (ERQA) exploit engineered dissipation to counteract errors during circuit execution, offering a complementary route toward reliable quantum computation. Here, we extend a Lindbladian ground-state preparation protocol to multi-ancilla configurations and investigate their performance for the transverse-field Ising model using ideal and noisy simulations, complemented by experiments on IQM's Garnet superconducting processor. We introduce a generalized-normal spectral filter and analyze how filter discretization can induce unwanted upward energy transitions, an effect we refer to as aliased heating. The dual-bath configuration, with ancillas coupled to opposite boundaries of the chain, approximately doubles the convergence rate relative to the single-bath protocol and can thereby reduce the total number of two-qubit gates required to reach a target energy. In contrast, additional bulk-coupled ancillas are more susceptible to aliased heating on coarse grids and reduce the effectiveness of light-cone cancellation in the compiled circuit. Under the investigated gate-noise model, the system energy stabilizes at noise-dependent plateaus, with the dual-bath protocol tolerating approximately twice the gate-error rates of the single-bath protocol for the considered energy-accuracy threshold. While experimental performance remains constrained by hardware imperfections, our findings highlight the potential of carefully designed, minimal ancillary environments for realizing quantum algorithms stabilized by dissipation before full fault tolerance becomes available.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-11-29",
+      "score": 0.660325297011776,
+      "similar_to": [
+        {
+          "title": "The superconducting grid-states qubit",
+          "id": "2509.14656",
+          "similarity": 0.8632992506027222
+        },
+        {
+          "title": "Erasure qubits: Overcoming the $T_1$ limit in superconducting circuits",
+          "id": "2208.05461",
+          "similarity": 0.8602381348609924
+        }
+      ],
+      "summary": {
+        "summary": "Error-resilient quantum algorithms (ERQA) exploit engineered dissipation to counteract errors during circuit execution, offering a complementary route toward reliable quantum computation. Here, we extend a Lindbladian ground-state preparation protocol to multi-ancilla configurations and investigate their performance for the transverse-field Ising model using ideal and noisy simulations, complemented by experiments on IQM's Garnet superconducting processor.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2611.38636",
+      "title": "Modeling Noise Beyond Pauli Channels in Quantum Error Correction",
+      "authors": [
+        "Ximing Wang",
+        "Chufan Lyu",
+        "Chengran Yang"
+      ],
+      "abstract": "Predicting logical errors requires a noise model that captures physical faults and their correlations across circuit operations. We systematically construct such models by composing a finite number of elementary physical channels. The channels form six families, each with at most three continuous parameters for a fixed choice of Pauli axes. Their compositions can describe both non-Pauli noise and non-Markovian effects. For example, the population-transfer family reproduces single-qubit amplitude damping. The same mechanism can bias the parity of a maximally mixed two-qubit state while leaving both single-qubit states maximally mixed. To model non-Markovian noise on the data qubits, we retain the leakage occupation across circuit operations. Leakage at one location can then determine whether a neighboring qubit dephases at a later one. This construction provides a new way to incorporate these physical mechanisms into circuit models and study their effects on logical errors in future simulations of quantum error correction.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-11-28",
+      "score": 0.6598446661122145,
+      "similar_to": [
+        {
+          "title": "Evidence for the utility of quantum computing before fault tolerance",
+          "id": null,
+          "similarity": 0.8723228573799133
+        },
+        {
+          "title": "Erasure qubits: Overcoming the $T_1$ limit in superconducting circuits",
+          "id": "2208.05461",
+          "similarity": 0.8614625930786133
+        }
+      ],
+      "summary": {
+        "summary": "Predicting logical errors requires a noise model that captures physical faults and their correlations across circuit operations. We systematically construct such models by composing a finite number of elementary physical channels.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    }
+  ],
+  "all_scores": [
+    0.9358,
+    0.9015,
+    0.8339,
+    0.7859,
+    0.7787,
+    0.7153,
+    0.6973,
+    0.6623,
+    0.6603,
+    0.6598,
+    0.6089,
+    0.5039,
+    0.4947,
+    0.4157,
+    0.409,
+    0.4075,
+    0.3949,
+    0.3823,
+    0.2891,
+    0.2863,
+    0.2705,
+    0.2441,
+    0.2334,
+    0.2206,
+    0.214,
+    0.1982,
+    0.1939,
+    0.1918,
+    0.1826,
+    0.1757,
+    0.1719,
+    0.1614,
+    0.1597,
+    0.157,
+    0.1547,
+    0.1537,
+    0.1509,
+    0.1427,
+    0.1365,
+    0.129,
+    0.1282,
+    0.1226,
+    0.1218,
+    0.1214,
+    0.1212,
+    0.1194,
+    0.116,
+    0.1094,
+    0.108,
+    0.1073,
+    0.1067,
+    0.1064,
+    0.0994,
+    0.099,
+    0.0954,
+    0.0953,
+    0.0927,
+    0.0912,
+    0.0907,
+    0.0873,
+    0.0872,
+    0.0865,
+    0.0864,
+    0.0844,
+    0.0834,
+    0.083,
+    0.0829,
+    0.0807,
+    0.0802,
+    0.0793,
+    0.0791,
+    0.0787,
+    0.0775,
+    0.0768,
+    0.0765,
+    0.0756,
+    0.0734,
+    0.0711,
+    0.0636,
+    0.0626,
+    0.0624,
+    0.0616,
+    0.0615,
+    0.0615,
+    0.0594,
+    0.0591,
+    0.058,
+    0.0573,
+    0.0563,
+    0.0526,
+    0.0518,
+    0.0514,
+    0.0507,
+    0.0507,
+    0.0487,
+    0.0477,
+    0.0472,
+    0.0465,
+    0.0462,
+    0.0462,
+    0.0461,
+    0.0445,
+    0.0434,
+    0.0431,
+    0.0424,
+    0.0424,
+    0.042,
+    0.0414,
+    0.0413,
+    0.0411,
+    0.0407,
+    0.0407,
+    0.0402,
+    0.0388,
+    0.0387,
+    0.0377,
+    0.0372,
+    0.0372,
+    0.0371,
+    0.0365,
+    0.0361,
+    0.0356,
+    0.0351,
+    0.0347,
+    0.0345,
+    0.0334,
+    0.0319,
+    0.0306,
+    0.0302,
+    0.0299,
+    0.0298,
+    0.0294,
+    0.0292,
+    0.0287,
+    0.0286,
+    0.0286,
+    0.0281,
+    0.028,
+    0.0276,
+    0.0258,
+    0.0248,
+    0.0245,
+    0.0244,
+    0.0244,
+    0.0243,
+    0.0242,
+    0.0228,
+    0.0225,
+    0.0222,
+    0.0218,
+    0.0212,
+    0.0208,
+    0.0208,
+    0.0205,
+    0.0203,
+    0.0198,
+    0.0197,
+    0.0188,
+    0.0188,
+    0.018,
+    0.0177,
+    0.0176,
+    0.0169,
+    0.016,
+    0.016,
+    0.0156,
+    0.0156,
+    0.0151,
+    0.0147,
+    0.0146,
+    0.0145,
+    0.0138,
+    0.0138,
+    0.0137,
+    0.0137,
+    0.0134,
+    0.0133,
+    0.0131,
+    0.013,
+    0.0128,
+    0.0127,
+    0.0117,
+    0.0109,
+    0.0107,
+    0.0107,
+    0.0105,
+    0.0102,
+    0.0102,
+    0.01,
+    0.01,
+    0.0099,
+    0.0096,
+    0.0094,
+    0.0094,
+    0.0091,
+    0.0088,
+    0.0085,
+    0.0085,
+    0.008,
+    0.0077,
+    0.0075,
+    0.0075,
+    0.0072,
+    0.0068,
+    0.0066,
+    0.0064,
+    0.0064,
+    0.0058,
+    0.0058,
+    0.0057,
+    0.0056,
+    0.0056,
+    0.0053,
+    0.0051,
+    0.005,
+    0.0048,
+    0.0047,
+    0.0043,
+    0.0043,
+    0.0039,
+    0.0038,
+    0.0037,
+    0.0037,
+    0.0036,
+    0.0034,
+    0.0033,
+    0.0033,
+    0.0032,
+    0.0031,
+    0.0029,
+    0.0029,
+    0.0028,
+    0.0023,
+    0.0011,
+    0.0011
+  ]
+}
