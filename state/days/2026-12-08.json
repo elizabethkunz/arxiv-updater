@@ -1,0 +1,580 @@
+{
+  "date": "2026-12-08",
+  "n_fetched": 209,
+  "papers": [
+    {
+      "id": "2612.10217",
+      "title": "High-fidelity single qubit gates enabled by high-coherence transmons in the charge sensitive regime",
+      "authors": [
+        "Faranak Bahrami",
+        "Atharv Joshi",
+        "Jocelyn Liu",
+        "Paal H. Prestegaard",
+        "Matthew P. Bland",
+        "Zhengyi Lu",
+        "Jui-Lin Niu",
+        "Elizabeth Hedrick",
+        "Ambrose Yang",
+        "Alexander M. Young",
+        "Q. Rumman Rahman",
+        "Apoorv Jindal",
+        "Thomas Verrill",
+        "Guangming Cheng",
+        "Nan Yao",
+        "Robert J. Cava",
+        "Andrew A. Houck",
+        "Nathalie P. de Leon"
+      ],
+      "abstract": "It is widely accepted that in order to achieve long coherence times, transmons must be designed to be deep in the charge-insensitive regime, where the Josephson energy is much larger than the capacitive energy. At the same time, qubits with very low capacitive energy suffer from increased leakage error, radiative loss, and crosstalk. Here we show that mitigating dielectric loss in state-of-the-art tantalum qubits also leads to a dramatic reduction in low-frequency noise, and we exploit the reduced noise to design transmon qubits with low operating frequencies and moderate capacitive energy that are consequently more sensitive to offset charge, in order to extend lifetime (T_1) without any penalty to the coherence time (T_2). Combining this design principle with advanced surface processing to achieve further reduction in dielectric loss, we demonstrate planar transmons with an average quality factor of Q_{avg} = 1.6 x 10^7 and a peak quality factor of Q_{max} = 3.9 x 10^7. We characterize the remaining noise in these qubits in detail over eight decades of frequency, and we find that the added low-frequency noise for charge-sensitive, low-frequency qubits is slow enough to be efficiently refocused. At low frequencies (1.3 GHz), we achieve lifetimes (T_1) up to 4.58 ms and Hahn echo coherence times (T_{2E}) up to 4.60 ms, enabling single-qubit gate error rates down to 1.24 x 10^{-5}, the lowest reported across all superconducting qubit platforms.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mtrl-sci"
+      ],
+      "published": "2026-12-07",
+      "score": 0.98752196799973,
+      "similar_to": [
+        {
+          "title": "2D transmons with lifetimes and coherence times exceeding 1 millisecond",
+          "id": "2503.14798",
+          "similarity": 0.9134683609008789
+        },
+        {
+          "title": "New material platform for superconducting transmon qubits with coherence times exceeding 0.3 milliseconds",
+          "id": "2003.00024",
+          "similarity": 0.8945825099945068
+        }
+      ],
+      "summary": {
+        "summary": "It is widely accepted that in order to achieve long coherence times, transmons must be designed to be deep in the charge-insensitive regime, where the Josephson energy is much larger than the capacitive energy. At the same time, qubits with very low capacitive energy suffer from increased leakage error, radiative loss, and crosstalk.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.10230",
+      "title": "Silicon dioxide-based Josephson junctions in superconducting qubits",
+      "authors": [
+        "Faranak Bahrami",
+        "Q. Rumman Rahman",
+        "Apoorv Jindal",
+        "Arjan Singh",
+        "Matthew S. Ai",
+        "Elizabeth Hedrick",
+        "Alexander M. Young",
+        "Matthew P. Bland",
+        "Ambrose Yang",
+        "Ciro Salcedo",
+        "Jocelyn Liu",
+        "Jui-Lin Niu",
+        "Alexander C. Pakpour-Tabrizi",
+        "Guangming Cheng",
+        "Nan Yao",
+        "Robert J. Cava",
+        "Andrew A. Houck",
+        "Nathalie P. de Leon"
+      ],
+      "abstract": "The Josephson junction employed in superconducting qubits has been almost exclusively fabricated with aluminum electrodes and aluminum oxide (Al2O3) tunnel barriers. However, it has been well-established that the amorphous native oxide of aluminum hosts two-level systems (TLSs) that pose a major challenge for scalable quantum processors based on superconducting qubits. Although average lifetimes and coherence times have gone up by an order of magnitude in recent years due to improvements in materials and fabrication, state-of-the-art qubits are still plagued by spectrally sparse, strongly coupled TLSs in the junction region, which can give rise to temporal fluctuations in qubit performance and dropouts at particular operating frequencies. Replacing aluminum oxide with an alternative dielectric that hosts fewer TLSs would enable operation of large-scale quantum processors. Here we replace the Al2O3 in the tunnel barrier and on the junction electrode surface with silicon dioxide (SiO2), which exhibits 30 times lower dielectric loss than Al2O3. Transmons fabricated with tantalum capacitors and aluminum/silicon-oxide junctions achieve millisecond-scale lifetimes and coherence times, with a maximum lifetime of 3.4 ms (quality factor Q = 2.8 x 10^7) and a maximum Hahn-echo coherence time of 1.6 ms. The average quality factor is 1.5 x 10^7 across twelve measured qubits, with the best qubit attaining an average quality factor of 2.1 x 10^7. Comparative TLS spectroscopy reveals lower spectral densities of strongly coupled TLSs in SiO2 junctions. These population differences give rise to better temporal stability of transmons that incorporate SiO2-based junctions. The integration of SiO2 as the dielectric layer in the junction is compatible with current fabrication methods used to make superconducting processors, potentially enabling rapid translation to scale.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-07",
+      "score": 0.9703860750663217,
+      "similar_to": [
+        {
+          "title": "2D transmons with lifetimes and coherence times exceeding 1 millisecond",
+          "id": "2503.14798",
+          "similarity": 0.9004409313201904
+        },
+        {
+          "title": "New material platform for superconducting transmon qubits with coherence times exceeding 0.3 milliseconds",
+          "id": "2003.00024",
+          "similarity": 0.883790135383606
+        }
+      ],
+      "summary": {
+        "summary": "The Josephson junction employed in superconducting qubits has been almost exclusively fabricated with aluminum electrodes and aluminum oxide (Al2O3) tunnel barriers. However, it has been well-established that the amorphous native oxide of aluminum hosts two-level systems (TLSs) that pose a major challenge for scalable quantum processors based on superconducting qubits.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.11514",
+      "title": "Ultra-high-rate qLDPC codes with static qubits",
+      "authors": [
+        "Laura Pecorari",
+        "Guido Pupillo"
+      ],
+      "abstract": "Quantum error correction can enable reliable quantum computation, but its physical-qubit overhead remains a major obstacle. High-rate codes, which encode many logical qubits within one block, reduce this overhead, but at the highest rates their connectivity requirements have mostly tied them to reconfigurable qubit platforms. Here we show that compact ultra-high-rate quantum low-density parity-check codes can instead run on static processors. Removing selected checks from bivariate bicycle codes with heavier checks caps the distance at the check weight. We develop a family of codes that saturate this cap at rates up to $3/7$ with exactly certified distances up to $18$ with just a few hundred data qubits, while higher rates are reached below the cap. Their checks are either confined to a bounded disk, as required for neutral atoms coupled through atomic buses, or combine a compact core with a few long-range links, as suited to multilayer superconducting circuits. Under circuit-level noise at a physical error rate of $10^{-3}$, a distance-$16$ code reaches a logical error rate of $\\sim2\\times10^{-11}$ per logical qubit and round with fewer than four physical qubits per logical qubit, and an extrapolated $\\sim10^{-17}$ under erasure-dominated gate noise, as relevant for erasure conversion and detected atom loss. In static atom arrays, the estimated gate and readout times per logical qubit are two to three orders of magnitude shorter than in shuttling-based experiments. These results open a route to compact, fast quantum memories without qubit transport.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-07",
+      "score": 0.8816446257558592,
+      "similar_to": [
+        {
+          "title": "Breakeven demonstration of quantum low-density parity-check codes",
+          "id": "2606.06455",
+          "similarity": 0.9037054181098938
+        },
+        {
+          "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+          "id": "2207.06431",
+          "similarity": 0.8926256895065308
+        }
+      ],
+      "summary": {
+        "summary": "Quantum error correction can enable reliable quantum computation, but its physical-qubit overhead remains a major obstacle. High-rate codes, which encode many logical qubits within one block, reduce this overhead, but at the highest rates their connectivity requirements have mostly tied them to reconfigurable qubit platforms.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.10464",
+      "title": "A High-Rate qLDPC Code Encoding 970 Logical Qubits",
+      "authors": [
+        "Yuliang Xiong",
+        "Yicheng Guang",
+        "Yueqi Chen",
+        "Xun Gao"
+      ],
+      "abstract": "Fault-tolerant quantum algorithms operate on hundreds to thousands of logical qubits, so a code should be judged by the failure probability and the physical cost of holding all of them. Surface codes and bivariate bicycle (BB) codes encode few logical qubits per block, and such a task spans tens to hundreds of blocks. High-rate pair-partition codes can hold close to one thousand logical qubits in one block, but verified distance lower bounds and task-level evaluations are seldom established for such blocks. In this work, we present P241, a quasi-cyclic pair-partition code with parameters $\\code{2892}{970}{d}$ and weight-12 checks. We established $d\\geq32$ using a symmetry-reduced exhaustive search, and an explicit logical operator of weight 96 gives $d\\leq96$. Under data depolarization at $6.5\\%$ with perfect syndromes, P241 held 970 logical qubits in 2892 data qubits with a task failure probability of $1.30\\%$, whereas the 144- and 288-qubit BB codes needed 4.03 and 8.07 times as many data qubits and had task failure probabilities of $14.28\\%$ and $2.80\\%$. Under circuit-level noise, P241 used 4820 physical qubits including measurement ancillas, the fewest among the five codes compared. With a relay-BP decoder, we observed zero failures in 4096 samples in each of three noise conditions over six syndrome cycles, which bounds its task failure probability below $0.129\\%$ at 95\\% confidence.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-07",
+      "score": 0.703742579490805,
+      "similar_to": [
+        {
+          "title": "Multivariate Bicycle Codes",
+          "id": "2406.19151",
+          "similarity": 0.8769558668136597
+        },
+        {
+          "title": "Breakeven demonstration of quantum low-density parity-check codes",
+          "id": "2606.06455",
+          "similarity": 0.8644576668739319
+        }
+      ],
+      "summary": {
+        "summary": "Fault-tolerant quantum algorithms operate on hundreds to thousands of logical qubits, so a code should be judged by the failure probability and the physical cost of holding all of them. Surface codes and bivariate bicycle (BB) codes encode few logical qubits per block, and such a task spans tens to hundreds of blocks.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.11491",
+      "title": "Entangling two qubits with unequal couplings to a common cavity",
+      "authors": [
+        "Zheng-Hao Guo",
+        "Yi-Fan Ye",
+        "Zi-Min Li"
+      ],
+      "abstract": "When two qubits with equal bare frequencies couple unequally to a common cavity, different dispersive shifts break exchange resonance and limit entanglement generation. We develop a detuning-compensation scheme for Bell-state preparation and half-exchange entangling gates with fixed, unequal couplings. In the effective dispersive model, we derive the bare frequency offset that restores resonance and the surrounding window permitting equal excitation sharing. Choosing the stopping time at each frequency in this window implements the same effective half-exchange gate up to local phase rotations. In the full qubit-cavity dynamics, we separate incomplete vacuum return from mismatch in the qubit amplitudes and phases and show that compensation suppresses this mismatch. A longer gate near a window edge improves vacuum return, yet added decoherence can outweigh this gain. As a concrete benchmark, we apply the analytic offset as a smooth-pulse plateau to two tunable transmons with strongly unequal couplings. Once the duration is calibrated from single-excitation populations, a multilevel-enhanced conditional phase remains the dominant lossless error. Under weak cavity and qubit loss, compensation raises the three-level average logical gate fidelity from 0.9523 at equal bare frequencies to 0.9967. These results provide an analytically guided calibration route toward high-fidelity entangling gates in superconducting and hybrid platforms with fixed, asymmetric bus couplings.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-07",
+      "score": 0.5939390362964688,
+      "similar_to": [
+        {
+          "title": "A tunable coupling scheme for implementing high-fidelity two-qubit gates",
+          "id": "1803.09813",
+          "similarity": 0.8613916635513306
+        },
+        {
+          "title": "A double-resonator coupler for high-fidelity two-qubit gates between superconducting qubits",
+          "id": "2609.05222",
+          "similarity": 0.8449447751045227
+        }
+      ],
+      "summary": {
+        "summary": "When two qubits with equal bare frequencies couple unequally to a common cavity, different dispersive shifts break exchange resonance and limit entanglement generation. We develop a detuning-compensation scheme for Bell-state preparation and half-exchange entangling gates with fixed, unequal couplings.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.09243",
+      "title": "Quantum chip seismology: Locating and classifying correlated errors from error-correction syndromes",
+      "authors": [
+        "Saroj Baral",
+        "Manoj Khatri"
+      ],
+      "abstract": "Quantum error correction suppresses independent errors exponentially, so rare correlated events set its error floor. High-energy impacts raise the error rates of many qubits at once, and faulty qubits, such as ones that leak or couple to a defect, make errors that recur for many cycles. Locating and identifying such events has so far required monitor qubits, on-chip resonators or external particle detectors. We show that the syndromes a running code already measures form a sensor array for its own chip, much as a network of seismometers locates an earthquake. A likelihood inversion of the syndromes estimates each event's position, onset, strength and footprint, and a classifier separates impacts from faults of single qubits. In circuit-level simulation the locator reaches about one qubit spacing, and injections into real data validate the classifier. Applied to public data from two generations of Google processors, the syndromes show that extended error bursts are about 210 times rarer per cycle in a Willow distance-29 repetition code than in the 2022 codes. Counting only bursts that raise at least half of a patch's checks by 0.035 per cycle, they are at least 45 times rarer on a 105-qubit Willow chip. Four outlier qubits cause 78% of the single-qubit faults on that chip. In the distance-29 code, the syndromes isolate the population of correlated events, about one per hour, that has been implicated in its error floor. These events decay within about a millisecond, spread in the plane of the chip rather than along the code, and appear in the syndromes and raw outcomes as symmetric measurement errors of the measure qubits, consistent with impacts that shift qubit frequencies. Error correction can thus double as a continuous diagnostic of the chip it runs on.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ],
+      "published": "2026-12-05",
+      "score": 0.5287107558088818,
+      "similar_to": [
+        {
+          "title": "Resolving catastrophic error bursts from cosmic rays in large arrays of superconducting qubits",
+          "id": "2104.05219",
+          "similarity": 0.8794746398925781
+        },
+        {
+          "title": "Correlated Charge Noise and Relaxation Errors in Superconducting Qubits",
+          "id": "2012.06029",
+          "similarity": 0.870734691619873
+        }
+      ],
+      "summary": {
+        "summary": "Quantum error correction suppresses independent errors exponentially, so rare correlated events set its error floor. High-energy impacts raise the error rates of many qubits at once, and faulty qubits, such as ones that leak or couple to a defect, make errors that recur for many cycles.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.11548",
+      "title": "Heat-Driven Voltage Amplification in a Superconducting Tunnel Junction",
+      "authors": [
+        "Giacomo Trupiano",
+        "Filippo Antola",
+        "Giorgio De Simoni",
+        "Francesco Giazotto"
+      ],
+      "abstract": "Amplifying weak electrical signals near millikelvin devices is limited by the cooling power available at these temperatures. We demonstrate quasi-static thermoelectric voltage amplification using an asymmetric aluminum-based superconducting tunnel junction at a bath temperature of $25\\,\\mathrm{mK}$. Heating the electrode with the larger superconducting gap drives a quasiparticle current against the junction voltage, enabling the junction to deliver DC electrical power. At an estimated heating power of $100\\,\\mathrm{pW}$ applied to this electrode, the measured DC current-voltage characteristic exhibits a region of negative differential resistance that enables voltage amplification with a series load. Changing the load at $25\\,\\mathrm{mK}$, we obtain voltage gains that exceed $10\\,\\mathrm{dB}$ for an input with a maximum amplitude of $1\\,μ\\mathrm{V}$. Amplification is also observed at bath temperatures up to $200\\,\\mathrm{mK}$. These results establish bipolar superconducting thermoelectricity as a mechanism for direct voltage-to-voltage amplification at mixing-chamber temperatures.",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.mes-hall"
+      ],
+      "published": "2026-12-07",
+      "score": 0.5218526946237322,
+      "similar_to": [
+        {
+          "title": "Electrical post-fabrication tuning of aluminum Josephson junctions at room temperature",
+          "id": "2602.20002",
+          "similarity": 0.8469967842102051
+        },
+        {
+          "title": "An All-van-der-Waals Qubit",
+          "id": "2609.14230",
+          "similarity": 0.8111376762390137
+        }
+      ],
+      "summary": {
+        "summary": "Amplifying weak electrical signals near millikelvin devices is limited by the cooling power available at these temperatures. We demonstrate quasi-static thermoelectric voltage amplification using an asymmetric aluminum-based superconducting tunnel junction at a bath temperature of $25\\,\\mathrm{mK}$.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.08202",
+      "title": "Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks",
+      "authors": [
+        "Zhenyu Cai",
+        "Tim Chan",
+        "Hamza Jnane",
+        "Richard Meister",
+        "Shaun Pexton",
+        "Adam Siegel",
+        "Armands Strikis",
+        "Zhu Sun",
+        "Thomas R. Bromley",
+        "Simon C. Benjamin"
+      ],
+      "abstract": "High-speed, high-fidelity spin qubit shuttling has been demonstrated in silicon devices. We explore the implications for full-scale QEC in a Looped Pipeline (LoPi) architecture. Using silicon-specific noise models we confirm that surface codes with strong logical error suppression ($Λ\\sim 10$) are supported by current or near-current component fidelities. We model several scenarios; notably when shuttling and gate noise are biased towards phase, permissible two-qubit gate error rates can reach $0.3\\%$. Moreover, LoPi enables transversal operations between logical patches and we find that this benefits logical connectivity in memory, compute, and magic state generation. As an example we show that the common quantum addition subroutine becomes significantly more efficient, matching or exceeding the wall-clock speeds for superconducting systems. Allowing for practical issues such as coherent noise and $1\\%$ component dropout, we estimate that full utility-scale applications (e.g. FeMoco, RSA) are supported by a QPU occupying only a few square millimetres of chip surface.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-04",
+      "score": 0.5049788090515259,
+      "similar_to": [
+        {
+          "title": "Fault-tolerant interfaces for modular quantum computing on diverse qubit platforms",
+          "id": "2510.05221",
+          "similarity": 0.862737774848938
+        },
+        {
+          "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+          "id": "2207.06431",
+          "similarity": 0.8627313375473022
+        }
+      ],
+      "summary": {
+        "summary": "High-speed, high-fidelity spin qubit shuttling has been demonstrated in silicon devices. We explore the implications for full-scale QEC in a Looped Pipeline (LoPi) architecture.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.10861",
+      "title": "Performance and Security Analysis of Noise-Aware Sequential Quantum Secret Sharing Using Single-Qudit Systems",
+      "authors": [
+        "Kartick Sutradhar"
+      ],
+      "abstract": "Sequential quantum secret sharing (QSS) with a single $d$-level quantum system offers a scalable alternative to multipartite-entanglement-based constructions. This paper presents a reproducible simulation study of a noise-aware performance model for the single-qudit sequential protocol. We model the accumulated effect of independent depolarizing errors over the sequential quantum operations and evaluate the resulting quantum bit (dit) error rate as a function of qudit dimension, participant count, and per-operation noise. We also simulate a simplified intercept-resend disturbance model based on mutually unbiased bases (MUBs). The experiments use Monte Carlo sampling with a fixed random seed and 200,000 trials per operating point. The results quantify the trade-off between increasing the number of participants and accumulated noise, and show how the dimension affects the modeled disturbance and valid-round probability. The study is an engineering-level performance evaluation, not a composable security proof.",
+      "categories": [
+        "quant-ph",
+        "cs.CR"
+      ],
+      "published": "2026-12-07",
+      "score": 0.5008800034009605,
+      "similar_to": [
+        {
+          "title": "Dynamical decoupling for superconducting qubits: a performance survey",
+          "id": "2207.03670",
+          "similarity": 0.844307005405426
+        },
+        {
+          "title": "Erasure qubits: Overcoming the $T_1$ limit in superconducting circuits",
+          "id": "2208.05461",
+          "similarity": 0.8337725400924683
+        }
+      ],
+      "summary": {
+        "summary": "Sequential quantum secret sharing (QSS) with a single $d$-level quantum system offers a scalable alternative to multipartite-entanglement-based constructions. This paper presents a reproducible simulation study of a noise-aware performance model for the single-qudit sequential protocol.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    }
+  ],
+  "all_scores": [
+    0.9875,
+    0.9704,
+    0.8816,
+    0.7037,
+    0.5939,
+    0.5287,
+    0.5219,
+    0.505,
+    0.5009,
+    0.4989,
+    0.4982,
+    0.485,
+    0.4481,
+    0.4374,
+    0.3897,
+    0.3676,
+    0.3309,
+    0.3277,
+    0.3226,
+    0.3225,
+    0.3143,
+    0.3111,
+    0.3009,
+    0.2857,
+    0.2813,
+    0.2784,
+    0.2753,
+    0.2723,
+    0.27,
+    0.2556,
+    0.2483,
+    0.247,
+    0.2431,
+    0.2408,
+    0.2386,
+    0.2303,
+    0.2281,
+    0.2252,
+    0.2163,
+    0.2158,
+    0.2019,
+    0.1989,
+    0.1825,
+    0.1795,
+    0.1734,
+    0.1698,
+    0.1651,
+    0.1633,
+    0.1623,
+    0.1609,
+    0.1472,
+    0.1459,
+    0.1446,
+    0.1442,
+    0.1421,
+    0.1312,
+    0.1272,
+    0.125,
+    0.1247,
+    0.1235,
+    0.1186,
+    0.1184,
+    0.1107,
+    0.109,
+    0.1078,
+    0.1044,
+    0.0967,
+    0.0939,
+    0.0929,
+    0.0898,
+    0.0829,
+    0.0827,
+    0.0827,
+    0.0815,
+    0.0804,
+    0.0802,
+    0.0754,
+    0.0742,
+    0.073,
+    0.0697,
+    0.0676,
+    0.0667,
+    0.0664,
+    0.065,
+    0.064,
+    0.0635,
+    0.0623,
+    0.0621,
+    0.0603,
+    0.0597,
+    0.0586,
+    0.0562,
+    0.0545,
+    0.0543,
+    0.0541,
+    0.0524,
+    0.0517,
+    0.0493,
+    0.0487,
+    0.0486,
+    0.0485,
+    0.0477,
+    0.047,
+    0.046,
+    0.0449,
+    0.0432,
+    0.0421,
+    0.0387,
+    0.0374,
+    0.0363,
+    0.0357,
+    0.0338,
+    0.0336,
+    0.0335,
+    0.0328,
+    0.0323,
+    0.0323,
+    0.0321,
+    0.0319,
+    0.0304,
+    0.0303,
+    0.03,
+    0.0299,
+    0.0295,
+    0.029,
+    0.0289,
+    0.0281,
+    0.0277,
+    0.0262,
+    0.0259,
+    0.0248,
+    0.0248,
+    0.0244,
+    0.0238,
+    0.0236,
+    0.0235,
+    0.0235,
+    0.0228,
+    0.0228,
+    0.0222,
+    0.0216,
+    0.0214,
+    0.0205,
+    0.0199,
+    0.0179,
+    0.0179,
+    0.0178,
+    0.0176,
+    0.0169,
+    0.0169,
+    0.0164,
+    0.0162,
+    0.0161,
+    0.0161,
+    0.016,
+    0.0152,
+    0.0151,
+    0.015,
+    0.0142,
+    0.0138,
+    0.0138,
+    0.0138,
+    0.0137,
+    0.0133,
+    0.0133,
+    0.0125,
+    0.0124,
+    0.0124,
+    0.0115,
+    0.0113,
+    0.0108,
+    0.0103,
+    0.0102,
+    0.01,
+    0.01,
+    0.01,
+    0.0097,
+    0.0096,
+    0.0093,
+    0.0087,
+    0.0087,
+    0.0086,
+    0.0083,
+    0.008,
+    0.0077,
+    0.0073,
+    0.0068,
+    0.0064,
+    0.0064,
+    0.0063,
+    0.0062,
+    0.0059,
+    0.0056,
+    0.0056,
+    0.0052,
+    0.005,
+    0.0049,
+    0.0045,
+    0.0039,
+    0.0033,
+    0.0027,
+    0.0024,
+    0.0022,
+    0.002,
+    0.0019,
+    0.0019,
+    0.0015,
+    0.0013,
+    0.0005
+  ]
+}
