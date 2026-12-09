@@ -1,0 +1,417 @@
+{
+  "date": "2026-12-09",
+  "n_fetched": 138,
+  "papers": [
+    {
+      "id": "2612.13470",
+      "title": "Microwave Drive and Flux Bias of Superconducting Qubits with a Single Line per Qubit",
+      "authors": [
+        "Kieran Dalton",
+        "Nessim Dridi",
+        "Vivek Dhande",
+        "Zih-Yang Chen",
+        "Dante Colao Zanuz",
+        "Ilya Besedin",
+        "Andreas Wallraff"
+      ],
+      "abstract": "Scaling superconducting quantum processors requires advances in device design and fabrication, and in delivering control signals to every qubit. Space and heat load in the cryostat limit the number of control lines, yet flux-tunable transmons usually need two per qubit. A drive line carries microwave pulses and is strongly attenuated to suppress thermal photons. A flux line carries the baseband currents that tune the qubit frequency and is only weakly attenuated, since these currents would otherwise dissipate too much heat. We combine both in one line, which couples to the superconducting quantum interference device (SQUID) of the qubit through a spiral inductor, with a mutual inductance more than ten times larger than in conventional setups, reducing the bias current and heat load. To protect the qubit from decay into this strongly coupled line, we integrate the spiral inductor into an on-chip low-pass filter and drive the qubit in the stop band of the filter. We tune and control the qubit over its full frequency range and achieve single-qubit gate errors of $6\\times10^{-4}$, coherence and flux noise comparable to conventionally wired qubits, and DC flux crosstalk below $3\\times10^{-4}$. The approach reduces the number of control lines per flux-tunable qubit from two to one while suppressing flux crosstalk and thermal noise from room temperature at the qubit frequency, using existing electronics, wiring and fabrication processes.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-08",
+      "score": 0.9897603385635748,
+      "similar_to": [
+        {
+          "title": "The Flux Qubit Revisited to Enhance Coherence and Reproducibility",
+          "id": "1508.06299",
+          "similarity": 0.8571003675460815
+        },
+        {
+          "title": "Superconducting Flux Memory for Cryogenic Applications",
+          "id": "2609.00772",
+          "similarity": 0.8557575941085815
+        }
+      ],
+      "summary": {
+        "summary": "Scaling superconducting quantum processors requires advances in device design and fabrication, and in delivering control signals to every qubit. Space and heat load in the cryostat limit the number of control lines, yet flux-tunable transmons usually need two per qubit.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.11953",
+      "title": "Blind generation of frequency-tunable shaped microwave photons through qubit-based calibration",
+      "authors": [
+        "Zhiling Wang",
+        "Takeaki Miyamura",
+        "Kotaro Uchida",
+        "Hiroto Mukai",
+        "Kohei Matsuura",
+        "Yasunobu Nakamura"
+      ],
+      "abstract": "Quantum communication between discrete quantum modules is a promising approach toward scalable quantum computing. For superconducting quantum systems, itinerant microwave photons provide a natural medium for quantum communication, and controlling temporal envelopes and frequencies of such photons is essential for realizing high-fidelity quantum interfaces. Here, we demonstrate a photon shaping protocol that generates frequency-tunable microwave photons with programmable temporal modes via calibration based on measurements performed solely on a fixed-frequency emitter qubit. By combining qubit decay and Ramsey measurements, we extract the information needed to characterize the photon envelope and instantaneous frequency, establishing a mapping between them and the applied drive parameters. This emitter-only protocol enables us to estimate the temporal envelope and instantaneous frequency of the emitted photon and to recalibrate its generation without directly measuring the propagating field, an approach we term blind photon shaping. We experimentally generate photons over a tunable frequency range of $60$ MHz with controllable temporal modes, achieving an average mode overlap of $97.5\\%$ across the tested frequencies and temporal modes. Our approach provides a hardware-efficient strategy for microwave photon shaping and offers a practical route toward scalable modular superconducting quantum networks.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-07",
+      "score": 0.8197373235870723,
+      "similar_to": [
+        {
+          "title": "Controlling the spontaneous emission of a superconducting transmon qubit",
+          "id": "0803.4490",
+          "similarity": 0.82900470495224
+        },
+        {
+          "title": "Enhancing the sensitivity of single microwave photon detection with bandwidth tunability",
+          "id": "2501.07354",
+          "similarity": 0.8254725337028503
+        }
+      ],
+      "summary": {
+        "summary": "Quantum communication between discrete quantum modules is a promising approach toward scalable quantum computing. For superconducting quantum systems, itinerant microwave photons provide a natural medium for quantum communication, and controlling temporal envelopes and frequencies of such photons is essential for realizing high-fidelity quantum interfaces.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.13536",
+      "title": "A Streaming Architecture for Quantum Error Syndrome Compression at 4 Kelvin",
+      "authors": [
+        "Panagiotis Papanikolaou",
+        "Ryan Hou",
+        "Jennifer Volk",
+        "George Tzimpragos"
+      ],
+      "abstract": "Scaling quantum computers with more qubits increases the data volume transferred through cables between the millikelvin (mK) and room-temperature (300 K) domains. Advances in cryogenic qubit control aim to nearly eliminate 300 K-to-mK (downstream) communication, leaving mK-to-300 K (upstream) communication as a bandwidth bottleneck (periodic qubit measurement and data transfer for decoding are still needed). One potential solution, assuming digital qubit readout, is an intermediate processing stage at 4 K using digital superconducting electronics, to bring all or part of the error decoding closer to the measurement target. However, resource and thermal constraints at 4 K limit the amount of processing possible, which degrades decoding accuracy. We propose IcePack, a streaming superconducting architecture for lossless quantum error syndrome compression. IcePack reduces the number of syndrome indices transmitted through spatial and temporal clustering, encodes the remaining indices more efficiently than traditional binary schemes, and microarchitecturally exploits superconducting delay elements and deep pipelines to satisfy stringent integration and thermal constraints. Our results demonstrate a 300x reduction in upstream data volume over digital readout without compression and 2.4-4x over emerging compression techniques. This contributes to a Pareto improvement, cutting per-qubit upstream thermal load by 11x and latency by 10x, all while being compatible with existing decoders and available superconductor electronics processes. Prototypes of the key system components were fabricated and experimentally validated.",
+      "categories": [
+        "cs.ET",
+        "quant-ph"
+      ],
+      "published": "2026-12-08",
+      "score": 0.7330090085507317,
+      "similar_to": [
+        {
+          "title": "Demonstrating real-time and low-latency quantum error correction with superconducting qubits",
+          "id": "2410.05202",
+          "similarity": 0.8532619476318359
+        },
+        {
+          "title": "Quantum Computer Controlled by Superconducting Digital Electronics at Millikelvin Temperature",
+          "id": "2503.09879",
+          "similarity": 0.8430038094520569
+        }
+      ],
+      "summary": {
+        "summary": "Scaling quantum computers with more qubits increases the data volume transferred through cables between the millikelvin (mK) and room-temperature (300 K) domains. Advances in cryogenic qubit control aim to nearly eliminate 300 K-to-mK (downstream) communication, leaving mK-to-300 K (upstream) communication as a bandwidth bottleneck (periodic qubit measurement and data transfer for decoding are still needed).",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.13501",
+      "title": "Unitary Reconstruction of Distant CXs",
+      "authors": [
+        "Reece Robertson",
+        "Josey Stevens",
+        "Adrian Romer",
+        "Christiane P. Koch",
+        "Sebastian Deffner"
+      ],
+      "abstract": "Geometrically constrained quantum computing units exhibit a loss in fidelity when implementing circuits that necessitate two-qubit gates between qubits that are not directly connected. Using two recently developed methods to reconstruct the unitary part of a noisy quantum channel, this work studies the degradation of fidelity in controlled-NOT operations implemented on noisy, intermediate-scale superconducting quantum hardware as a function of the physical distance between the control and target qubits. The results show that average fidelity between the reconstructed and ideal unitaries degrades as a function of distance on two IBM Heron r2 superconducting hardware devices.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-08",
+      "score": 0.673831406554653,
+      "similar_to": [
+        {
+          "title": "Evidence for the utility of quantum computing before fault tolerance",
+          "id": null,
+          "similarity": 0.823029100894928
+        },
+        {
+          "title": "Erasure qubits: Overcoming the $T_1$ limit in superconducting circuits",
+          "id": "2208.05461",
+          "similarity": 0.8226259350776672
+        }
+      ],
+      "summary": {
+        "summary": "Geometrically constrained quantum computing units exhibit a loss in fidelity when implementing circuits that necessitate two-qubit gates between qubits that are not directly connected. Using two recently developed methods to reconstruct the unitary part of a noisy quantum channel, this work studies the degradation of fidelity in controlled-NOT operations implemented on noisy, intermediate-scale superconducting quantum hardware as a function of the physical distance between the control and target qubits.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.12122",
+      "title": "Fast, High-Fidelity Qubit State Preparation and Measurement",
+      "authors": [
+        "Jiaxiang Wang",
+        "Steven A. Diaz",
+        "Zachary J. Wall",
+        "Michael Bareian",
+        "Elijah Mossman",
+        "Wesley C. Campbell",
+        "Eric R. Hudson"
+      ],
+      "abstract": "State preparation and single-shot readout of a trapped $^{133}\\mathrm{Ba}^{+}$ qubit is demonstrated in $354\\,μ\\mathrm{s}$ with an average infidelity of $\\left(5.3^{+1.1}_{-0.9}\\right)\\times 10^{-5}$ without employing motional ground-state cooling techniques. Hyperfine-resolved optical pumping prepares the ion in one of the two qubit states with an infidelity of $\\left(7^{+7}_{-3}\\right)\\times 10^{-6}$ in $10\\,μ\\mathrm{s}$, achieving a 350-fold speedup over the previous trapped-ion fidelity benchmark. Four sequentially optimized, optical pulses shelve a Doppler-cooled ion into a metastable state with high fidelity, enabling reliable discrimination between the two qubit states with only $300\\,μ\\mathrm{s}$ of laser-induced fluorescence detection. This technique furnishes rapid, high-fidelity preparation and readout of this leading ion species even in the presence of hundreds of motional phonons.",
+      "categories": [
+        "quant-ph",
+        "physics.atom-ph",
+        "physics.ins-det"
+      ],
+      "published": "2026-12-07",
+      "score": 0.6658929029792087,
+      "similar_to": [
+        {
+          "title": "Realizing Rapid, High-Fidelity, Single-Shot Dispersive Readout of Superconducting Qubits",
+          "id": "1701.06933",
+          "similarity": 0.8749578595161438
+        },
+        {
+          "title": "Rapid high-fidelity multiplexed readout of superconducting qubits",
+          "id": "1801.07904",
+          "similarity": 0.8669664859771729
+        }
+      ],
+      "summary": {
+        "summary": "State preparation and single-shot readout of a trapped $^{133}\\mathrm{Ba}^{+}$ qubit is demonstrated in $354\\,μ\\mathrm{s}$ with an average infidelity of $\\left(5.3^{+1.1}_{-0.9}\\right)\\times 10^{-5}$ without employing motional ground-state cooling techniques. Hyperfine-resolved optical pumping prepares the ion in one of the two qubit states with an infidelity of $\\left(7^{+7}_{-3}\\right)\\times 10^{-6}$ in $10\\,μ\\mathrm{s}$, achieving a 350-fold speedup over the previous trapped-ion fidelity benchmark.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.12161",
+      "title": "HINT: Reducing Memory Overheads in a Disaggregated Quantum Memory Hierarchy",
+      "authors": [
+        "Suhas Vittal",
+        "Moinuddin Qureshi"
+      ],
+      "abstract": "Fault-Tolerant Quantum Computers (FTQCs) use error correction to protect program qubits throughout program execution. Modern FTQC architectures use the surface code for computation. However, as the surface code inefficiently stores program qubits, FTQCs instead use Quantum Low Density Parity Check (QLDPC) codes for efficiently storing idle program qubits. The surface code compute subsystem and QLDPC code memory subsystem form a memory hierarchy. Ideally, the compute subsystem should be fast to maximize performance. The memory subsystem should have high capacity to store many program qubits. Unfortunately, no single hardware platform currently supports both high instruction throughput and high capacity. In this paper, we study FTQCs with a disaggregated memory hierarchy, where the compute subsystem is implemented using hardware capable of high instruction throughput (e.g., superconducting) and the memory subsystem is implemented using hardware capable of achieving high capacity (e.g., neutral atom). In a disaggregated FTQC (DA-FTQC), the memory subsystem is 1000x slower than the compute subsystem. Our studies find that high memory access latency coupled with suboptimal memory access scheduling causes DA-FTQCs to be 13.4x slower than an idealized (fast and high capacity) FTQC. To this end, we propose the High-Intensity (HINT) memory access scheduler. HINT optimizes the memory stream for (1) compute intensity, or the amount of computation done per memory access, and (2) memory-level parallelism, or the amount of memory accesses done concurrently. HINT reduces the slowdown of a DA-FTQC relative to ideal from 13.4x to 1.8x, bridging 93.7% of the performance gap.",
+      "categories": [
+        "quant-ph",
+        "cs.AR"
+      ],
+      "published": "2026-12-07",
+      "score": 0.6244243090023786,
+      "similar_to": [
+        {
+          "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+          "id": "2308.07915",
+          "similarity": 0.8484781980514526
+        },
+        {
+          "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+          "id": "2207.06431",
+          "similarity": 0.8365100622177124
+        }
+      ],
+      "summary": {
+        "summary": "Fault-Tolerant Quantum Computers (FTQCs) use error correction to protect program qubits throughout program execution. Modern FTQC architectures use the surface code for computation.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.12653",
+      "title": "Rabi-Meissner response of a superconducting qubit",
+      "authors": [
+        "Vincent Cai",
+        "Thomas J. Maldonado",
+        "Hakan E. Türeci",
+        "Alejandro W. Rodriguez"
+      ],
+      "abstract": "Coherent manipulation of superconducting quantum circuits necessitates predictive models for their dynamic electromagnetic properties, yet a unified framework capturing both the Meissner effect and Rabi oscillations remains absent from the literature. We introduce a self-consistent minimal model incorporating both phenomena and simulate their interplay in a charge qubit under weak periodic dipole driving.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.supr-con"
+      ],
+      "published": "2026-12-08",
+      "score": 0.5410663543411516,
+      "similar_to": [
+        {
+          "title": "Cavity quantum electrodynamics for superconducting electrical circuits: an architecture for quantum computation",
+          "id": null,
+          "similarity": 0.8313582539558411
+        },
+        {
+          "title": "Characterization of drive-induced unwanted state transitions in superconducting circuits",
+          "id": "2506.24070",
+          "similarity": 0.8242709636688232
+        }
+      ],
+      "summary": {
+        "summary": "Coherent manipulation of superconducting quantum circuits necessitates predictive models for their dynamic electromagnetic properties, yet a unified framework capturing both the Meissner effect and Rabi oscillations remains absent from the literature. We introduce a self-consistent minimal model incorporating both phenomena and simulate their interplay in a charge qubit under weak periodic dipole driving.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    }
+  ],
+  "all_scores": [
+    0.9898,
+    0.8197,
+    0.733,
+    0.6738,
+    0.6659,
+    0.6244,
+    0.5411,
+    0.4988,
+    0.4104,
+    0.3692,
+    0.2949,
+    0.2901,
+    0.2816,
+    0.2615,
+    0.2596,
+    0.2267,
+    0.2251,
+    0.204,
+    0.1941,
+    0.1664,
+    0.1658,
+    0.1624,
+    0.1467,
+    0.1377,
+    0.1356,
+    0.1341,
+    0.1341,
+    0.133,
+    0.1266,
+    0.1214,
+    0.1173,
+    0.1172,
+    0.1086,
+    0.1071,
+    0.1064,
+    0.0992,
+    0.095,
+    0.0895,
+    0.0893,
+    0.0857,
+    0.0848,
+    0.0831,
+    0.0824,
+    0.0787,
+    0.0783,
+    0.0771,
+    0.0747,
+    0.0691,
+    0.0664,
+    0.0645,
+    0.0636,
+    0.0621,
+    0.0603,
+    0.0589,
+    0.0561,
+    0.0543,
+    0.0543,
+    0.0518,
+    0.0497,
+    0.0475,
+    0.0466,
+    0.0457,
+    0.0441,
+    0.0433,
+    0.041,
+    0.0383,
+    0.037,
+    0.0365,
+    0.036,
+    0.0359,
+    0.0345,
+    0.0289,
+    0.028,
+    0.0267,
+    0.0265,
+    0.0259,
+    0.0246,
+    0.0244,
+    0.0242,
+    0.0231,
+    0.0226,
+    0.0218,
+    0.0218,
+    0.0208,
+    0.0201,
+    0.0199,
+    0.0192,
+    0.0191,
+    0.019,
+    0.0174,
+    0.0165,
+    0.0162,
+    0.0162,
+    0.0158,
+    0.0158,
+    0.0156,
+    0.0149,
+    0.0148,
+    0.0148,
+    0.0145,
+    0.0135,
+    0.0134,
+    0.0133,
+    0.0127,
+    0.0118,
+    0.0114,
+    0.0105,
+    0.0102,
+    0.01,
+    0.01,
+    0.0097,
+    0.0096,
+    0.0096,
+    0.0087,
+    0.0081,
+    0.0078,
+    0.0075,
+    0.0075,
+    0.0074,
+    0.0074,
+    0.0068,
+    0.0068,
+    0.0066,
+    0.0065,
+    0.0061,
+    0.0051,
+    0.0049,
+    0.0046,
+    0.0046,
+    0.0046,
+    0.0045,
+    0.0041,
+    0.004,
+    0.0036,
+    0.0028,
+    0.0018,
+    0.0012,
+    0.0009
+  ]
+}
