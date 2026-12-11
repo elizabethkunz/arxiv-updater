@@ -1,0 +1,555 @@
+{
+  "date": "2026-12-11",
+  "n_fetched": 167,
+  "papers": [
+    {
+      "id": "2612.16620",
+      "title": "Andreev Spectroscopy via Higher Levels of a Superconducting Gatemon Qubit",
+      "authors": [
+        "David Feldstein-Bofill",
+        "Zhenhai Sun",
+        "Ksenia Shagalov",
+        "Shikhar Singh",
+        "Jacob Hastrup",
+        "Landry Bretheau",
+        "Valla Fatemi",
+        "Svend Krøjer",
+        "Morten Kjaergaard"
+      ],
+      "abstract": "The energy spectrum of a superconducting qubit carries information about the transmission channels of its Josephson junction. However, the lowest transitions provide limited information about the underlying channel distribution. Here, we use multilevel spectroscopy of a qubit with a gate-tunable semiconductor weak link to reconstruct individual channel transmissions. Transitions up to the fifth excited state reveal smoothly evolving channel trajectories and predominantly sequential channel opening under electrostatic gating. We further derive analytical relations between the qubit spectrum and the first three transmission power sums, allowing us to infer the microscopic channel structure without fitting individual transmissions. Finally, we include finite-length corrections, which do not change the qualitative channel evolution but modify the inferred transmission values.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ],
+      "published": "2026-12-10",
+      "score": 0.9412287832340834,
+      "similar_to": [
+        {
+          "title": "Coherent Josephson qubit suitable for scalable quantum integrated circuits",
+          "id": "1304.2322",
+          "similarity": 0.8345422148704529
+        },
+        {
+          "title": "Electric field spectroscopy of material defects in transmon qubits",
+          "id": "1909.09749",
+          "similarity": 0.8342299461364746
+        }
+      ],
+      "summary": {
+        "summary": "The energy spectrum of a superconducting qubit carries information about the transmission channels of its Josephson junction. However, the lowest transitions provide limited information about the underlying channel distribution.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.15719",
+      "title": "Compact high-Q Terahertz Resonators: HTSC versus BCS Reflectors",
+      "authors": [
+        "A. Terentiev",
+        "E. S. Zhukova",
+        "A. E. Parafin",
+        "D. V. Masterov",
+        "S. A. Pavlov",
+        "A. Melentev",
+        "V. S. Stolyarov",
+        "V. Neverov",
+        "A. Krasavin",
+        "N. Kononova",
+        "A. Vagov",
+        "B. P. Gorshunov"
+      ],
+      "abstract": "We report a comprehensive terahertz study of a monolithic Fabry-Perot resonator employing YBCO high-temperature superconducting films as reflectors. Building on earlier single-plate YBCO etalons, we resolve narrow resonances in the lower THz band and compare their frequency- and temperature-dependent performance with published data on the resonator based on the Bardeen-Cooper-Schrieffer superconducting MoRe films. The resonator consists of 30-nm-thick YBCO films deposited on both sides of a 0.45-mm-thick crystalline sapphire substrate, maintaining substrate-defined mirror parallelism without the need for alignment systems. Using time-domain spectroscopy and high-resolution backward-wave oscillator spectroscopy, we investigate the transmission spectra of the resonator across the frequency range 5-55 cm$^{-1}$ (0.15-1.65 THz) and temperatures from 5 to 300 K, with resolved resonances from 7 to 33 cm$^{-1}$. Below Tc=89 K, the transmission resonances narrow markedly. At 5 K, selected resonances exhibit linewidths down to 0.043 cm$^{-1}$, quality factors Q=150-300, and peak power transmittances of 0.47-7.3%. Quality factors of order 100 persist near 50 K. Comparison with a previously investigated MoRe-based resonator reveals a frequency-dependent trade-off: MoRe provides greater peak transmittance at low frequencies, whereas at 28.9 cm$^{-1}$ (0.87 THz), the YBCO device exhibits both a higher quality factor (260 vs 30) and greater peak transmittance (7.3% vs 1.6%). These results demonstrate the potential of high-temperature superconducting films for monolithic THz resonators operating over an extended frequency range and at temperatures substantially above those accessible to superconducting MoRe mirrors, providing a basis for selecting superconducting mirrors for THz applications.",
+      "categories": [
+        "cond-mat.supr-con"
+      ],
+      "published": "2026-12-09",
+      "score": 0.7786557441749664,
+      "similar_to": [
+        {
+          "title": "High-Q superconducting microwave resonators using MBE titanium nitride",
+          "id": "2607.15230",
+          "similarity": 0.8306320905685425
+        },
+        {
+          "title": "Materials loss measurements using superconducting microwave resonators",
+          "id": "2006.04718",
+          "similarity": 0.8237555027008057
+        }
+      ],
+      "summary": {
+        "summary": "We report a comprehensive terahertz study of a monolithic Fabry-Perot resonator employing YBCO high-temperature superconducting films as reflectors. Building on earlier single-plate YBCO etalons, we resolve narrow resonances in the lower THz band and compare their frequency- and temperature-dependent performance with published data on the resonator based on the Bardeen-Cooper-Schrieffer superconducting MoRe films.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.16538",
+      "title": "Banana codes: High-Rate Planar Quantum Error Correction",
+      "authors": [
+        "Yosi Atia",
+        "Dorit Aharonov",
+        "Zvika Brakerski",
+        "Maor Shutman",
+        "Oded Kenneth",
+        "Netanel Lindner",
+        "Omri Golan"
+      ],
+      "abstract": "We introduce Banana codes, a family of non-CSS $[[5\\ell,2\\ell,3]]$ ($\\ell\\geq 3$) quantum error-correcting codes, exhibiting favorable qubit overhead and connectivity requirements for near-term implementations. The codes admit a highly local block-like structure, where a pair of logical qubits is supported around each of $\\ell$ five-qubit banana-shaped unit cells of a heavy-hexagonal lattice. Accordingly, the codes have a local distance 3: any number of sufficiently separated errors can be corrected with a local decoder, and the marginal probability for a logical error on any specified logical qubit is independent of the code size $\\ell$. With weight-5 stabilizers, the $40\\%$ encoding rate of Banana codes nearly saturates an asymptotic upper bound of $\\approx42.9\\%$, and exceeds the $1/3$ upper bound on weight-5, distance-3 CSS codes. Globally, the codes are defined on tori (or 1-dimensional strips or Möbius strips), which can be cut to obtain a planar code with asymptotically unchanged rate. We construct two fault-tolerant syndrome extraction circuits that preserve the high rate and locality of the codes. The first circuit has a net rate $2/11$, including syndrome and flag qubits, and a (bulk) planar connectivity graph with maximal degree four, suited for existing super-conducting qubit platforms. The second circuit uses mutual-flagging to achieve a higher net rate $1/4$, at the cost of a thickness-2 connectivity graph with maximal degree six. This circuit is suited for trapped ion and neutral atom platforms, as well as upcoming super-conducting qubit devices with top and bottom couplers. Both circuits are benchmarked in memory simulations at physical error rate $p=10^{-3}$ and different idle error rates, showing logical error rates per logical qubit per round close to those of the distance-3 surface code, while maintaining $3.1\\times$ and $4.3\\times$ improvements in net rate.",
+      "categories": [
+        "quant-ph",
+        "cs.ET"
+      ],
+      "published": "2026-12-10",
+      "score": 0.6734682862439949,
+      "similar_to": [
+        {
+          "title": "Quantum error correction at ultra-low overhead",
+          "id": "2608.02773",
+          "similarity": 0.8955883979797363
+        },
+        {
+          "title": "Multivariate Bicycle Codes",
+          "id": "2406.19151",
+          "similarity": 0.8839782476425171
+        }
+      ],
+      "summary": {
+        "summary": "We introduce Banana codes, a family of non-CSS $[[5\\ell,2\\ell,3]]$ ($\\ell\\geq 3$) quantum error-correcting codes, exhibiting favorable qubit overhead and connectivity requirements for near-term implementations. The codes admit a highly local block-like structure, where a pair of logical qubits is supported around each of $\\ell$ five-qubit banana-shaped unit cells of a heavy-hexagonal lattice.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.17296",
+      "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
+      "authors": [
+        "Xinru Tang",
+        "Omprakash Chandra",
+        "Abhikbrata Sarkar",
+        "Ji Zou",
+        "Jelena Klinovaja",
+        "Gavin K. Brennen",
+        "Daniel Loss"
+      ],
+      "abstract": "High-rate quantum low-density parity-check (qLDPC) codes can reduce the spacetime overhead of large-scale fault-tolerant quantum computing compared with surface codes, but their nonlocal checks are difficult to realize in planar spin-qubit arrays. We develop an optimization protocol to map stabilizer codes onto $2\\times N$ and $3\\times N$ quantum dot arrays equipped with conveyor mode shuttling. In order to take into account realistic device disorder, we develop a device-specific circuit-level noise model, which captures the coherent and spatiotemporally correlated nature of the noise. On a $54$-dot spin qubit device, we map various small qLDPC codes, including color codes, surface codes, a quantum Reed-Muller code, etc. Circuit-level memory simulations of these codes are done under the developed noise model including dynamical decoupling pulse sequences, while SPAM errors are treated as stochastic Pauli errors. We find that coherent correlated errors produce higher logical failure rates (LFR) than their Pauli-twirled counterparts for $[[7,1,3]], [[12,2,3]]_{\\text{BB}} \\text{ and } [[12,3,3]]$. We investigate the threshold device parameters for break-even performance of all codes, which suggests that shuttling faster than 2 m/s, CZ gates shorter than 260 ns, pulse errors below $3\\times10^{-3}$ are required, while readouts as long as 30 $μ$s remain tolerable. Finally, we discuss logical Bell state preparation between two logical qubits of $[[12,2,3]]_{\\text{BB}}$ code, which fits within the same device architecture, pointing to fault-tolerant logic on near-term spin-qubit devices.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-10",
+      "score": 0.6377189020662491,
+      "similar_to": [
+        {
+          "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+          "id": "2308.07915",
+          "similarity": 0.8817890286445618
+        },
+        {
+          "title": "Breakeven demonstration of quantum low-density parity-check codes",
+          "id": "2606.06455",
+          "similarity": 0.873680830001831
+        }
+      ],
+      "summary": {
+        "summary": "High-rate quantum low-density parity-check (qLDPC) codes can reduce the spacetime overhead of large-scale fault-tolerant quantum computing compared with surface codes, but their nonlocal checks are difficult to realize in planar spin-qubit arrays. We develop an optimization protocol to map stabilizer codes onto $2\\times N$ and $3\\times N$ quantum dot arrays equipped with conveyor mode shuttling.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.16311",
+      "title": "Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information",
+      "authors": [
+        "Ming-Yuan Liang",
+        "Hao-Wen Cheng",
+        "Yu-Hao Deng",
+        "Cheng-Cheng Yu",
+        "Zi-Han Chen",
+        "Chao-Yang Lu",
+        "Jian-Wei Pan"
+      ],
+      "abstract": "Atom loss provides a valuable source of error information for fault-tolerant neutral-atom quantum computing. In practice, however, loss is often detected only at readout, leaving its occurrence time and associated error propagation uncertain. Here we introduce \\texttt{LA-CNN}, a loss-aware neural decoder that directly infers logical errors from syndromes and delayed erasure heralds, eliminating the need for shot-dependent error-model reconstruction and iterative decoding. In circuit-level simulations of the \\bbcode{} bivariate bicycle quantum LDPC code, \\texttt{LA-CNN} achieves a per-round, per-logical-qubit error rate of $3.9\\times 10^{-8}$ at a physical error rate of $10^{-3}$ with a 60\\% loss fraction, outperforming uniform-mixture Relay-BP by a factor of 4.4 and approaching the performance of an oracle decoder with access to exact loss timing. A fixed computational graph enables single-shot decoding of six syndrome rounds on a consumer GPU with a mean latency of $0.249\\,\\mathrm{ms}$ and a 99th-percentile latency of $0.306\\,\\mathrm{ms}$. Furthermore, stateless sliding-window inference sustains decoding over 9,216 rounds with constant inference memory and no appreciable degradation in the effective per-round logical error rate. These results demonstrate the potential of learned decoding to reconcile accuracy, predictable latency, and continuous operation in loss-dominated, high-rate quantum error correction.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-10",
+      "score": 0.5616199929720791,
+      "similar_to": [
+        {
+          "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+          "id": "2308.07915",
+          "similarity": 0.8499752283096313
+        },
+        {
+          "title": "Quantum error correction at ultra-low overhead",
+          "id": "2608.02773",
+          "similarity": 0.842157244682312
+        }
+      ],
+      "summary": {
+        "summary": "Atom loss provides a valuable source of error information for fault-tolerant neutral-atom quantum computing. In practice, however, loss is often detected only at readout, leaving its occurrence time and associated error propagation uncertain.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.17313",
+      "title": "Three-dimensional coherent transport of neutral-atom qubit arrays",
+      "authors": [
+        "Yu-Cheng Duan",
+        "Huai-Fei Liang",
+        "Zi-Feng Li",
+        "Hao-Nan Lin",
+        "Zhou-Chen Deng",
+        "Qi Zhang",
+        "Xiang-Can Cheng",
+        "You Li",
+        "Tai-Ran Hu",
+        "Le-Tian Zheng",
+        "Yi-Chen Zhu",
+        "Tian-Cheng Zhang",
+        "Qian Tan",
+        "Jun Rui",
+        "Rui Lin",
+        "Ming-Cheng Chen",
+        "Yu-Hao Deng",
+        "Chao-Yang Lu",
+        "Jian-Wei Pan"
+      ],
+      "abstract": "The ability to physically move qubits while preserving their quantum states is a defining feature of neutral-atom quantum processors, enabling dynamically reconfigurable quantum interactions and circuits. Yet coherent transport has so far been confined to a single focal plane, where routing congestion and a finite field of view limit scaling. Here we demonstrate coherent out-of-plane qubit transport and programmable, parallel three-dimensional reconfiguration of neutral-atom arrays. These capabilities are enabled by a new hologram generation framework that reduces target-phase errors by a factor of 44 relative to existing phase-controlled methods while synthesizing holograms in realtime. We demonstrate the versatility of this approach across both alkali and alkaline-earth atomic platforms. In 87Rb arrays trapped in non-magic-wavelength tweezers, we establish coherent axial transport of the qubits and retain 98.5% of the echo contrast over a cumulative distance of 30 μm. In 88Sr arrays, we demonstrate dense three-dimensional structure assembly, parallel interlayer block permutations with per-atom retention probabilities above 99.8%, and layer-selective state manipulation with success probabilities above 95%. Together, these results lay the groundwork for neutral-atom array experiments beyond planar architectures.",
+      "categories": [
+        "quant-ph",
+        "physics.atom-ph"
+      ],
+      "published": "2026-12-10",
+      "score": 0.5163441256862278,
+      "similar_to": [
+        {
+          "title": "Quantum crosstalk cancellation for fast entangling gates and improved multi-qubit performance",
+          "id": "2106.00675",
+          "similarity": 0.8186421990394592
+        },
+        {
+          "title": "Demonstrating a long-coherence dual-rail erasure qubit using tunable transmons",
+          "id": "2307.08737",
+          "similarity": 0.8165096044540405
+        }
+      ],
+      "summary": {
+        "summary": "The ability to physically move qubits while preserving their quantum states is a defining feature of neutral-atom quantum processors, enabling dynamically reconfigurable quantum interactions and circuits. Yet coherent transport has so far been confined to a single focal plane, where routing congestion and a finite field of view limit scaling.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.17131",
+      "title": "A Distributed Fault-Tolerant Quantum Computing Architecture Matching Monolithic Running Times",
+      "authors": [
+        "Aharon Brodutch",
+        "Andrii Maksymov",
+        "Dhruv Devulapalli",
+        "Jeremy Sage",
+        "John Chiaverini",
+        "Nicolas Delfosse"
+      ],
+      "abstract": "A distributed quantum computer is composed of modules that can be fabricated, tested and replaced independently, but distributing entanglement between them can slow down quantum algorithms. We present a distributed architecture for fault-tolerant quantum computing with trapped ions based on the walking cat architecture (WCA). We show that quantum Hamiltonian simulation circuits with 418 logical qubits can be executed over 19 modules with the same expected runtime as the monolithic WCA, using Bell states with 97.6% fidelity and entanglement distribution rates of 2.1 kHz per module, close to experimentally demonstrated values.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-10",
+      "score": 0.5098097388676539,
+      "similar_to": [
+        {
+          "title": "Fault-tolerant interfaces for modular quantum computing on diverse qubit platforms",
+          "id": "2510.05221",
+          "similarity": 0.8654548525810242
+        },
+        {
+          "title": "Lattice surgery with Bell measurements: Modular fault-tolerant quantum computation at low entanglement cost",
+          "id": "2510.13541",
+          "similarity": 0.8356572389602661
+        }
+      ],
+      "summary": {
+        "summary": "A distributed quantum computer is composed of modules that can be fabricated, tested and replaced independently, but distributing entanglement between them can slow down quantum algorithms. We present a distributed architecture for fault-tolerant quantum computing with trapped ions based on the walking cat architecture (WCA).",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.17014",
+      "title": "Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction",
+      "authors": [
+        "J. Chen",
+        "Y. Jing",
+        "D. Niu",
+        "E. Xiong",
+        "W. Geng",
+        "C. Zhu",
+        "J. Liu",
+        "X. Lv"
+      ],
+      "abstract": "Neutral-atom quantum processors provide a scalable platform for fault-tolerant quantum computing, with atom loss representing a primary physical error mechanism. Lost atoms complicate syndrome decoding and must be actively replaced before vacancies accumulate. We address both challenges on surface codes with a single causal, multi-scale convolutional architecture, ASCEND. Progressively grown from distance 3 to 19 with favorable depth scaling, ASCEND reduces the logical error rate at distance 19 to 0.15 times that of envelope matching and 0.44 times that of its correlated variant under circuit-level noise. With final-readout loss flags, its effective loss distance scales nearly as $d$. Using only feed-forward convolutions without recurrent state, ASCEND decodes continuously in a streaming mode by evaluating each round once and maintains a stable logical error per round over 1,025 rounds at distance 9. We further explore using ASCEND for closed-loop atom replacement by adding an output head that estimates per-site loss probabilities. At $d=7$ under a projected rubidium noise model with a one-round feedback delay, this approach nearly halves the logical error per round compared with the best periodic schedule, while requiring only about one-sixth as many replacements. A single neural architecture therefore has the potential to unify scalable decoding and closed-loop control for neutral-atom qubits.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-10",
+      "score": 0.5071371870010223,
+      "similar_to": [
+        {
+          "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+          "id": "2207.06431",
+          "similarity": 0.8502979278564453
+        },
+        {
+          "title": "Quantum error correction below the surface code threshold",
+          "id": "2408.13687",
+          "similarity": 0.8373932838439941
+        }
+      ],
+      "summary": {
+        "summary": "Neutral-atom quantum processors provide a scalable platform for fault-tolerant quantum computing, with atom loss representing a primary physical error mechanism. Lost atoms complicate syndrome decoding and must be actively replaced before vacancies accumulate.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.17243",
+      "title": "Parallel embedding for efficient magic in high-rate qLDPC codes",
+      "authors": [
+        "Friederike Butt",
+        "Kaavya Sahay",
+        "Gefen Baranes",
+        "Rohan Mehta",
+        "Mikhail D. Lukin"
+      ],
+      "abstract": "High-rate quantum low-density parity-check (qLDPC) codes have the potential to significantly reduce the overhead required to protect quantum information by storing many logical qubits within a single block of physical qubits. However, performing universal operations on selected logical qubits in these qLDPC codes without losing their encoding advantage is challenging. We introduce a new framework for efficient addressable non-Clifford magic operations on high-rate codes. Our approach is based on embedding small codes into larger qLDPC code blocks. By first reliably preparing small codes in specific resource states using magic-state cultivation, we can, under certain conditions, assign the qubits of the cultivated small codes to positions in a larger host code, enabling postselected code switching while preserving logical information. Selected logical gates on an identical data qLDPC code can then be implemented by transversal entanglement of the host code followed by its measurement. We use our approach to design high-fidelity addressable $\\mathrm{T}$, $\\sqrt{\\mathrm{T}}$, $\\mathrm{CS}$ and $\\mathrm{CC}Z$ gates on a range of code families including bicycle, tricycle, and ultra-high-rate codes, demonstrating savings of up to a factor of 8 in spacetime volume and up to a factor of 40 in logical error rate compared to state-of-the-art protocols. Further, these components can be integrated into arithmetic and quantum-simulation circuits, resulting in significant reductions in algorithmic spacetime overhead and accumulated logical error. Our results establish a new route towards spacetime efficient fault-tolerant quantum computation with high-rate qLDPC codes.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-10",
+      "score": 0.5064858004464855,
+      "similar_to": [
+        {
+          "title": "Multivariate Bicycle Codes",
+          "id": "2406.19151",
+          "similarity": 0.8896825909614563
+        },
+        {
+          "title": "Breakeven demonstration of quantum low-density parity-check codes",
+          "id": "2606.06455",
+          "similarity": 0.8852993249893188
+        }
+      ],
+      "summary": {
+        "summary": "High-rate quantum low-density parity-check (qLDPC) codes have the potential to significantly reduce the overhead required to protect quantum information by storing many logical qubits within a single block of physical qubits. However, performing universal operations on selected logical qubits in these qLDPC codes without losing their encoding advantage is challenging.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    }
+  ],
+  "all_scores": [
+    0.9412,
+    0.7787,
+    0.6735,
+    0.6377,
+    0.5616,
+    0.5163,
+    0.5098,
+    0.5071,
+    0.5065,
+    0.4543,
+    0.4102,
+    0.3999,
+    0.3925,
+    0.3897,
+    0.3846,
+    0.3742,
+    0.3718,
+    0.3582,
+    0.3163,
+    0.3067,
+    0.2728,
+    0.2702,
+    0.2683,
+    0.2391,
+    0.2385,
+    0.2359,
+    0.231,
+    0.2224,
+    0.2202,
+    0.2167,
+    0.1888,
+    0.174,
+    0.1677,
+    0.1625,
+    0.1598,
+    0.1579,
+    0.1527,
+    0.152,
+    0.1469,
+    0.1453,
+    0.1375,
+    0.1128,
+    0.1109,
+    0.109,
+    0.1088,
+    0.0994,
+    0.0993,
+    0.0986,
+    0.0954,
+    0.0889,
+    0.0873,
+    0.0847,
+    0.0839,
+    0.0814,
+    0.0812,
+    0.0806,
+    0.08,
+    0.0781,
+    0.0759,
+    0.0758,
+    0.0744,
+    0.0729,
+    0.0728,
+    0.0727,
+    0.0721,
+    0.0716,
+    0.0707,
+    0.0695,
+    0.0678,
+    0.0676,
+    0.0671,
+    0.0622,
+    0.0617,
+    0.0614,
+    0.0585,
+    0.0573,
+    0.0565,
+    0.053,
+    0.053,
+    0.0518,
+    0.0509,
+    0.0502,
+    0.0436,
+    0.0435,
+    0.0424,
+    0.0417,
+    0.0392,
+    0.0389,
+    0.0384,
+    0.0364,
+    0.0361,
+    0.036,
+    0.0338,
+    0.0336,
+    0.0333,
+    0.0331,
+    0.0328,
+    0.0324,
+    0.0305,
+    0.03,
+    0.0299,
+    0.0297,
+    0.0289,
+    0.0286,
+    0.0285,
+    0.0281,
+    0.0269,
+    0.0259,
+    0.0249,
+    0.0248,
+    0.0244,
+    0.0236,
+    0.0225,
+    0.0217,
+    0.0206,
+    0.0206,
+    0.0204,
+    0.0199,
+    0.0194,
+    0.0189,
+    0.0184,
+    0.0181,
+    0.0179,
+    0.0177,
+    0.0174,
+    0.0173,
+    0.0167,
+    0.0161,
+    0.0158,
+    0.0158,
+    0.0156,
+    0.0153,
+    0.015,
+    0.015,
+    0.0148,
+    0.0147,
+    0.0142,
+    0.0141,
+    0.0134,
+    0.0124,
+    0.0118,
+    0.0116,
+    0.0114,
+    0.011,
+    0.0103,
+    0.0099,
+    0.0089,
+    0.0082,
+    0.0082,
+    0.0074,
+    0.0069,
+    0.0063,
+    0.0059,
+    0.0058,
+    0.0055,
+    0.0049,
+    0.0049,
+    0.0047,
+    0.0045,
+    0.0038,
+    0.0035,
+    0.0029,
+    0.0029,
+    0.0019,
+    0.0019,
+    0.0017,
+    0.0014
+  ]
+}
