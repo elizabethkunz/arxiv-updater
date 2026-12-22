@@ -1,0 +1,645 @@
+{
+  "date": "2026-12-22",
+  "n_fetched": 303,
+  "papers": [
+    {
+      "id": "2612.33779",
+      "title": "All-microwave reset of fixed-frequency transmon qubits by resolved cavity-sideband cooling",
+      "authors": [
+        "Jingjing Hu",
+        "Dengfeng Li",
+        "Shuoming An"
+      ],
+      "abstract": "Superconducting quantum processors require fast reset between operations. Fixed-frequency transmons lack a frequency tuning knob, and a parity selection rule suppresses weak linear drives on their qubit-cavity doublet. Building on cavity-assisted bath engineering, we propose a computational-subspace reset protocol that uses only the existing XY and readout lines. A resonant Rabi tone dresses the qubit, a red sideband tone converts the dispersive coupling into an effective exchange, and cavity loss cools the driven system into its dark dressed state. A calibrated sequence drains the cavity displacement before ramping off the Rabi tone and applying a phase-locked pulse to reach the bare ground state. For a qubit target this order matters. The earlier cavity-initialization sequence used the reverse. In simulations with a complete transmon-cavity Hamiltonian, an optimized waveform resets the computational subspace in a few microseconds, with a residual excited-state population of order a thousandth under realistic relaxation, dephasing, and thermal photons. The protocol requires no additional control line, tunable element, auxiliary mode, or calibrated pulse on the leakage transition. Its practical advantage is hardware simplicity rather than speed. The quoted duration excludes the cavity pre-drain and the separate removal of pre-existing leakage, and the cavity must start near vacuum.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-21",
+      "score": 0.9203102052775074,
+      "similar_to": [
+        {
+          "title": "Fast Reset and Suppressing Spontaneous Emission of a Superconducting Qubit",
+          "id": "1003.0142",
+          "similarity": 0.8692029714584351
+        },
+        {
+          "title": "On-demand driven dissipation for cavity reset and cooling",
+          "id": "2310.16785",
+          "similarity": 0.8667788505554199
+        }
+      ],
+      "summary": {
+        "summary": "Superconducting quantum processors require fast reset between operations. Fixed-frequency transmons lack a frequency tuning knob, and a parity selection rule suppresses weak linear drives on their qubit-cavity doublet.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.32813",
+      "title": "Unified Picture of Gate Errors from Qubit-Defect Interactions",
+      "authors": [
+        "Moein Malekakhlagh",
+        "Jerry Tersoff"
+      ],
+      "abstract": "We present a comprehensive quantitative analysis of the impact of parasitic two-level-system (TLS) defects on gate performance in superconducting quantum computers. Using time-dependent perturbation theory we show that qubit-TLS coupling causes a dominant swap error accompanied by a phase-shift error that is much less significant. A major result of this work is a universal model for gate error: the ''error cross section'', defined as the TLS-induced error integrated over TLS-qubit detuning, is $\\simπg_{qt}^2 τ_g$, depending only on the qubit-TLS coupling strength $g_{qt}$ and gate time $τ_g$. Although the error profile as a function of detuning depends strongly on the details of the gate control, the error scales simply as $g_{qt}^2$ with coupling strength, and the integrated error remains approximately invariant across gate-control protocols. We perform extensive numerical simulations of representative single-qubit and two-qubit gates, finding excellent agreement with the model prediction. TLSs on the two-qubit coupler cause much weaker errors, but they also obey the $g_{qt}^2$ scaling.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-20",
+      "score": 0.8703796350214204,
+      "similar_to": [
+        {
+          "title": "Scalable and Site-Specific Frequency Tuning of Two-Level System Defects in Superconducting Qubit Arrays",
+          "id": "2503.04702",
+          "similarity": 0.8810744285583496
+        },
+        {
+          "title": "Crosstalk In Contemporary Quantum Devices",
+          "id": "2605.26528",
+          "similarity": 0.8603298664093018
+        }
+      ],
+      "summary": {
+        "summary": "We present a comprehensive quantitative analysis of the impact of parasitic two-level-system (TLS) defects on gate performance in superconducting quantum computers. Using time-dependent perturbation theory we show that qubit-TLS coupling causes a dominant swap error accompanied by a phase-shift error that is much less significant.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.31973",
+      "title": "Resonant single-qubit gates by transverse flux modulation at the sweet spot of an asymmetric SQUID transmon",
+      "authors": [
+        "Jingjing Hu",
+        "Dengfeng Li",
+        "Shuoming An"
+      ],
+      "abstract": "It is commonly taken for granted that only capacitive coupling can drive transverse transitions of a transmon qubit, while its flux line merely shifts the frequency. For a symmetric SQUID, the superconducting loop of two Josephson junctions that makes the qubit tunable, charge parity forbids flux modulation from driving transitions at zero offset charge. We show that inductive coupling drives them as well: once the SQUID is made deliberately asymmetric, the flux line itself drives Rabi oscillations. The asymmetry adds a transverse term that has been part of the transmon Hamiltonian since its introduction; we establish this term as a qubit drive and give its strength in closed form. The same channel supports single-qubit gates. A 15 ns pulse with a derivative-shaped second component reaches an infidelity of 0.11 parts per million in the ideal model, on par with a charge-driven gate calibrated in the same model, and 20.4 parts per million once relaxation through the drive port is included; for ideal drive ports the two gates share the same trade-off between driving speed and relaxation at equal incident power. Because the gate reuses the flux line that every flux-tunable transmon already carries, the chip needs no capacitive drive port, which opens design choices for large-scale superconducting processors. These are numerical predictions for a reference device, with flux-line scalings proposed as experimental tests.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-19",
+      "score": 0.8689256823196563,
+      "similar_to": [
+        {
+          "title": "Collapse and Inversion of the Josephson Potential in a Strongly Driven Superconducting Circuit",
+          "id": "2607.14344",
+          "similarity": 0.8666325807571411
+        },
+        {
+          "title": "High-Fidelity, Frequency-Flexible Two-Qubit Fluxonium Gates with a Transmon Coupler",
+          "id": "2304.06087",
+          "similarity": 0.8633044958114624
+        }
+      ],
+      "summary": {
+        "summary": "It is commonly taken for granted that only capacitive coupling can drive transverse transitions of a transmon qubit, while its flux line merely shifts the frequency. For a symmetric SQUID, the superconducting loop of two Josephson junctions that makes the qubit tunable, charge parity forbids flux modulation from driving transitions at zero offset charge.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.33759",
+      "title": "Running the Quantum Bus: Color Code to Surface Code State Teleportation on a Superconducting Quantum Processor",
+      "authors": [
+        "Hans Hohenfeld",
+        "Moritz Schmidt",
+        "Elie Mounzer",
+        "Linnea Grans-Samuelsson"
+      ],
+      "abstract": "Mixed-code setups, such as using separate codes for storage and compute, provide a larger design space than single-code setups. We demonstrate logical state teleportation at distance 3 between a color code and a surface code on IQM's 54-qubit square-lattice superconducting QPU Emerald. To account for resets performed via readout and classically controlled correction, as well as higher readout noise rates and slower speeds than other circuit components, we augment the merge measurements with distance d=2 repetition codes. We implement a neural network decoder that outputs soft information and show that post-selecting on decoder uncertainty improves logical error rates from 0.3459(33) (no post-selection) to 0.0494(48) with a 10% survival rate. We compare to Tesseract and a sliding-window lookup table decoder. Furthermore, we show how to adapt color-to-surface code lattice surgery to larger distances and to yoking of the surface code, accounting for the different boundary orientations between rotated surface code with canonical syndrome extraction and triangular color code with superdense syndrome extraction on a square lattice. We benchmark the full circuits in simulation, and also perform stability simulations of the merge steps. Finally, we explore using a simple effective logical error model to estimate the logical error rates of larger circuits. Effective models enable fast cost estimation for optimization and compilation, including for decisions on when to switch between codes.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-21",
+      "score": 0.8557256671278044,
+      "similar_to": [
+        {
+          "title": "Scaling and logic in the color code on a superconducting quantum processor",
+          "id": "2412.14256",
+          "similarity": 0.9309209585189819
+        },
+        {
+          "title": "A superconducting surface-code processor with lattice-surgery logical operations",
+          "id": "2606.06598",
+          "similarity": 0.8984566926956177
+        }
+      ],
+      "summary": {
+        "summary": "Mixed-code setups, such as using separate codes for storage and compute, provide a larger design space than single-code setups. We demonstrate logical state teleportation at distance 3 between a color code and a surface code on IQM's 54-qubit square-lattice superconducting QPU Emerald.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.32163",
+      "title": "Quasi-reversible microprocessor using adiabatic superconducting devices",
+      "authors": [
+        "Taiki Yamae",
+        "Nobuyuki Yoshikawa",
+        "Naoki Takeuchi"
+      ],
+      "abstract": "Conventional computers dissipate the energy supplied for logic operations due to the nonadiabatic switching of transistors. Reversible computing offers an alternative computing paradigm in which logic operations are performed in a reversible manner to suppress energy dissipation. However, conventional reversible circuit design incurs substantial spatiotemporal overhead associated with preserving and restoring garbage data. Here we report quasi-reversible circuit design as a practical approach to balancing energy efficiency and hardware complexity. In this design, reversible logic gates are used as building blocks to avoid large energy dissipation due to nonadiabatic switching, whereas garbage data are deliberately erased to reduce hardware complexity. We demonstrate an 8-bit quasi-reversible adder and a 1-bit quasi-reversible microprocessor using the adiabatic quantum-flux-parametron, an ultralow-power superconducting logic device. Numerical simulations indicate that the energy dissipation of the quasi-reversible adder can be reduced to 12% of that of a conventional adder at 1 GHz by adopting high-quality Josephson junctions. These results indicate the feasibility of ultralow-power quasi-reversible computing systems.",
+      "categories": [
+        "cs.ET",
+        "cond-mat.supr-con",
+        "physics.app-ph"
+      ],
+      "published": "2026-12-19",
+      "score": 0.7377228540379562,
+      "similar_to": [
+        {
+          "title": "Superconducting Flux Memory for Cryogenic Applications",
+          "id": "2609.00772",
+          "similarity": 0.8255501389503479
+        },
+        {
+          "title": "Erasure qubits: Overcoming the $T_1$ limit in superconducting circuits",
+          "id": "2208.05461",
+          "similarity": 0.8236697316169739
+        }
+      ],
+      "summary": {
+        "summary": "Conventional computers dissipate the energy supplied for logic operations due to the nonadiabatic switching of transistors. Reversible computing offers an alternative computing paradigm in which logic operations are performed in a reversible manner to suppress energy dissipation.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.31913",
+      "title": "Universal qubit reset through structured readout environments",
+      "authors": [
+        "He Wang",
+        "Haoran He",
+        "Yangyang Fei",
+        "Weilong Wang",
+        "Fudong Liu"
+      ],
+      "abstract": "A lossy readout port can reset a qubit by transferring its excitation to a continuum. On the timescale of the bath memory, the port spectrum constrains both the accuracy of the reset channel and the energy deposited in the bath. We use a continuous Gaussian process tensor to obtain the channel and the two-time response that determines heat from the same control history. The field variance limits how quickly population can leave the excited state. A finite pulse can populate low-frequency modes only up to a spectral cap. Higher-frequency modes must carry the rest, setting a lower bound on heat. At positive temperature, low-frequency weight also makes the channel more sensitive to temperature drift. Oscillator-chain bounds certify diamond reset errors below $10^{-4}$ for both direct and Purcell-filtered readout. The filtered design has a wider certified temperature range, and its estimated heat lies closer to the spectral floor. For qubits sharing a port, a collective field can leave a Bell state dark. We quantify the minimum symmetry-breaking action needed to transfer population out of that sector.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-19",
+      "score": 0.6329262132671352,
+      "similar_to": [
+        {
+          "title": "Fast Reset and Suppressing Spontaneous Emission of a Superconducting Qubit",
+          "id": "1003.0142",
+          "similarity": 0.8680096864700317
+        },
+        {
+          "title": "Fast readout and reset of a superconducting qubit coupled to a resonator with an intrinsic Purcell filter",
+          "id": "2202.06202",
+          "similarity": 0.8516405820846558
+        }
+      ],
+      "summary": {
+        "summary": "A lossy readout port can reset a qubit by transferring its excitation to a continuum. On the timescale of the bath memory, the port spectrum constrains both the accuracy of the reset channel and the energy deposited in the bath.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.34861",
+      "title": "High-fidelity coherent control of $^{87}$Sr nuclear-spin qubits in a cryogenic environment",
+      "authors": [
+        "Xintong Su",
+        "Roberto Franco",
+        "Valerio Amico",
+        "Jonas Drotleff",
+        "Justin Müller",
+        "Dalila Rivero",
+        "Junhyeok Hur",
+        "Christian Groß"
+      ],
+      "abstract": "Nuclear spins of alkaline-earth atoms offer a promising qubit encoding for neutral-atom quantum processors. The isotope $^{87}$Sr features ten nuclear-spin states in its electronic ground state, but the equal energy spacing complicates the isolation of a qubit subspace. Furthermore, entangling gates in neutral-atom processors typically rely on coupling to Rydberg states, which are susceptible to the electromagnetic environment, in particular, to thermal radiation. Here, we demonstrate high-fidelity control of $^{87}$Sr nuclear-spin qubits in an optical tweezer array inside a cryogenic environment. We show that strong magnetic fields allow us to solve the control challenge of isolating a qubit subspace out of the ten-state nuclear-spin manifold and demonstrate qubit control characterized by randomized benchmarking at the permille infidelity level. Superconducting coils of large inductance generate the magnetic field, and we demonstrate a coherence time of several hundred milliseconds and its extension to the multi-second scale by a single spin-echo pulse. Our results show that high-fidelity control of a qubit embedded in a large nuclear spin is compatible with a shielded cryogenic environment, and they pave the way toward a full architecture for cryogenic quantum computation with alkaline-earth atoms.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.quant-gas",
+        "physics.atom-ph"
+      ],
+      "published": "2026-12-21",
+      "score": 0.6309561856785623,
+      "similar_to": [
+        {
+          "title": "Millisecond coherence in a superconducting qubit",
+          "id": "2103.08578",
+          "similarity": 0.8360204100608826
+        },
+        {
+          "title": "Engineering quantum criticality and dynamics on an analog-digital simulator",
+          "id": "2602.18555",
+          "similarity": 0.8273251056671143
+        }
+      ],
+      "summary": {
+        "summary": "Nuclear spins of alkaline-earth atoms offer a promising qubit encoding for neutral-atom quantum processors. The isotope $^{87}$Sr features ten nuclear-spin states in its electronic ground state, but the equal energy spacing complicates the isolation of a qubit subspace.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.31381",
+      "title": "Benchmarking Measurement-Based and Measurement-Free Quantum Error Correction: Logical Correctness, Hardware Performance, and Fault Sensitivity",
+      "authors": [
+        "Pradip Bhattarai",
+        "Sangchul Oh"
+      ],
+      "abstract": "Measurement-based (MB) quantum error correction employs syndrome measurements and classical feed-forward, whereas measurement-free (MF) recovery uses syndrome-conditioned coherent operations. We experimentally benchmark both approaches using three-qubit repetition and nine-qubit Shor codes on IBM superconducting processors. For the three-qubit codes, MB achieves higher aggregate population fidelity, while the angular bit-flip fidelity difference is not statistically resolved. For the nine-qubit Shor code, conventional Exact MF achieves mean population and full-state fidelities of 0.8435 and 0.6125, compared with 0.7881 and 0.5459 for MB, respectively, in separate hardware campaigns. In an independent six-state, single-error-location benchmark, decode-first MF increases mean full-state fidelity from 0.6359 to 0.8529 relative to conventional Exact MF, while reducing CZ count by 76.03\\% and transpiled circuit depth by 69.22\\%. Within this benchmark, fidelity gains associated with recovery ordering exceed the corresponding MB-MF differences. Ideal recovery controls and circuit-level fault analysis distinguish logical correctness, population agreement, full-state preservation, and fault tolerance. Although hardware and compilation differences preclude an architecture-only causal interpretation, these results highlight recovery ordering as a key design consideration for hardware-efficient terminal logical recovery.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-18",
+      "score": 0.5912798743984671,
+      "similar_to": [
+        {
+          "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+          "id": "2207.06431",
+          "similarity": 0.8663748502731323
+        },
+        {
+          "title": "Realizing Repeated Quantum Error Correction in a Distance-Three Surface Code",
+          "id": "2112.03708",
+          "similarity": 0.8632916212081909
+        }
+      ],
+      "summary": {
+        "summary": "Measurement-based (MB) quantum error correction employs syndrome measurements and classical feed-forward, whereas measurement-free (MF) recovery uses syndrome-conditioned coherent operations. We experimentally benchmark both approaches using three-qubit repetition and nine-qubit Shor codes on IBM superconducting processors.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.33485",
+      "title": "Complementary photonic heat switches beyond the Foster bound",
+      "authors": [
+        "F. Giazotto"
+      ],
+      "abstract": "Photonic heat switches regulate the radiative energy exchanged between two electronic reservoirs through a superconducting circuit, and represent key building blocks for heat management in cryogenic quantum technologies. Yet, how tightly such a switch can be closed while preserving its ON-state transmission has not been established. Here, we theoretically investigate broadband, non-galvanic photonic heat switches. We show that, within a lumped, lossless and reciprocal description, an inductive series switch, such as a flux-biased SQUID chain below its plasma frequency, hosts a perfectly transmitted window imposed by Foster's reactance theorem, which limits its ON/OFF contrast to $r\\leq1/d$, $d$ being the junction asymmetry of the SQUIDs; the bound is exact in the inductive approximation, for arbitrary coupling capacitance and temperature. A complementary series--shunt topology, standard in microwave engineering, suppresses this leakage by impedance mismatch and, when its OFF-state plateau covers the thermal band, yields $r\\simeqη/4d^{2}$, $η$ being the ON-state efficiency. For Al/AlO$_x$ tunnel junctions with sinusoidal current--phase relation, $d=1\\,\\%$ and negligible parasitic loads, the predicted contrast exceeds $3\\times10^{3}$ with $η=91$--$95\\,\\%$ between $50$ and $100\\,$mK, more than two orders of magnitude above the series-only switch. With InAs-on-insulator reservoirs, whose electron--phonon coupling and electronic heat capacity are small, the relaxation-rate contrast at $50\\,$mK, based on an extrapolation of the measured electron--phonon coupling, is more than two orders of magnitude larger than with Cu reservoirs of the same volume, and ON transitions are predicted within $\\simeq130\\,$ns, about $150$ times faster. Our results provide design rules for photonic heat switches, routers and transistors in superconducting quantum circuits.",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ],
+      "published": "2026-12-20",
+      "score": 0.5089581703590526,
+      "similar_to": [
+        {
+          "title": "Characterization of drive-induced unwanted state transitions in superconducting circuits",
+          "id": "2506.24070",
+          "similarity": 0.8349213600158691
+        },
+        {
+          "title": "A Modular Cryogenic Link for Microwave Quantum Communication Over Distances of Tens of Meters",
+          "id": "2604.15971",
+          "similarity": 0.8319809436798096
+        }
+      ],
+      "summary": {
+        "summary": "Photonic heat switches regulate the radiative energy exchanged between two electronic reservoirs through a superconducting circuit, and represent key building blocks for heat management in cryogenic quantum technologies. Yet, how tightly such a switch can be closed while preserving its ON-state transmission has not been established.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    }
+  ],
+  "all_scores": [
+    0.9203,
+    0.8704,
+    0.8689,
+    0.8557,
+    0.7377,
+    0.6329,
+    0.631,
+    0.5913,
+    0.509,
+    0.4783,
+    0.4639,
+    0.4629,
+    0.4387,
+    0.4297,
+    0.3665,
+    0.3539,
+    0.3201,
+    0.3127,
+    0.3127,
+    0.3113,
+    0.2967,
+    0.2816,
+    0.2675,
+    0.2453,
+    0.2342,
+    0.2319,
+    0.2263,
+    0.2222,
+    0.2217,
+    0.2168,
+    0.216,
+    0.2154,
+    0.2114,
+    0.211,
+    0.2103,
+    0.1841,
+    0.184,
+    0.1833,
+    0.1779,
+    0.1643,
+    0.1633,
+    0.1623,
+    0.1619,
+    0.1581,
+    0.154,
+    0.1533,
+    0.1502,
+    0.1478,
+    0.1439,
+    0.1424,
+    0.1394,
+    0.1388,
+    0.1355,
+    0.1346,
+    0.133,
+    0.1308,
+    0.1246,
+    0.1235,
+    0.1233,
+    0.1226,
+    0.1212,
+    0.1155,
+    0.1144,
+    0.1108,
+    0.1091,
+    0.1056,
+    0.1053,
+    0.1052,
+    0.105,
+    0.1029,
+    0.1024,
+    0.1012,
+    0.1003,
+    0.0985,
+    0.0981,
+    0.0974,
+    0.0957,
+    0.0947,
+    0.0928,
+    0.0925,
+    0.0914,
+    0.091,
+    0.0896,
+    0.0884,
+    0.0873,
+    0.0867,
+    0.0862,
+    0.0858,
+    0.0857,
+    0.0855,
+    0.0828,
+    0.0815,
+    0.0801,
+    0.0795,
+    0.0785,
+    0.0782,
+    0.0778,
+    0.0775,
+    0.0742,
+    0.0714,
+    0.071,
+    0.0705,
+    0.0705,
+    0.0678,
+    0.0653,
+    0.0645,
+    0.0641,
+    0.0629,
+    0.0628,
+    0.0628,
+    0.0622,
+    0.062,
+    0.0609,
+    0.0603,
+    0.0589,
+    0.0585,
+    0.058,
+    0.0551,
+    0.0538,
+    0.0538,
+    0.0538,
+    0.0537,
+    0.0531,
+    0.0521,
+    0.0516,
+    0.0512,
+    0.0511,
+    0.051,
+    0.0507,
+    0.0506,
+    0.0501,
+    0.0499,
+    0.0499,
+    0.0492,
+    0.0491,
+    0.049,
+    0.0489,
+    0.0478,
+    0.0474,
+    0.0472,
+    0.0472,
+    0.045,
+    0.0447,
+    0.0442,
+    0.044,
+    0.0433,
+    0.0433,
+    0.0421,
+    0.0417,
+    0.0416,
+    0.0416,
+    0.0415,
+    0.0409,
+    0.0405,
+    0.0402,
+    0.0402,
+    0.0398,
+    0.0394,
+    0.0386,
+    0.0386,
+    0.0383,
+    0.0383,
+    0.038,
+    0.038,
+    0.0351,
+    0.0348,
+    0.0339,
+    0.0337,
+    0.0332,
+    0.0328,
+    0.0324,
+    0.0324,
+    0.032,
+    0.0318,
+    0.0316,
+    0.0314,
+    0.0312,
+    0.0305,
+    0.0283,
+    0.0281,
+    0.027,
+    0.0265,
+    0.0263,
+    0.0261,
+    0.0255,
+    0.0246,
+    0.024,
+    0.0238,
+    0.0236,
+    0.0235,
+    0.0234,
+    0.0233,
+    0.0233,
+    0.023,
+    0.023,
+    0.0229,
+    0.0229,
+    0.0228,
+    0.022,
+    0.0213,
+    0.021,
+    0.0207,
+    0.0206,
+    0.0193,
+    0.0191,
+    0.019,
+    0.019,
+    0.019,
+    0.0188,
+    0.0187,
+    0.0184,
+    0.0183,
+    0.0175,
+    0.0174,
+    0.0174,
+    0.0174,
+    0.0172,
+    0.0171,
+    0.017,
+    0.0167,
+    0.0165,
+    0.0163,
+    0.016,
+    0.0158,
+    0.0157,
+    0.0154,
+    0.0152,
+    0.0148,
+    0.0143,
+    0.0142,
+    0.014,
+    0.0138,
+    0.0135,
+    0.0135,
+    0.0133,
+    0.0128,
+    0.0126,
+    0.0126,
+    0.0124,
+    0.012,
+    0.0119,
+    0.0118,
+    0.0117,
+    0.0117,
+    0.0112,
+    0.0112,
+    0.011,
+    0.011,
+    0.0108,
+    0.0107,
+    0.0107,
+    0.0101,
+    0.01,
+    0.01,
+    0.0099,
+    0.0097,
+    0.0096,
+    0.0093,
+    0.0092,
+    0.009,
+    0.0089,
+    0.0089,
+    0.0087,
+    0.0084,
+    0.0082,
+    0.0081,
+    0.008,
+    0.0078,
+    0.0074,
+    0.0072,
+    0.007,
+    0.007,
+    0.0069,
+    0.0066,
+    0.0066,
+    0.0066,
+    0.0065,
+    0.0064,
+    0.0056,
+    0.0056,
+    0.0053,
+    0.005,
+    0.0049,
+    0.0048,
+    0.0048,
+    0.0048,
+    0.0047,
+    0.0046,
+    0.0044,
+    0.0041,
+    0.0038,
+    0.0038,
+    0.0034,
+    0.0032,
+    0.0031,
+    0.003,
+    0.0027,
+    0.0024,
+    0.002,
+    0.002,
+    0.0016,
+    0.001,
+    0.0007
+  ]
+}
