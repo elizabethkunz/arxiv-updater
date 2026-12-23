@@ -1,0 +1,542 @@
+{
+  "date": "2026-12-23",
+  "n_fetched": 194,
+  "papers": [
+    {
+      "id": "2612.37127",
+      "title": "Superconducting GHZ states beyond 100 qubits without post-selection",
+      "authors": [
+        "Paul Gauthier"
+      ],
+      "abstract": "Greenberger-Horne-Zeilinger states of more than 60 superconducting qubits have been certified only on post-selected shots. We prepare and certify them on the 120-qubit processor ibm_phoenix with every shot kept. With readout mitigation, a 100-qubit state has fidelity 0.643(10), and states of up to 114 qubits exceed the 1/2 entanglement threshold. Without readout mitigation, a 76-qubit state reaches 0.5358(17), compared to the previous superconducting result of 45 qubits. The states are prepared by trees of CNOT gates, which expose each qubit to decoherence from the moment it is entangled until readout. We therefore choose the trees and the gate timing together so that each qubit joins as late as possible. Probes of the processor identify the noisiest qubits and couplers, which the trees avoid.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-22",
+      "score": 0.9376548215685716,
+      "similar_to": [
+        {
+          "title": "Rapid high-fidelity multiplexed readout of superconducting qubits",
+          "id": "1801.07904",
+          "similarity": 0.8557237982749939
+        },
+        {
+          "title": "Transmon qubit readout fidelity at the threshold for quantum error correction without a quantum-limited amplifier",
+          "id": "2208.05879",
+          "similarity": 0.8541827201843262
+        }
+      ],
+      "summary": {
+        "summary": "Greenberger-Horne-Zeilinger states of more than 60 superconducting qubits have been certified only on post-selected shots. We prepare and certify them on the 120-qubit processor ibm_phoenix with every shot kept.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.37395",
+      "title": "All-Microwave CZ Gate for Dual-Rail Cavity Qubits via a Rabi-Driven Transmon",
+      "authors": [
+        "Natan Karaev",
+        "Guy Shemesh-Fried",
+        "Naman Shhade",
+        "Shay Hacohen-Gourgy"
+      ],
+      "abstract": "Dual-rail qubits encoded in superconducting cavities combine long lifetimes with photon loss that is detected as an erasure, an error that quantum error correction tolerates well. Entangling them requires a nonlinear element between the cavities. Here we experimentally demonstrate, between two cavity modes, a controlled-Z gate in which this element is a single fixed-frequency transmon, with no flux loop, and every interaction is activated by microwave drives. With a model validated by the experiment, we predict undetected errors at the $10^{-4}$ level on hardware with typical coherence. A continuous Rabi drive dresses the transmon, and displacing a cavity converts their static dispersive coupling into a switchable exchange of excitations. A composite sequence of such exchanges imprints the conditional phase while returning every state to itself. We implement the gate on an existing device with a $25~μ\\mathrm{s}$ transmon lifetime, whose weak coupling stretches the gate to a quarter of that lifetime. Even so, we measure a conditional phase of $0.96π$ and a decoherence-limited process fidelity of $0.73$, close to the $0.78$ our model predicts from the measured device parameters. For dual-rail hardware with a $150~μ\\mathrm{s}$ transmon and $2~\\mathrm{ms}$ cavities, the same model gives a sub-microsecond gate with a total error of $0.36\\%$, of which $88\\%$ is detected as erasures, leaving an undetected error of only $4 \\times 10^{-4}$. On the hardware of a demonstrated flux-pumped dual-rail gate, the simulated gate reaches a comparable erasure rate and residual error.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-22",
+      "score": 0.9256693327055674,
+      "similar_to": [
+        {
+          "title": "Dual-rail encoding with superconducting cavities",
+          "id": "2212.12077",
+          "similarity": 0.8979468941688538
+        },
+        {
+          "title": "Demonstrating a long-coherence dual-rail erasure qubit using tunable transmons",
+          "id": "2307.08737",
+          "similarity": 0.8921246528625488
+        }
+      ],
+      "summary": {
+        "summary": "Dual-rail qubits encoded in superconducting cavities combine long lifetimes with photon loss that is detected as an erasure, an error that quantum error correction tolerates well. Entangling them requires a nonlinear element between the cavities.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.35595",
+      "title": "Poisoning Across the Gap in Gap-Engineered Transmons",
+      "authors": [
+        "Keiran Lewellen",
+        "Haoyu Guo",
+        "Debanjan Chowdhury"
+      ],
+      "abstract": "Josephson junctions in superconducting qubits are commonly modeled as collections of weakly transmitting conduction channels. Recent spectroscopy experiments have challenged this picture, but competing explanations involving stray inductances leave the prevalence of strong channels unresolved. Motivated by this, we investigate whether quasiparticle poisoning in gap-engineered transmons is sensitive to microscopic channel strength. We develop a theory of quasiparticle scattering in the presence of strong channels and a finite capacitive shunt, using a Lippmann-Schwinger formalism. For gap engineered junctions, this theory permits Andreev processes where a quasiparticle allows a qubit to decay while not asymptotically crossing the junction. These processes are not prevented by gap-engineering, and their higher order nature makes them sensitive to conduction channel strength. We additionally identify metastable hybridized states that give rise to resonances in quasiparticle-induced relaxation probabilities and quasiparticle scattering times. We discuss how the protection offered by gap engineering is weakened by these processes and address the viability of using residual quasiparticle poisoning to bound channel strengths.",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.supr-con",
+        "quant-ph"
+      ],
+      "published": "2026-12-21",
+      "score": 0.7918793726170097,
+      "similar_to": [
+        {
+          "title": "Real-time detection of correlated quasiparticle tunneling events in a multi-qubit superconducting device",
+          "id": "2602.01945",
+          "similarity": 0.87363600730896
+        },
+        {
+          "title": "Suppression of Quasiparticle Poisoning to 10^-11 Levels in Superconducting Qubits via Infrared Shielding",
+          "id": "2606.07339",
+          "similarity": 0.8619836568832397
+        }
+      ],
+      "summary": {
+        "summary": "Josephson junctions in superconducting qubits are commonly modeled as collections of weakly transmitting conduction channels. Recent spectroscopy experiments have challenged this picture, but competing explanations involving stray inductances leave the prevalence of strong channels unresolved.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.36532",
+      "title": "Reducing Measurement Overhead for Near-Term Quantum Error Correction Demonstrations",
+      "authors": [
+        "Pei-Hao Liou",
+        "Hsin-Yu Yao",
+        "Ching-Yi Lai"
+      ],
+      "abstract": "Repeated syndrome measurements are essential to fault-tolerant quantum error correction (QEC). However, the relatively long measurement durations on superconducting processors can lead to additional error accumulation on data qubits. This motivates the investigation of simplified QEC circuits that retain repeated parity-check interactions while omitting intermediate measurements and resets. Under matched local Pauli noise, we show that this circuit reduction preserves the terminal data-error distribution and spatial fault-correction radius. For repetition codes, we derive exact logical error probabilities and demonstrate that terminal decoding can outperform optimal decoding with intermediate syndrome records when measurement-induced idle errors are sufficiently large. The circuit reduction also extends to individual Pauli sectors of CSS codes. To facilitate QEC experiments on cloud quantum processors, we develop a QPU--HPC hybrid execution framework and a layout optimization algorithm that combines device calibration data with a geometric penalty to avoid densely folded qubit chains. Experiments on the Rigetti Cepheus-1-108Q processor with a distance-nine repetition code achieve a terminal logical bit-flip error rate of approximately $10^{-5}$ after executing 144 controlled-Z gates on 17 physical qubits. Our results provide a methodology for near-term QEC demonstrations with reduced measurement overhead while preserving selected error-correction properties.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-22",
+      "score": 0.7690477849757519,
+      "similar_to": [
+        {
+          "title": "Demonstrating real-time and low-latency quantum error correction with superconducting qubits",
+          "id": "2410.05202",
+          "similarity": 0.8937166929244995
+        },
+        {
+          "title": "Exponential suppression of bit or phase flip errors with repetitive error correction",
+          "id": "2102.06132",
+          "similarity": 0.8894661664962769
+        }
+      ],
+      "summary": {
+        "summary": "Repeated syndrome measurements are essential to fault-tolerant quantum error correction (QEC). However, the relatively long measurement durations on superconducting processors can lead to additional error accumulation on data qubits.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.36413",
+      "title": "Development and Applications of a Cryogenic Noise Tunneling Microscope",
+      "authors": [
+        "B. A. Polyak",
+        "V. S. Khrapai"
+      ],
+      "abstract": "A cryogenic noise tunneling microscope intended for local measurement of the shot noise of tunneling current with nanometer spatial resolution is presented. The instrument integrates scanning tunneling microscopy and spectroscopy, capacitance-based non-contact positioning, and radio-frequency noise measurement. We describe the architecture of the setup, the positioning and scanning protocols, and the calibration algorithm for the noise chain based on a calibration transistor, which makes it possible to account for the dependence of the noise gain on the equivalent load resistance, the intrinsic current noise of the cryogenic amplifier, and the background contribution of the room temperature stage. Examples of measurement results on gold calibration structures and a high-Tc single crystal are presented. The developed instrument paves the way for local noise spectroscopy of mesoscopic devices on partially insulating substrates at liquid 4He temperatures.",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "published": "2026-12-22",
+      "score": 0.6333871742884567,
+      "similar_to": [
+        {
+          "title": "Real-time detection of correlated quasiparticle tunneling events in a multi-qubit superconducting device",
+          "id": "2602.01945",
+          "similarity": 0.8070528507232666
+        },
+        {
+          "title": "Superconducting Flux Memory for Cryogenic Applications",
+          "id": "2609.00772",
+          "similarity": 0.8012278079986572
+        }
+      ],
+      "summary": {
+        "summary": "A cryogenic noise tunneling microscope intended for local measurement of the shot noise of tunneling current with nanometer spatial resolution is presented. The instrument integrates scanning tunneling microscopy and spectroscopy, capacitance-based non-contact positioning, and radio-frequency noise measurement.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.36297",
+      "title": "When Two Qubits Fail Together: Quantifying the Logical Cost of Correlation in Quantum Error Correction",
+      "authors": [
+        "Giacomo Pantaleoni",
+        "Remmy Zen",
+        "Omprakash Chandra",
+        "John Fidel Kam",
+        "Fazeleh Sadat Kazemian",
+        "Thomas M. Stace",
+        "Gavin K. Brennen",
+        "Kavan Modi",
+        "Angus Southwell"
+      ],
+      "abstract": "Noise in real quantum devices can lead to correlated errors, in which multiple qubits fail together through crosstalk, leakage, radiation, shared controls, and faulty couplers. Here, we are interested in how to capture the effects of correlations, beyond the simple increase in overall error intensity that correlations produce. We do this by answering a series of questions to elucidate the degree to which correlations per se degrade logical performance of different quantum error-correcting codes, compared to various models of independent noise. We find that the effects of structured noise on logical performance cannot be captured uniformly across disparate codes using a single simple independent-error model. Instead, the effect of correlated errors is very much dependent on the code itself. This conclusion strongly suggests that a performance advantage can be gained by selecting and optimising codes dependent on hardware-aware models of physical error processes.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-22",
+      "score": 0.5529741538832726,
+      "similar_to": [
+        {
+          "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+          "id": "2207.06431",
+          "similarity": 0.8734209537506104
+        },
+        {
+          "title": "Exponential suppression of bit or phase flip errors with repetitive error correction",
+          "id": "2102.06132",
+          "similarity": 0.8639155626296997
+        }
+      ],
+      "summary": {
+        "summary": "Noise in real quantum devices can lead to correlated errors, in which multiple qubits fail together through crosstalk, leakage, radiation, shared controls, and faulty couplers. Here, we are interested in how to capture the effects of correlations, beyond the simple increase in overall error intensity that correlations produce.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.37575",
+      "title": "Single-shot universal computation with high-rate codes in the gigaquop regime",
+      "authors": [
+        "Ian Gill",
+        "Muzhou Ma",
+        "Hsin-Yuan Huang",
+        "John Preskill",
+        "Madelyn Cain"
+      ],
+      "abstract": "Quantum error correction is required for large-scale computation but comes with substantial overheads in both space and time. High-rate quantum low-density parity-check (qLDPC) codes reduce space overhead, but practical constructions for universal logic typically require O($d$) syndrome extraction rounds per gate, where $d$ is the code distance. Here, we use new finite instances of univariate quadracycle (UQ) codes to develop a high-rate fault-tolerant architecture supporting universal single-shot logic in which each required surgery and magic state injection may be performed in at most two syndrome extraction rounds. These new instances include codes with weight-$12$ checks and parameters $[[210,24,15]]$, $[[306,54,18]]$, and $[[510,54,24]]$, with the $[[306,54,18]]$ code obtaining a per-round memory error rate below $10^{-10}$ under circuit-level noise at a physical error rate of $p=0.1\\%$. For universal Clifford operations, we present path-graph surgery, a novel fast surgery technique well suited to single-shot codes, with which weight-one and weight-two logical Pauli measurements for the $[[306,54,18]]$ code achieve error rates of $\\lesssim 10^{-9}$ at $p=0.1\\%$. For non-Clifford gates, we construct single-shot magic state factories by concatenating the $[[8,3,2]]$ color code with novel tricycle codes supporting intra- or inter-code logical CCZ circuits. Under exact simulation, these factories prepare logical CCZ states of infidelity $\\sim 10^{-10}$ using physical $T$ gates. These states are transferred to high-distance UQ codes via a dimension-jump CNOT and can then be directly injected into target high-rate UQ codes via three $ZZ$ measurements implemented by path-graph surgery. We observe no failures in $10^9$ simulation shots of one such $ZZ$ measurement. Together, these results establish a practical route to fast universal quantum computation with high-rate codes.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-22",
+      "score": 0.5414213842535612,
+      "similar_to": [
+        {
+          "title": "High-rate qLDPC processors",
+          "id": "2607.28795",
+          "similarity": 0.8685529232025146
+        },
+        {
+          "title": "Quantum error correction at ultra-low overhead",
+          "id": "2608.02773",
+          "similarity": 0.868369996547699
+        }
+      ],
+      "summary": {
+        "summary": "Quantum error correction is required for large-scale computation but comes with substantial overheads in both space and time. High-rate quantum low-density parity-check (qLDPC) codes reduce space overhead, but practical constructions for universal logic typically require O($d$) syndrome extraction rounds per gate, where $d$ is the code distance.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.36114",
+      "title": "Joint Continuous-Discrete Variable Code for Correcting Oscillator and Qubit Errors",
+      "authors": [
+        "Jia-Wen Yu",
+        "Yexiong Zeng",
+        "Ke-Xiong Yan",
+        "Yiming Yu",
+        "Ye-Hong Chen",
+        "Yan Xia"
+      ],
+      "abstract": "Hybrid continuous-discrete variable architectures can combine the large Hilbert space of an oscillator with the controllability of qubits, but protecting both components against their native errors remains challenging. Here, we introduce a joint bosonic-qubit code that encodes one logical qubit in a displaced-Fock-state oscillator and two qubits. The qubit component makes the logical codewords exactly orthogonal at finite displacement, while appropriate choices of the oscillator parameters enable protection against single-photon loss and dephasing of the oscillator, as well as relaxation and dephasing of either qubit. We verify the error-correction conditions for these error channels and analyze the resulting logical noise, for which leakage is the dominant failure mechanism while logical bit- and phase-flip errors are strongly suppressed. Using Petz recovery under Markovian dissipation, we compare the code with previously proposed hybrid encodings. The joint code surpasses their corresponding break-even fidelities and exhibits pronounced advantages in regimes of unbalanced oscillator and qubit dissipation. These results establish a finite-parameter continuous-discrete variable encoding for protecting logical qubits against native errors in hybrid quantum systems.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-22",
+      "score": 0.5408132608895764,
+      "similar_to": [
+        {
+          "title": "Hardware-efficient quantum error correction via concatenated bosonic qubits",
+          "id": "2409.13025",
+          "similarity": 0.8806067705154419
+        },
+        {
+          "title": "Exponential suppression of bit-flips in a qubit encoded in an oscillator",
+          "id": "1907.11729",
+          "similarity": 0.8532590866088867
+        }
+      ],
+      "summary": {
+        "summary": "Hybrid continuous-discrete variable architectures can combine the large Hilbert space of an oscillator with the controllability of qubits, but protecting both components against their native errors remains challenging. Here, we introduce a joint bosonic-qubit code that encodes one logical qubit in a displaced-Fock-state oscillator and two qubits.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.37397",
+      "title": "Performing fault-tolerant logical measurements with little to no qubit overhead via dissection",
+      "authors": [
+        "Keller Blackwell",
+        "Parsa Bonderson",
+        "Andrew W. Cross",
+        "Bence Hetényi",
+        "Ryan V. Mishmash",
+        "Balint Pato",
+        "Emily Pritchett",
+        "Theodore J. Yoder"
+      ],
+      "abstract": "We explore an extended design space for quantum code surgery in which a target logical Pauli operator is measured by dissecting it into a product of low-weight section checks. We find explicit examples where the right dissection needs no auxiliary qubits whatsoever to guarantee a phenomenological fault-distance of surgery equal to that of memory. When combined with the mid-cycle or morphing method for check measurements, no additional qubits are introduced for measuring the sections either, leaving the qubit count required for logical Pauli measurements exactly equal to that required for memory. This broader design space of quantum code surgery includes minimally-invasive surgery in which no checks other than those of the memory and the sections need to be measured, naturally keeping check weight low and favoring fixed-connectivity architectures. We combine surgery with a custom morphing circuit scheduling framework to optimize logical measurement circuits for codes in the bivariate bicycle code family that we benchmark using Pauli circuit noise simulation. This scheduling framework can also be used to mitigate the effect of defective components. Finally, we explore some of the many tradeoffs that exist in general dissection-based surgery with examples, including how many auxiliary qubits to use, whether to perform invasive or minimally-invasive surgery, and time-overhead versus logical error rate.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-22",
+      "score": 0.5307643871026229,
+      "similar_to": [
+        {
+          "title": "Lattice surgery with Bell measurements: Modular fault-tolerant quantum computation at low entanglement cost",
+          "id": "2510.13541",
+          "similarity": 0.8750805854797363
+        },
+        {
+          "title": "A superconducting surface-code processor with lattice-surgery logical operations",
+          "id": "2606.06598",
+          "similarity": 0.8677138090133667
+        }
+      ],
+      "summary": {
+        "summary": "We explore an extended design space for quantum code surgery in which a target logical Pauli operator is measured by dissecting it into a product of low-weight section checks. We find explicit examples where the right dissection needs no auxiliary qubits whatsoever to guarantee a phenomenological fault-distance of surgery equal to that of memory.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    }
+  ],
+  "all_scores": [
+    0.9377,
+    0.9257,
+    0.7919,
+    0.769,
+    0.6334,
+    0.553,
+    0.5414,
+    0.5408,
+    0.5308,
+    0.4673,
+    0.4362,
+    0.4135,
+    0.3769,
+    0.365,
+    0.363,
+    0.3356,
+    0.329,
+    0.3254,
+    0.3132,
+    0.2774,
+    0.2373,
+    0.2361,
+    0.2203,
+    0.2094,
+    0.2078,
+    0.2048,
+    0.1978,
+    0.1886,
+    0.1814,
+    0.1807,
+    0.18,
+    0.1798,
+    0.1732,
+    0.1694,
+    0.1549,
+    0.1519,
+    0.1419,
+    0.1413,
+    0.1393,
+    0.138,
+    0.1341,
+    0.1294,
+    0.1265,
+    0.1242,
+    0.1161,
+    0.1104,
+    0.1094,
+    0.1066,
+    0.1026,
+    0.1018,
+    0.0992,
+    0.0981,
+    0.096,
+    0.0926,
+    0.0908,
+    0.0885,
+    0.0872,
+    0.0844,
+    0.0827,
+    0.0815,
+    0.0796,
+    0.078,
+    0.0769,
+    0.0763,
+    0.0736,
+    0.0732,
+    0.0717,
+    0.0686,
+    0.0657,
+    0.0649,
+    0.0636,
+    0.061,
+    0.0607,
+    0.0589,
+    0.0569,
+    0.0556,
+    0.0527,
+    0.051,
+    0.0505,
+    0.0496,
+    0.0494,
+    0.0489,
+    0.0485,
+    0.0484,
+    0.0483,
+    0.0476,
+    0.046,
+    0.0458,
+    0.0432,
+    0.0422,
+    0.0419,
+    0.0411,
+    0.0382,
+    0.0375,
+    0.037,
+    0.0365,
+    0.0363,
+    0.0358,
+    0.0357,
+    0.0353,
+    0.0351,
+    0.0346,
+    0.034,
+    0.0339,
+    0.0338,
+    0.0319,
+    0.0312,
+    0.0311,
+    0.031,
+    0.0306,
+    0.0304,
+    0.0303,
+    0.0302,
+    0.0298,
+    0.0295,
+    0.027,
+    0.0269,
+    0.0269,
+    0.0259,
+    0.0259,
+    0.0248,
+    0.0234,
+    0.0221,
+    0.0211,
+    0.021,
+    0.0206,
+    0.0205,
+    0.0202,
+    0.0199,
+    0.0193,
+    0.0189,
+    0.0188,
+    0.0183,
+    0.0181,
+    0.0177,
+    0.0173,
+    0.0173,
+    0.0166,
+    0.0166,
+    0.0165,
+    0.0161,
+    0.0158,
+    0.0155,
+    0.0155,
+    0.0152,
+    0.0146,
+    0.0145,
+    0.0144,
+    0.0144,
+    0.014,
+    0.0137,
+    0.0128,
+    0.0124,
+    0.0122,
+    0.0118,
+    0.0113,
+    0.0112,
+    0.011,
+    0.0109,
+    0.0108,
+    0.0099,
+    0.0094,
+    0.0093,
+    0.0084,
+    0.0083,
+    0.0081,
+    0.0079,
+    0.0078,
+    0.0076,
+    0.0075,
+    0.0073,
+    0.0072,
+    0.0072,
+    0.0068,
+    0.0067,
+    0.0067,
+    0.0063,
+    0.0058,
+    0.0057,
+    0.0051,
+    0.0051,
+    0.005,
+    0.0048,
+    0.0043,
+    0.0043,
+    0.0041,
+    0.0041,
+    0.0035,
+    0.0033,
+    0.0028,
+    0.0026,
+    0.002,
+    0.0008,
+    0.0007
+  ]
+}
