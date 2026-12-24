@@ -1,0 +1,572 @@
+{
+  "date": "2026-12-24",
+  "n_fetched": 189,
+  "papers": [
+    {
+      "id": "2612.39372",
+      "title": "Demonstration of 250-nm Linewidth Shift Registers With 363168 Josephson Junctions and Evaluation of Flux Trapping",
+      "authors": [
+        "Sergey K. Tolpygo",
+        "Evan B. Golden",
+        "Vasili K. Semenov"
+      ],
+      "abstract": "We report the design, fabrication, and electrical testing of superconductor integrated circuits - AC-biased single flux quantum (SFQ) shift registers - comprising 90792 bits and 363168 Josephson junctions (JJs) on 5 mm x 5 mm chips, with a circuit density of 4.17x10$^6$ JJs/cm$^2$. This is 3.1 times the circuit density and 3.3 times the number of JJs of the shift registers previously used for flux trapping characterization. The circuits were fabricated using the MIT Lincoln Laboratory SC1 process with a 250-nm minimum linewidth of inductors and 300-nm interlayer vias. In the shift register bit-cells, we implemented small rectangular openings in the superconducting ground planes below and above inductors and AC transformers inside the cells to increase the self- and mutual inductances, and also used 500-nm-wide slit-type moats placed periodically between the rows of cells for flux sequestration. The full register operated with clock margins of about $+/-$35%. The lower margin did not depend on the bit length of the register, whereas the upper margin decreased by about 10% between 936 and 90792 bits. The circuit immunity to parasitic flux trapping was investigated using thermal cycling in a residual field of approximately 1 $μ$T inside a single mu-metal shield on a commercial closed-cycle cryocooler, monitoring the first 3276 bits of the register. These bits were fully operational in the same range of clock amplitudes in 174 out of 180 cooldowns (97%); the circuit was not operational in the other six cooldowns. The circuit design and fabrication details as well as the operating margins and their stability across thermal cycles are reported.",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.mes-hall",
+        "physics.app-ph"
+      ],
+      "published": "2026-12-21",
+      "score": 0.9112478791305624,
+      "similar_to": [
+        {
+          "title": "Superconducting Flux Memory for Cryogenic Applications",
+          "id": "2609.00772",
+          "similarity": 0.8805994987487793
+        },
+        {
+          "title": "High coherence fluxonium manufactured with a wafer-scale uniformity process",
+          "id": "2405.05481",
+          "similarity": 0.849260687828064
+        }
+      ],
+      "summary": {
+        "summary": "We report the design, fabrication, and electrical testing of superconductor integrated circuits - AC-biased single flux quantum (SFQ) shift registers - comprising 90792 bits and 363168 Josephson junctions (JJs) on 5 mm x 5 mm chips, with a circuit density of 4.17x10$^6$ JJs/cm$^2$. This is 3.1 times the circuit density and 3.3 times the number of JJs of the shift registers previously used for flux trapping characterization.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.38224",
+      "title": "RESQALE: Reducing Bit Precision in Superconducting Qubit Readout",
+      "authors": [
+        "Maxwell Phillips",
+        "Chaithanya Naik Mude",
+        "Swamit Tannu"
+      ],
+      "abstract": "Frequency-division multiplexing lets superconducting qubits share a readout line. The controller must separate the qubit tones in every sample, yet it classifies each qubit only once per readout. In our five-qubit reference design, demodulation requires about 15$\\times$ as many multiplications as the five neural networks combined for a 1000 ns readout. We ask, how many bits per sample does the controller need? Since the classifier draws evidence from an entire trace of noisy samples, readout is tolerant to small errors in individual samples. RESQALE exploits this property to reduce bit precision throughout the readout pipeline,from digitization and demodulation to filtering and classification. Compared with 14-bit ADCs and floating-point processing, RESQALE uses 6-bit ADCs to cut the data rate by 57%, replaces general multiplications in digital demodulation with bit-wise operations, and reduces combined storage for filter coefficients and network weights by up to 73%. Replaying experimental five-qubit recordings [1], we find classification accuracy reduces by only 0.14 percentage points at 1000 ns and by 0.31 percentage points at 250 ns.",
+      "categories": [
+        "cs.AR",
+        "quant-ph"
+      ],
+      "published": "2026-12-23",
+      "score": 0.8933464245851134,
+      "similar_to": [
+        {
+          "title": "System Characterization of Dispersive Readout in Superconducting Qubits",
+          "id": "2402.00413",
+          "similarity": 0.8525320291519165
+        },
+        {
+          "title": "Transmon qubit readout fidelity at the threshold for quantum error correction without a quantum-limited amplifier",
+          "id": "2208.05879",
+          "similarity": 0.8508031964302063
+        }
+      ],
+      "summary": {
+        "summary": "Frequency-division multiplexing lets superconducting qubits share a readout line. The controller must separate the qubit tones in every sample, yet it classifies each qubit only once per readout.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.38188",
+      "title": "Demountable microwave links between multiqubit superconducting processors",
+      "authors": [
+        "Shun Hu",
+        "Bo Ren",
+        "Yu Yan",
+        "Zhaohua Yang",
+        "Shichuan Xue",
+        "Zhida Zhang",
+        "Zhongcheng Xiang",
+        "Zhihui Peng",
+        "Dongning Zheng",
+        "Xiang Fu",
+        "Mingtang Deng"
+      ],
+      "abstract": "Demountable links could simplify module replacement in superconducting processors, but their joints can introduce additional loss compared with fixed all-superconducting links. Understanding how to operate such loss-dominated channels is therefore important for practical modular architectures. Here we built demountable microwave links between multiqubit superconducting processors. The joints in this implementation contain normal-metal components, making the channel lossy. We performed and compared double-swap, resonant hybrid, and detuned hybrid transfer protocols through the lossy channels. Detuning both qubits from the bus reduces its occupation and increases the maximum transfer efficiency relative to resonant hybrid operation, at the cost of a longer gate. A three-state model reproduces the measured transfer maps and explains the competition between reduced bus-induced loss and the additional qubit relaxation accumulated during the longer gate. In the relaxation-only limit, the model also determines the gain boundary, onset, and gate-time cost for detuning-enhanced transfer. These results quantify the loss penalty of the present joints and provide experimentally grounded guidance for protocol selection in demountable and other loss-dominated quantum interconnects.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.supr-con"
+      ],
+      "published": "2026-12-23",
+      "score": 0.8739767228683928,
+      "similar_to": [
+        {
+          "title": "A Modular Cryogenic Link for Microwave Quantum Communication Over Distances of Tens of Meters",
+          "id": "2604.15971",
+          "similarity": 0.8401956558227539
+        },
+        {
+          "title": "Wiring surface loss of a superconducting transmon qubit",
+          "id": "2311.16794",
+          "similarity": 0.8370172381401062
+        }
+      ],
+      "summary": {
+        "summary": "Demountable links could simplify module replacement in superconducting processors, but their joints can introduce additional loss compared with fixed all-superconducting links. Understanding how to operate such loss-dominated channels is therefore important for practical modular architectures.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.38566",
+      "title": "Surface participation of superconducting circuits from two capacitance calculations",
+      "authors": [
+        "Joseph Yaker",
+        "Nicolas Dirnegger"
+      ],
+      "abstract": "The contribution of a thin dielectric layer to loss in a superconducting circuit is proportional to its surface participation, the fraction of electric energy stored in the layer. Direct evaluation typically requires resolving nanometer-scale features in millimeter-scale circuits. We instead infer surface participation from the sensitivity of capacitance to small displacements of the metal edges. This sensitivity and the electric energy stored near the edges depend on the same integral of the squared edge-field amplitude. We obtain the sensitivity from two capacitance calculations by expanding and contracting the metal pattern by about 1 micrometer. The one remaining length, an inner cutoff set by the edge profile, is calibrated once for each interface and fabrication process. For six complete qubit layouts, the predicted metal-substrate participations agree with boundary-element calculations to within 4%. Together, the two finite-element calculations take about a minute. A learned capacitance model reduces this time to about a second, with participation estimates within 10% of boundary-element values for six rectangular-pad layouts. The same sensitivity predicts frequency shifts due to over-etching, allowing layouts of equal capacitance to be compared in terms of surface participation and etch tolerance.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.supr-con",
+        "physics.app-ph"
+      ],
+      "published": "2026-12-23",
+      "score": 0.7101392657246351,
+      "similar_to": [
+        {
+          "title": "Surface participation and dielectric loss in superconducting qubits",
+          "id": "1509.01854",
+          "similarity": 0.8634958267211914
+        },
+        {
+          "title": "Wiring surface loss of a superconducting transmon qubit",
+          "id": "2311.16794",
+          "similarity": 0.8527879118919373
+        }
+      ],
+      "summary": {
+        "summary": "The contribution of a thin dielectric layer to loss in a superconducting circuit is proportional to its surface participation, the fraction of electric energy stored in the layer. Direct evaluation typically requires resolving nanometer-scale features in millimeter-scale circuits.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.38518",
+      "title": "Dual-target simultaneous cross-resonance in fixed-frequency transmons",
+      "authors": [
+        "Nilton F. G. Filho",
+        "Kazuhisa Ogawa",
+        "Toshi Sumida",
+        "Ryutaro Ohira",
+        "Koichiro Ban",
+        "Akinori Machino",
+        "Yuto Ikegai",
+        "Takafumi Miyanaga",
+        "Hidehisa Shiomi",
+        "Yasunari Suzuki",
+        "Yutaka Tabuchi",
+        "Shuhei Tamate",
+        "Makoto Negoro"
+      ],
+      "abstract": "Multiqubit operations on fixed-frequency transmons are often built from sequential CNOT gates driven by cross-resonance (CR), whose long durations accumulate decoherence errors. Although simultaneous drives can shorten them, driving two target qubits from one control qubit at their distinct frequencies has not been benchmarked as a calibrated gate. Here, we implement dual-target simultaneous CR (DT-SCR), which realizes a CNOTNOT gate natively in half the duration of two sequential CNOT gates at comparable CR amplitudes per target. We evaluate both gates by the same quantum process tomography procedure, obtaining average gate fidelities of 96.43% $\\pm$ 0.41% for DT-SCR and 94.39% $\\pm$ 0.52% for sequential CNOT. The equally low coherent errors of both gates indicate that the fidelity gain comes from the shorter duration, which roughly halves the decoherence error. Using error amplification, we measure an unconditional mixed-target XX rotation of about 2 mrad per DT-SCR gate, as predicted by the effective Hamiltonian we derive. For sequential CNOT, the rotation is too small to distinguish from zero. Finally, in a seven-qubit cluster-state preparation circuit, DT-SCR halves the entangling depth and raises the state fidelity from 72.6% $\\pm$ 0.4% to 83.6% $\\pm$ 0.4%.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.supr-con"
+      ],
+      "published": "2026-12-23",
+      "score": 0.6108816369852976,
+      "similar_to": [
+        {
+          "title": "Procedure for systematically tuning up crosstalk in the cross resonance gate",
+          "id": "1603.04821",
+          "similarity": 0.898452639579773
+        },
+        {
+          "title": "Suppression of crosstalk in superconducting qubits using dynamical decoupling",
+          "id": "2108.04530",
+          "similarity": 0.8515734672546387
+        }
+      ],
+      "summary": {
+        "summary": "Multiqubit operations on fixed-frequency transmons are often built from sequential CNOT gates driven by cross-resonance (CR), whose long durations accumulate decoherence errors. Although simultaneous drives can shorten them, driving two target qubits from one control qubit at their distinct frequencies has not been benchmarked as a calibrated gate.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.39365",
+      "title": "Josephson Spin Resonance: dc Detection of Single-Spin Coherence Driven by the ac Josephson Effect",
+      "authors": [
+        "Tomás M. Sintes-Pineda",
+        "Christian R. Ast",
+        "Juan Carlos Cuevas"
+      ],
+      "abstract": "A superconducting tunnel junction subject to a bias voltage $V$ generates an ac field of frequency $ω_{\\rm J} = 2eV/\\hbar$, the ac Josephson effect. Here we predict that a quantum spin in the junction can absorb it. Specifically, when $ω_{\\rm J}$ matches a spin transition frequency, Cooper-pair tunneling drives a spin coherence that rectifies the Josephson current into a dc signal, the Josephson spin resonance (JSR). Each current peak has a width given by the spin coherence time $T_2$ and a height determined by a pair-induced Rabi frequency. We derive the selection rules that decide which transitions are JSR active and discuss in which systems this phenomenon can be observed. Overall, JSR enables microwave-free spin resonance in superconducting scanning tunneling microscopy.",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.supr-con"
+      ],
+      "published": "2026-12-23",
+      "score": 0.5762893485581646,
+      "similar_to": [
+        {
+          "title": "Observation of high coherence in Josephson junction qubits measured in a three-dimensional circuit QED architecture",
+          "id": "1105.4652",
+          "similarity": 0.8216005563735962
+        },
+        {
+          "title": "Observation of Josephson Harmonics in Tunnel Junctions",
+          "id": "2302.09192",
+          "similarity": 0.8039960861206055
+        }
+      ],
+      "summary": {
+        "summary": "A superconducting tunnel junction subject to a bias voltage $V$ generates an ac field of frequency $ω_{\\rm J} = 2eV/\\hbar$, the ac Josephson effect. Here we predict that a quantum spin in the junction can absorb it.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.38118",
+      "title": "Non-cryogenic near-infrared single-photon detection with 70% system efficiency",
+      "authors": [
+        "Bo-Feng Gao",
+        "An-Ran Guo",
+        "Ming-Yang Zheng",
+        "Dong An",
+        "Zheng-Xiao Liu",
+        "Kun-Peng Yi",
+        "Chao Yu",
+        "Guang-Kuo Si",
+        "Jin-Long Jiao",
+        "Ji-Chao Lin",
+        "Bin Wang",
+        "Xiu-Ping Xie",
+        "Jun Zhang",
+        "Qiang Zhang",
+        "Jian-Wei Pan"
+      ],
+      "abstract": "High-efficiency near-infrared single-photon detection without cryogenic cooling is important for the practical deployment of quantum communication, sensing, and metrology. Here, we demonstrate a free-running up-conversion single-photon detector achieving a system photon detection efficiency of 70.2% at 1300 nm with a system dark count rate of 854 counts per second. This performance is enabled by a periodically poled thin-film lithium niobate waveguide with a photon-number conversion efficiency of 90.1% and a silicon single-photon avalanche diode with a photon detection efficiency of 88% at 780 nm. Waveguide sidewall polishing and tantalum pentoxide cladding reduce propagation losses, while an ultrathin surface doping layer and optimized optical absorption enhance the silicon detector efficiency. Efficient optical routing and filtering preserve the combined performance of these components. The silicon detector operates at 0 °C using thermoelectric cooling, and the complete system requires no cryogenic refrigeration. These results demonstrate a high-efficiency approach to near-infrared photon counting and support the development of practical single-photon detection systems for quantum technologies. Moreover, such a scheme could be extended across wavelengths ranging from the ultraviolet to the mid-infrared bands.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-23",
+      "score": 0.5638390205323572,
+      "similar_to": [
+        {
+          "title": "Always-on, highly efficient microwave photon detector based on a superconducting artificial molecule",
+          "id": "2608.12972",
+          "similarity": 0.8038830757141113
+        },
+        {
+          "title": "Enhancing the sensitivity of single microwave photon detection with bandwidth tunability",
+          "id": "2501.07354",
+          "similarity": 0.7818511128425598
+        }
+      ],
+      "summary": {
+        "summary": "High-efficiency near-infrared single-photon detection without cryogenic cooling is important for the practical deployment of quantum communication, sensing, and metrology. Here, we demonstrate a free-running up-conversion single-photon detector achieving a system photon detection efficiency of 70.2% at 1300 nm with a system dark count rate of 854 counts per second.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.38608",
+      "title": "Josephson diode effect in an artificially asymmetric superconducting interferometer",
+      "authors": [
+        "Yupeng Li",
+        "Anqi Wang",
+        "Yu Hong",
+        "Zhiyuan Zhang",
+        "Dayu Yan",
+        "Xingchen Guo",
+        "Xiaofan Shi",
+        "Xiao Deng",
+        "Ziwei Dou",
+        "Guangtong Liu",
+        "Fanming Qu",
+        "Youguo Shi",
+        "Li Lu",
+        "Jie Shen"
+      ],
+      "abstract": "Since the discovery of the superconducting/Josephson diode effect (SDE/JDE), substantial research efforts have been directed toward performance enhancement and practical application exploration. While promising, the SDE's transition to widespread use depends on solving key challenges related to performance stability, controllability, and fabrication simplicity. In this study, we demonstrate a facile yet effective strategy to realizing the JDE in an engineered asymmetric superconducting interferometer. This interferometer incorporates two Josephson junctions with an intentionally designed width asymmetry to break inversion symmetry, thereby simplifying the fabrication process. The JDE is efficiently induced under a small external magnetic field. Crucially, another essential condition for the JDE - the presence of higher-order harmonics in the current-phase relation (CPR) - is easily generated within these junctions. This is unambiguously detected via microwave irradiation experiments through the observation of half-integer Shapiro steps. The evolution of the JDE under microwave irradiation is systematically studied, offering valuable insights into its potential applications under such conditions. By combining a streamlined device design with comprehensive microwave analysis, this work presents an effective strategy for realizing the JDE, underscoring its potential for future superconducting quantum electronics.",
+      "categories": [
+        "cond-mat.supr-con"
+      ],
+      "published": "2026-12-23",
+      "score": 0.5344960653930695,
+      "similar_to": [
+        {
+          "title": "Collapse and Inversion of the Josephson Potential in a Strongly Driven Superconducting Circuit",
+          "id": "2607.14344",
+          "similarity": 0.8093787431716919
+        },
+        {
+          "title": "Phase-sensitive cascade quantum amplifier with nearly noiseless operation",
+          "id": "2608.25645",
+          "similarity": 0.8092387914657593
+        }
+      ],
+      "summary": {
+        "summary": "Since the discovery of the superconducting/Josephson diode effect (SDE/JDE), substantial research efforts have been directed toward performance enhancement and practical application exploration. While promising, the SDE's transition to widespread use depends on solving key challenges related to performance stability, controllability, and fabrication simplicity.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.38267",
+      "title": "A compact hollow cylindrical radio-frequency resonator for cryogenic ion traps",
+      "authors": [
+        "Yi-Fan Zheng",
+        "Jin-Ming Cui",
+        "Yun-Feng Huang",
+        "Chuan-Feng Li",
+        "Guang-Can Guo"
+      ],
+      "abstract": "We present a compact, hollow cylindrical radio-frequency (RF) resonator for cryogenic ion traps. Its central aperture allows the cold stage supporting the ion trap to extend through the resonator without physical contact, thereby thermally isolating the trapping region from RF-induced heating in the resonator. We also implement a two-step impedance-matching method: the antenna-coil self-inductance and its mutual inductance with the main coil are preset at room temperature, while the residual mismatch after cooldown is corrected solely using an external room-temperature shunt-capacitor array. This approach eliminates the need for voltage-controlled capacitors or other tuning components inside the cryogenic environment. Without an output load, the loaded quality factor increases from 199 at room temperature to 848 near 5 K. With a capacitive load simulating an ion trap mounted on the third (trap) stage, it increases from 225 at room temperature to 677 near 5 K. Due to this capacitive load, the resonance frequency shifts from approximately 47 MHz to 35 MHz. At an RF output power of 2 W in this loaded configuration, the mean temperature rises by 9.02 K (from 4.81 K) at the second (resonator) stage and by 1.48 K (from 2.68 K) at the trap stage, demonstrating effective thermal isolation.",
+      "categories": [
+        "quant-ph",
+        "physics.ins-det"
+      ],
+      "published": "2026-12-23",
+      "score": 0.5290010862791579,
+      "similar_to": [
+        {
+          "title": "Wireless millikelvin interconnects for superconducting quantum hardware",
+          "id": "2607.13834",
+          "similarity": 0.78007572889328
+        },
+        {
+          "title": "Oval-shaped resonance distortion as a signature of quasiparticle heating effect in a niobium superconducting resonator",
+          "id": "2607.17791",
+          "similarity": 0.7717432975769043
+        }
+      ],
+      "summary": {
+        "summary": "We present a compact, hollow cylindrical radio-frequency (RF) resonator for cryogenic ion traps. Its central aperture allows the cold stage supporting the ion trap to extend through the resonator without physical contact, thereby thermally isolating the trapping region from RF-induced heating in the resonator.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    }
+  ],
+  "all_scores": [
+    0.9112,
+    0.8933,
+    0.874,
+    0.7101,
+    0.6109,
+    0.5763,
+    0.5638,
+    0.5345,
+    0.529,
+    0.4595,
+    0.4374,
+    0.3935,
+    0.3768,
+    0.3452,
+    0.3258,
+    0.2593,
+    0.2546,
+    0.2419,
+    0.2355,
+    0.2337,
+    0.2268,
+    0.2153,
+    0.2101,
+    0.2095,
+    0.2084,
+    0.2073,
+    0.1993,
+    0.1959,
+    0.1839,
+    0.1804,
+    0.1731,
+    0.1724,
+    0.1674,
+    0.1555,
+    0.1453,
+    0.1414,
+    0.1349,
+    0.1307,
+    0.1278,
+    0.1251,
+    0.1244,
+    0.1176,
+    0.1175,
+    0.1167,
+    0.1129,
+    0.109,
+    0.105,
+    0.1049,
+    0.104,
+    0.1038,
+    0.1024,
+    0.098,
+    0.0951,
+    0.0932,
+    0.0917,
+    0.0906,
+    0.0879,
+    0.083,
+    0.0808,
+    0.08,
+    0.0789,
+    0.0779,
+    0.0771,
+    0.0739,
+    0.0732,
+    0.0731,
+    0.0725,
+    0.0724,
+    0.0708,
+    0.0673,
+    0.065,
+    0.0639,
+    0.0634,
+    0.0634,
+    0.0629,
+    0.0597,
+    0.0595,
+    0.0594,
+    0.0589,
+    0.0585,
+    0.0561,
+    0.0558,
+    0.0554,
+    0.0552,
+    0.054,
+    0.0501,
+    0.049,
+    0.0488,
+    0.0484,
+    0.0479,
+    0.0478,
+    0.0472,
+    0.045,
+    0.0435,
+    0.0419,
+    0.0418,
+    0.0414,
+    0.0404,
+    0.0391,
+    0.0388,
+    0.0378,
+    0.0375,
+    0.0364,
+    0.036,
+    0.0333,
+    0.0329,
+    0.0328,
+    0.0327,
+    0.0312,
+    0.0292,
+    0.0292,
+    0.029,
+    0.0284,
+    0.028,
+    0.0278,
+    0.0265,
+    0.0262,
+    0.0258,
+    0.0251,
+    0.0234,
+    0.0231,
+    0.023,
+    0.0224,
+    0.0219,
+    0.0216,
+    0.0215,
+    0.0209,
+    0.0207,
+    0.0192,
+    0.0191,
+    0.0191,
+    0.019,
+    0.0184,
+    0.0181,
+    0.0181,
+    0.0178,
+    0.0177,
+    0.0175,
+    0.0171,
+    0.0171,
+    0.0171,
+    0.016,
+    0.0158,
+    0.015,
+    0.0148,
+    0.0146,
+    0.0145,
+    0.0138,
+    0.0125,
+    0.012,
+    0.0114,
+    0.0114,
+    0.0113,
+    0.0112,
+    0.0108,
+    0.0107,
+    0.0104,
+    0.0095,
+    0.0094,
+    0.0087,
+    0.0086,
+    0.008,
+    0.0079,
+    0.0079,
+    0.0076,
+    0.0075,
+    0.007,
+    0.0068,
+    0.0067,
+    0.0065,
+    0.0064,
+    0.0063,
+    0.0063,
+    0.0058,
+    0.0056,
+    0.0053,
+    0.005,
+    0.0049,
+    0.0049,
+    0.0048,
+    0.0047,
+    0.0043,
+    0.0041,
+    0.004,
+    0.0031,
+    0.0029,
+    0.0029,
+    0.0027,
+    0.0019
+  ]
+}
