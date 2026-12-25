@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-25",
+  "n_fetched": 142,
+  "papers": [
+    {
+      "id": "2612.41267",
+      "title": "Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates",
+      "authors": [
+        "Luojia Xu",
+        "Haifeng Yu",
+        "Xuegang Li"
+      ],
+      "abstract": "The superconducting platform is a leading candidate for fault-tolerant quantum computing (FTQC), where tunable couplers are key to fast, high-fidelity two-qubit gates. Conventional tunable couplers require a dedicated control line, adding crosstalk, wiring and packaging complexity, and calibration overhead. Here we propose a mutual-inductance coupling model whose effective coupling is tuned by the qubit frequency rather than the coupler frequency, eliminating the coupler's control line. A simple stepwise optimization suffices to identify the controlled-Z operating point, and the simulated gate reaches a fidelity exceeding 99.99\\% within 47.5 ns in the absence of decoherence. Moreover, at the decoupling point the XY coupling and the residual ZZ interaction vanish simultaneously, as required for high-fidelity single-qubit operations. The same principle further yields an XYZ line scheme whose drive coupling is also tuned by the qubit frequency. Because FTQC requires scaling to large qubit arrays under tight wiring and crosstalk budgets, this scheme provides a direct scalability advantage for large-scale superconducting processors.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-24",
+      "score": 0.8784911902800475,
+      "similar_to": [
+        {
+          "title": "A tunable coupling scheme for implementing high-fidelity two-qubit gates",
+          "id": "1803.09813",
+          "similarity": 0.9098877310752869
+        },
+        {
+          "title": "A double-resonator coupler for high-fidelity two-qubit gates between superconducting qubits",
+          "id": "2609.05222",
+          "similarity": 0.903048038482666
+        }
+      ],
+      "summary": {
+        "summary": "The superconducting platform is a leading candidate for fault-tolerant quantum computing (FTQC), where tunable couplers are key to fast, high-fidelity two-qubit gates. Conventional tunable couplers require a dedicated control line, adding crosstalk, wiring and packaging complexity, and calibration overhead.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.39892",
+      "title": "The Andreev Singlet-Triplet Qubit",
+      "authors": [
+        "Markus Plautz",
+        "William Samuelson",
+        "Martin Leijnse",
+        "Jeroen Danon"
+      ],
+      "abstract": "We propose the Andreev singlet-triplet (AST) qubit, in which two quantum dots are connected in series between superconducting leads to form a Josephson junction. As in Andreev spin qubits, the supercurrent through the junction depends on the qubit state. We show that, in the presence of spin-orbit coupling, crossed Andreev reflection via excited dot orbitals gives rise to a phase-dependent effective field that couples the singlet and triplet states. At a fixed phase difference, the AST qubit can be operated as a conventional singlet-triplet qubit, with initialization and readout by Pauli spin blockade and electrically controlled single-qubit gates. First-order protection against slow detuning and phase noise is maintained both at the idle point and during all gate operations. For two-qubit gates, we exploit the electrical tunability of the effective field to selectively couple any pair of qubits sharing a common Josephson junction, regardless of their separation and without changing the superconducting phase biases. The AST qubit thus combines the established operation of singlet-triplet qubits with the long-range connectivity of superconducting circuits.",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.supr-con",
+        "quant-ph"
+      ],
+      "published": "2026-12-23",
+      "score": 0.8090029904217032,
+      "similar_to": [
+        {
+          "title": "Experimental realization of an intrinsically error-protected superconducting qubit",
+          "id": "1910.07542",
+          "similarity": 0.8425477147102356
+        },
+        {
+          "title": "Observation of high coherence in Josephson junction qubits measured in a three-dimensional circuit QED architecture",
+          "id": "1105.4652",
+          "similarity": 0.8398805856704712
+        }
+      ],
+      "summary": {
+        "summary": "We propose the Andreev singlet-triplet (AST) qubit, in which two quantum dots are connected in series between superconducting leads to form a Josephson junction. As in Andreev spin qubits, the supercurrent through the junction depends on the qubit state.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.40740",
+      "title": "Real-Time Dynamic Decoding for Fast Transversal Architectures",
+      "authors": [
+        "Marco Venere",
+        "M. Subhi Abo Rdan",
+        "Adrian Liu",
+        "Andi Gu",
+        "Juan Pablo Bonilla Ataides",
+        "Ipek Eryilmaz",
+        "Marco D. Santambrogio",
+        "Soonwon Choi",
+        "Mikhail Lukin",
+        "Susanne F. Yelin",
+        "Jason Cong",
+        "Hengyun Zhou"
+      ],
+      "abstract": "Large-scale fault-tolerant quantum computing relies on quantum error correction, which requires fast and accurate decoders to infer errors from syndrome measurements. Universal quantum circuits impose an additional requirement: decoded mid-circuit measurement outcomes determine subsequent logical operations, so the decoding problem itself must adapt in real time as the circuit executes. While literature mostly focused on memory experiments and fixed circuits, whose sequence of instructions is static and known in advance, decoding dynamic circuits in real time introduces novel challenges. Here, we develop methods for this dynamic decoding problem, focusing on fast transversal architectures. These architectures require only a constant number of syndrome extraction rounds per logical gate, significantly improving the logical clock speed, but introduce correlations across logical qubits that make dynamic decoding more challenging. To address these challenges, we first exploit the locality of the decoding problem to develop a detector error model (DEM) compiler that assembles precomputed components and updates them on the fly as measurement outcomes determine which gates are executed. This reuse of operation-specific components also guides the design of TRAQ (Transversal, Real-time, Adaptive Quantum decoder), a mixture-of-experts neural decoder in which gate-specific experts are selected dynamically to follow the executed circuit. We implement TRAQ on an FPGA, demonstrating real-time dynamic decoding of transversal surface code circuits, including feed-forward of decoded outcomes on chip, with a microsecond-level latency. Our work paves the way for integrating real-time dynamic decoding into large-scale fault-tolerant quantum computation.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-24",
+      "score": 0.589555856435692,
+      "similar_to": [
+        {
+          "title": "Demonstrating real-time and low-latency quantum error correction with superconducting qubits",
+          "id": "2410.05202",
+          "similarity": 0.8784239888191223
+        },
+        {
+          "title": "Demonstrating dynamic surface codes",
+          "id": "2412.14360",
+          "similarity": 0.8700743317604065
+        }
+      ],
+      "summary": {
+        "summary": "Large-scale fault-tolerant quantum computing relies on quantum error correction, which requires fast and accurate decoders to infer errors from syndrome measurements. Universal quantum circuits impose an additional requirement: decoded mid-circuit measurement outcomes determine subsequent logical operations, so the decoding problem itself must adapt in real time as the circuit executes.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.40682",
+      "title": "Logical performance of erasure-aware quantum memories with a native three-qubit Rydberg gate",
+      "authors": [
+        "Jia Zheng",
+        "Le-Jiang Yu",
+        "Chao Gao"
+      ],
+      "abstract": "Native multiqubit gates can compress quantum error-correction circuits, yet fewer gates need not lead to fewer logical errors. We investigate when such compression yields a logical advantage using a native three-qubit Rydberg CZZ gate and a matched CZ gate. For metastable $^{171}\\mathrm{Yb}$, we derive site-resolved erasure-Pauli channels from Lindblad dynamics, including multi-atom erasures and correlated phase errors induced by a shared pulse. With erasure-aware decoding, the native circuits raise per-gate fault thresholds by 35-44% across CSS and XZZX surface codes and a hybrid-fusion cluster-state memory. At the subthreshold operating points studied, the native and reference circuits break even at CZZ-to-CZ fault probability ratios of about 1.5 for the planar codes and 2 for the cluster. Both CZZ pulses under study incur more Rydberg exposure than two CZ gates and show no clear intrinsic logical advantage. Compression can nevertheless reduce logical failure by removing noisy auxiliary operations. Whether it does so depends on where these faults occur, how they propagate, and the Pauli structure of unflagged errors. These results provide quantitative guidance for the design and use of native multiqubit gates in quantum memories.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.quant-gas"
+      ],
+      "published": "2026-12-24",
+      "score": 0.521890124834511,
+      "similar_to": [
+        {
+          "title": "Hardware-efficient quantum error correction via concatenated bosonic qubits",
+          "id": "2409.13025",
+          "similarity": 0.8530104160308838
+        },
+        {
+          "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+          "id": "2308.07915",
+          "similarity": 0.8530031442642212
+        }
+      ],
+      "summary": {
+        "summary": "Native multiqubit gates can compress quantum error-correction circuits, yet fewer gates need not lead to fewer logical errors. We investigate when such compression yields a logical advantage using a native three-qubit Rydberg CZZ gate and a matched CZ gate.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    }
+  ],
+  "all_scores": [
+    0.8785,
+    0.809,
+    0.5896,
+    0.5219,
+    0.4919,
+    0.4492,
+    0.3936,
+    0.3814,
+    0.3705,
+    0.3667,
+    0.3362,
+    0.2899,
+    0.2825,
+    0.2753,
+    0.2625,
+    0.256,
+    0.2392,
+    0.2093,
+    0.2046,
+    0.1993,
+    0.196,
+    0.1817,
+    0.181,
+    0.1742,
+    0.1732,
+    0.1731,
+    0.1711,
+    0.1701,
+    0.1607,
+    0.1595,
+    0.1511,
+    0.1495,
+    0.1287,
+    0.1135,
+    0.1051,
+    0.1046,
+    0.0994,
+    0.0992,
+    0.0988,
+    0.0965,
+    0.0944,
+    0.0813,
+    0.0769,
+    0.0758,
+    0.0752,
+    0.0748,
+    0.0745,
+    0.0726,
+    0.0707,
+    0.0689,
+    0.0653,
+    0.0652,
+    0.0588,
+    0.0547,
+    0.0524,
+    0.0522,
+    0.051,
+    0.0496,
+    0.0487,
+    0.0482,
+    0.0464,
+    0.0462,
+    0.0462,
+    0.0432,
+    0.0428,
+    0.0419,
+    0.041,
+    0.0393,
+    0.038,
+    0.038,
+    0.0371,
+    0.0365,
+    0.0354,
+    0.032,
+    0.0319,
+    0.0317,
+    0.0311,
+    0.0307,
+    0.0294,
+    0.0293,
+    0.0286,
+    0.0258,
+    0.0247,
+    0.0241,
+    0.024,
+    0.0236,
+    0.0227,
+    0.0219,
+    0.0216,
+    0.0214,
+    0.0206,
+    0.0204,
+    0.019,
+    0.018,
+    0.0173,
+    0.0173,
+    0.0167,
+    0.0166,
+    0.0166,
+    0.0148,
+    0.0147,
+    0.0146,
+    0.0144,
+    0.014,
+    0.014,
+    0.0131,
+    0.0131,
+    0.0131,
+    0.0129,
+    0.0121,
+    0.0119,
+    0.0112,
+    0.011,
+    0.011,
+    0.0107,
+    0.0104,
+    0.0091,
+    0.0089,
+    0.0088,
+    0.0088,
+    0.0087,
+    0.0084,
+    0.0074,
+    0.0074,
+    0.0067,
+    0.0064,
+    0.0053,
+    0.005,
+    0.005,
+    0.0049,
+    0.0045,
+    0.0042,
+    0.0041,
+    0.0041,
+    0.0038,
+    0.0036,
+    0.0033,
+    0.0031,
+    0.003,
+    0.0025,
+    0.0012,
+    0.0008
+  ]
+}
