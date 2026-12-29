@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-29",
+  "n_fetched": 259,
+  "papers": [
+    {
+      "id": "2612.44488",
+      "title": "A parity-protected integer-fluxonium surface-code architecture with dynamically parked transmon couplers",
+      "authors": [
+        "Chih-Hsun Chien",
+        "Chiang-Yuan Hu",
+        "Yu-Chi Chang",
+        "Sheng-Chieh Chiu",
+        "Ting-Ching Huang",
+        "Yen-Hsiang Lin"
+      ],
+      "abstract": "Integer fluxonium at zero external flux encodes a qubit in its even-parity states $|g\\rangle$ and $|f\\rangle$, suppressing single-photon charge relaxation and leaving thermally saturated $f\\to e$ decay as the main loss. We use the same parity selection rule to recover leakage passively. A 420 ns two-drive, resonator-assisted leakage reduction unit (LRU) runs during ancilla readout, leaves $\\{|g\\rangle,|f\\rangle\\}$ dark, and pumps 98.8% of $|e\\rangle$ back to $|f\\rangle$, turning each restored decay into a pure phase error. We place this LRU in a rotated fluxonium-transmon-fluxonium surface code with static zero-flux qubits and asymmetric-SQUID transmon couplers parked away from the qubits between gates and pulsed to their upper sweet spots for 95 ns CZ gates ($8.3\\times 10^{-4}$ simulated infidelity at 20 mK). Existing resonators reset excited couplers without coupler readout. With published fluxonium coherence and single-qubit errors, a 1% readout target, and assumed coupler coherence, explicit coupler-trajectory simulations with correlated matching give a logical error of $2.7\\times 10^{-5}$ per 1796 ns cycle at $d=7$ and $Λ_{5/7}=5.0$ for the XZZX code ($22\\times$ below a matched transmon simulation), and $Λ_{7/9}=5.8$ at $d=9$. Without the LRU, leakage accumulates over successive rounds. Temperature sweeps show that the 44-46 mK limit comes from warm resonators refilling parked couplers and driving reverse LRU pumping, not from the fluxonia. Building this processor therefore requires resonators and couplers colder than about 40 mK, readout improved from 3.7% to 1% (or a 1996 ns cycle at measurement efficiency 0.35), and 0.5% asymmetric-SQUID annealing.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.supr-con"
+      ],
+      "published": "2026-12-28",
+      "score": 0.9214804893173585,
+      "similar_to": [
+        {
+          "title": "Scalable Fluxonium Quantum Processors via Tunable-Coupler Architecture",
+          "id": "2604.13363",
+          "similarity": 0.8753615617752075
+        },
+        {
+          "title": "Fast Flux-Activated Leakage Reduction for Superconducting Quantum Circuits",
+          "id": "2309.07060",
+          "similarity": 0.8701826333999634
+        }
+      ],
+      "summary": {
+        "summary": "Integer fluxonium at zero external flux encodes a qubit in its even-parity states $|g\\rangle$ and $|f\\rangle$, suppressing single-photon charge relaxation and leaving thermally saturated $f\\to e$ decay as the main loss. We use the same parity selection rule to recover leakage passively.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.42962",
+      "title": "Suppressing Coherent Errors in Transmon Cluster-State Preparation with Synthetic Gauge Flux",
+      "authors": [
+        "Sina Soleimanikahnoj"
+      ],
+      "abstract": "In transmon lattices, four layers of controlled-$Z$ (CZ) gates can prepare a cluster state with any number of qubits, but small errors on individual qubit bonds accumulate as the lattice grows. We propose to prepare the cluster state by entangling all neighboring qubits simultaneously with exchange and two-mode squeezing. Shifting the phase of both drive tones by $180^\\circ$ on selected qubit bonds puts $π$ flux through every four-qubit square, so that coherent errors from virtual transitions to higher levels partially cancel. At fixed drive strength, this removes 71% of the leading coherent loss in large arrays, compared with driving every bond with the same phase. For $T_1=50$ $μ$s and $T_2=62$ $μ$s, we predict square clusters of up to 169 qubits at 80% fidelity with our $π$-flux protocol, compared with 100 qubits when the CZ layer duration is chosen to minimize gate error.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-26",
+      "score": 0.754071159413972,
+      "similar_to": [
+        {
+          "title": "Suppression of static ZZ interaction in an all-transmon quantum processor",
+          "id": "2011.03976",
+          "similarity": 0.8544044494628906
+        },
+        {
+          "title": "Efficient Z-Gates for Quantum Computing",
+          "id": "1612.00858",
+          "similarity": 0.8526729345321655
+        }
+      ],
+      "summary": {
+        "summary": "In transmon lattices, four layers of controlled-$Z$ (CZ) gates can prepare a cluster state with any number of qubits, but small errors on individual qubit bonds accumulate as the lattice grows. We propose to prepare the cluster state by entangling all neighboring qubits simultaneously with exchange and two-mode squeezing.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.43381",
+      "title": "In situ probe of global magnetic field noise in cryogenic environments using a highly coherent spin qubit in silicon",
+      "authors": [
+        "Hyoju Hwang",
+        "Shinwoo Lee",
+        "Hanseo Sohn",
+        "Hyeongyu Jang",
+        "Jaemin Park",
+        "Changgyu Mun",
+        "Changmin Hwang",
+        "Lucas E. A. Stehouwer",
+        "Davide Degli Esposti",
+        "Giordano Scappucci",
+        "Dohun Kim"
+      ],
+      "abstract": "Distinguishing global magnetic-field noise from device-intrinsic noise is essential for understanding coherence limitations in semiconductor spin qubits. Here, two spin qubits with distinct decoherence characteristics, including a highly coherent qubit, are used to investigate the impact of global magnetic-field noise by comparing persistent and driven operation of a superconducting magnet. Analysis of qubit coherence, resonance-frequency noise spectra, and interqubit correlations reveals strongly correlated qubit-frequency fluctuations associated with global magnetic-field noise during driven operation. At an applied magnetic field of 0.44 T, the measured current fluctuations from the magnet power supply limit $T_2^*$ to approximately 2 $μ$s, while Bayesian frequency feedback restores qubit coherence to 58% of its persistent-mode reference value. These results quantitatively assess the coherence limitations imposed by magnet-current instability and demonstrate active frequency feedback as a compensation strategy to mitigate the resulting coherence degradation.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-27",
+      "score": 0.729578181420488,
+      "similar_to": [
+        {
+          "title": "The Flux Qubit Revisited to Enhance Coherence and Reproducibility",
+          "id": "1508.06299",
+          "similarity": 0.8748987913131714
+        },
+        {
+          "title": "Dynamical decoupling and noise spectroscopy with a superconducting flux qubit",
+          "id": "1101.4707",
+          "similarity": 0.867985725402832
+        }
+      ],
+      "summary": {
+        "summary": "Distinguishing global magnetic-field noise from device-intrinsic noise is essential for understanding coherence limitations in semiconductor spin qubits. Here, two spin qubits with distinct decoherence characteristics, including a highly coherent qubit, are used to investigate the impact of global magnetic-field noise by comparing persistent and driven operation of a superconducting magnet.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.44965",
+      "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026",
+      "authors": [
+        "Konstantinos Karagiannis"
+      ],
+      "abstract": "Estimates of the quantum resources needed to break 256-bit elliptic curves fell sharply in 2026, but the headline figures mix logical and physical qubits, secp256k1 and NIST P-256, single-shot and expected runtimes, and different error-correction stacks. We re-cost 20 circuit variants from 11 studies (2017-2026) under one fault-tolerant model with three surface-code stacks, the most aggressive calibrated to Gidney's 2025 RSA-2048 layout. (1) Google's figure of fewer than 500,000 physical qubits at p=10^-3 is consistent with our model only with a leaner layout, looser fault budget or denser cold storage than our default (lowest in our grid: 420k for its low-qubit circuit, 505k for its low-gate circuit). Splitting the attack into 102 short runs (Guang et al.) reaches 479k at default settings if runs corrupted by hardware faults can be detected and discarded; if the 102 runs must instead share a single fault budget, it needs 813k. (2) If cultivated T states have the error reported at p=10^-3, the ten single-run 2026 circuits that use them directly have expected runtimes 1.3-2.4x their single-shot times, mostly from magic-state faults. (3) Fewer logical qubits do not mean fewer physical qubits: Chevignard et al.'s 1,193-qubit P-256 circuit ranks 3rd in logical and 13th in physical qubits, and needs about 6-11 years over its 22 runs even if faulty runs can be discarded. (4) Across two matched circuit pairs and twelve scenarios, P-256 needs the same physical qubits as secp256k1 to within 4% and 1.45-1.93x the expected runtime. (5) Khattar et al.'s 21-second primed attack needs about 7.3M physical qubits across 13 machines, and if every machine must run fault-free it succeeds with probability 0.04 per attempt. We also correct accounting errors in the literature, including the attribution of Chevignard et al.'s P-224 figures to 256-bit curves. Code and data are provided as ancillary files.",
+      "categories": [
+        "quant-ph",
+        "cs.CR"
+      ],
+      "published": "2026-12-28",
+      "score": 0.5431334575274401,
+      "similar_to": [
+        {
+          "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+          "id": "2308.07915",
+          "similarity": 0.845820426940918
+        },
+        {
+          "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+          "id": "2207.06431",
+          "similarity": 0.8365553617477417
+        }
+      ],
+      "summary": {
+        "summary": "Estimates of the quantum resources needed to break 256-bit elliptic curves fell sharply in 2026, but the headline figures mix logical and physical qubits, secp256k1 and NIST P-256, single-shot and expected runtimes, and different error-correction stacks. We re-cost 20 circuit variants from 11 studies (2017-2026) under one fault-tolerant model with three surface-code stacks, the most aggressive calibrated to Gidney's 2025 RSA-2048 layout.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.42776",
+      "title": "A Novel Approach to Optimize Frequency Synthesizers for Quantum Computers",
+      "authors": [
+        "Marvin Jaeger",
+        "Simon Schulz",
+        "Bartosz Tegowski",
+        "Alexander Koelpin"
+      ],
+      "abstract": "Local oscillators (LOs) are an integral part of the signal generation chain of microwave-driven quantum computers, where they are used to upconvert the baseband pulses to the qubit excitation frequency. However, the LO adds phase noise to the signal, which reduces the quantum gate fidelity. Current design recommendations therefore aim to minimize the phase noise as far as possible, or to stay below a defined phase noise limit, using conventional microwave design methods. This increases costs and, as this work shows, is not optimal for operating quantum computers. Instead of minimizing the phase noise, this work proposes an optimization method that shapes the phase noise for optimal gate fidelity, considering the qubit filter functions resulting from the pulse form. For this purpose, the phase-locked loop (PLL) parameters of an integer-N synthesizer are optimized with the qubit infidelity as the objective function, both for a single pulse duration and for ranges of pulse durations, and for combinations of identity and drive pulses. The analysis predicts that this method reduces the infidelity by up to a decade compared to conventional RF-based optimization. Measurements of a modular LO with interchangeable loop filters validate the phase noise model and the stability of the optimized designs, and the infidelity calculated from the measured phase noise confirms the predicted improvement.",
+      "categories": [
+        "quant-ph",
+        "cs.SY",
+        "eess.SY"
+      ],
+      "published": "2026-12-26",
+      "score": 0.5396629164065508,
+      "similar_to": [
+        {
+          "title": "Fidelity-Aware Frequency Allocation and Transpilation Co-Design for Tunable Coupler Quantum Systems",
+          "id": "2605.21662",
+          "similarity": 0.8156458735466003
+        },
+        {
+          "title": "Procedure for systematically tuning up crosstalk in the cross resonance gate",
+          "id": "1603.04821",
+          "similarity": 0.8107047080993652
+        }
+      ],
+      "summary": {
+        "summary": "Local oscillators (LOs) are an integral part of the signal generation chain of microwave-driven quantum computers, where they are used to upconvert the baseband pulses to the qubit excitation frequency. However, the LO adds phase noise to the signal, which reduces the quantum gate fidelity.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.42218",
+      "title": "Quantum Antennas beyond the Chu Limit",
+      "authors": [
+        "Alex Krasnok"
+      ],
+      "abstract": "For almost eighty years the Chu limit has told engineers how fast an antenna much smaller than the wavelength can radiate. It governs ordinary antennas, which add no power, send and receive alike, and store no energy at rest. Molecules and superconducting circuits are small antennas too, because they emit photons through an oscillating dipole. Whether they obey the limit determines how fast quantum devices can exchange photons with free space. In this Letter, we derive for the first time the condition under which a transition between two quantum states beats the limit. A constant field induces a dipole in the emitter, and this transition alone must contribute more than 3/2 times that of an ideal metal or magnetic sphere of equal size. Energy stored at rest then supplies part of the field around the emitter, so less has to leave. Of eighteen polar molecules studied here, fifteen go beyond the limit. In a direct test, a superconducting loop in free space should do so nearly tenfold, until a small change of magnetic flux brings it back. The condition tells how to choose and design small, fast emitters.",
+      "categories": [
+        "quant-ph",
+        "physics.app-ph",
+        "physics.optics"
+      ],
+      "published": "2026-12-25",
+      "score": 0.5260662442393791,
+      "similar_to": [
+        {
+          "title": "Characterization of drive-induced unwanted state transitions in superconducting circuits",
+          "id": "2506.24070",
+          "similarity": 0.7885213494300842
+        },
+        {
+          "title": "Cavity quantum electrodynamics for superconducting electrical circuits: an architecture for quantum computation",
+          "id": null,
+          "similarity": 0.7841163873672485
+        }
+      ],
+      "summary": {
+        "summary": "For almost eighty years the Chu limit has told engineers how fast an antenna much smaller than the wavelength can radiate. It governs ordinary antennas, which add no power, send and receive alike, and store no energy at rest.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.42337",
+      "title": "Universal Dephasing Crossover in Qubit Detector Calibration",
+      "authors": [
+        "Tariq Aziz",
+        "Augusto Smerzi",
+        "Dong Wang"
+      ],
+      "abstract": "Quantum memory offers a means of improving detector calibration, yet how this advantage develops as detector noise decreases and the number of uses increases remains unresolved. By separating rotations of the detector effects from other parameter variations, we show that the optimal calibration enhancement among full-rank qubit detectors at high contrast is determined by phase estimation under independent dephasing. This correspondence establishes a universal crossover from coherent accumulation, with enhancement proportional to the number of uses, to a noise-limited regime with enhancement approaching one quarter of the detector contrast ratio. A simple rotating binary detector realizes this crossover. Adaptive control gains a lasting advantage over every parallel strategy including entangled ones when the number of uses stays near a third of the contrast ratio instead of growing at fixed noise. Our finding sets universal precision limits for full-rank qubit detectors of any design, and the adaptive advantage, intrinsic to phase estimation, extends beyond calibration.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-25",
+      "score": 0.5217581255998812,
+      "similar_to": [
+        {
+          "title": "Noise cross-correlations from single-shot measurements",
+          "id": "2509.22073",
+          "similarity": 0.848827064037323
+        },
+        {
+          "title": "Beating the Ramsey limit on sensing with deterministic qubit control",
+          "id": "2408.15926",
+          "similarity": 0.8475847244262695
+        }
+      ],
+      "summary": {
+        "summary": "Quantum memory offers a means of improving detector calibration, yet how this advantage develops as detector noise decreases and the number of uses increases remains unresolved. By separating rotations of the detector effects from other parameter variations, we show that the optimal calibration enhancement among full-rank qubit detectors at high contrast is determined by phase estimation under independent dephasing.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    }
+  ],
+  "all_scores": [
+    0.9215,
+    0.7541,
+    0.7296,
+    0.5431,
+    0.5397,
+    0.5261,
+    0.5218,
+    0.4642,
+    0.4409,
+    0.4177,
+    0.3973,
+    0.3928,
+    0.3841,
+    0.3721,
+    0.364,
+    0.3441,
+    0.3345,
+    0.3283,
+    0.3241,
+    0.3143,
+    0.2686,
+    0.2627,
+    0.2503,
+    0.2484,
+    0.2267,
+    0.2202,
+    0.2042,
+    0.1984,
+    0.1954,
+    0.1947,
+    0.1924,
+    0.19,
+    0.1885,
+    0.1885,
+    0.1755,
+    0.1659,
+    0.1633,
+    0.1598,
+    0.1554,
+    0.1543,
+    0.1521,
+    0.1477,
+    0.1454,
+    0.1422,
+    0.142,
+    0.1391,
+    0.1349,
+    0.1274,
+    0.1218,
+    0.1215,
+    0.1212,
+    0.1195,
+    0.1194,
+    0.1191,
+    0.1175,
+    0.1154,
+    0.1139,
+    0.112,
+    0.1084,
+    0.1047,
+    0.1038,
+    0.1029,
+    0.1009,
+    0.1006,
+    0.0945,
+    0.0945,
+    0.0942,
+    0.0936,
+    0.0927,
+    0.0923,
+    0.0921,
+    0.0875,
+    0.0834,
+    0.0831,
+    0.083,
+    0.082,
+    0.0804,
+    0.0798,
+    0.078,
+    0.0777,
+    0.0762,
+    0.0739,
+    0.0736,
+    0.0696,
+    0.0681,
+    0.0661,
+    0.0641,
+    0.0637,
+    0.0634,
+    0.063,
+    0.0618,
+    0.0611,
+    0.0605,
+    0.0599,
+    0.0587,
+    0.0573,
+    0.0563,
+    0.0561,
+    0.0553,
+    0.0532,
+    0.0527,
+    0.0502,
+    0.0496,
+    0.0495,
+    0.0472,
+    0.0458,
+    0.0458,
+    0.0457,
+    0.0455,
+    0.0439,
+    0.0439,
+    0.0432,
+    0.0432,
+    0.0425,
+    0.0411,
+    0.041,
+    0.041,
+    0.0409,
+    0.0406,
+    0.0405,
+    0.0397,
+    0.0396,
+    0.0393,
+    0.0391,
+    0.0389,
+    0.0383,
+    0.0375,
+    0.0373,
+    0.0372,
+    0.0372,
+    0.0351,
+    0.0346,
+    0.0344,
+    0.0341,
+    0.0339,
+    0.0338,
+    0.0336,
+    0.0324,
+    0.0302,
+    0.0299,
+    0.0296,
+    0.0293,
+    0.0293,
+    0.0292,
+    0.029,
+    0.0287,
+    0.0281,
+    0.0275,
+    0.0274,
+    0.0272,
+    0.0271,
+    0.0267,
+    0.0267,
+    0.0266,
+    0.0265,
+    0.0265,
+    0.0264,
+    0.026,
+    0.0255,
+    0.0254,
+    0.025,
+    0.0246,
+    0.0244,
+    0.0243,
+    0.0232,
+    0.023,
+    0.0225,
+    0.0221,
+    0.0217,
+    0.0209,
+    0.0207,
+    0.0206,
+    0.0206,
+    0.0204,
+    0.0204,
+    0.0192,
+    0.0185,
+    0.018,
+    0.0175,
+    0.0167,
+    0.0166,
+    0.0162,
+    0.0157,
+    0.0152,
+    0.0151,
+    0.015,
+    0.0148,
+    0.0146,
+    0.0144,
+    0.0144,
+    0.0142,
+    0.0135,
+    0.0132,
+    0.0124,
+    0.0123,
+    0.0122,
+    0.0121,
+    0.0121,
+    0.012,
+    0.012,
+    0.0114,
+    0.0101,
+    0.0098,
+    0.0096,
+    0.0096,
+    0.0096,
+    0.0095,
+    0.009,
+    0.0089,
+    0.0088,
+    0.0086,
+    0.0084,
+    0.0084,
+    0.0083,
+    0.0082,
+    0.0078,
+    0.0078,
+    0.0077,
+    0.0077,
+    0.0076,
+    0.0075,
+    0.0073,
+    0.0072,
+    0.0071,
+    0.0069,
+    0.0068,
+    0.0066,
+    0.0065,
+    0.0065,
+    0.0065,
+    0.0063,
+    0.006,
+    0.0058,
+    0.0057,
+    0.0054,
+    0.0053,
+    0.0053,
+    0.0052,
+    0.0051,
+    0.005,
+    0.0048,
+    0.0047,
+    0.0046,
+    0.0045,
+    0.0044,
+    0.0039,
+    0.0038,
+    0.0037,
+    0.0036,
+    0.0035,
+    0.0034,
+    0.0034,
+    0.0033,
+    0.0031,
+    0.0031,
+    0.003,
+    0.0023,
+    0.0023,
+    0.0011
+  ]
+}
