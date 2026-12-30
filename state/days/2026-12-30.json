@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-30",
+  "n_fetched": 141,
+  "papers": [
+    {
+      "id": "2612.46505",
+      "title": "No free lunch: what Willow's error-correction data teach about scaling",
+      "authors": [
+        "Amit Hagar"
+      ],
+      "abstract": "I reanalyze three public records of error-correction runs on Google Quantum AI's Willow processors for guidance on how to build larger machines. All three runs protect idle qubits with a stream of microwave pulses (dynamical decoupling). The records show two problems that to my knowledge are still absent from resource estimates for transmon-based active quantum error correction: first, decoupling draws cooling power, its heat alone limits one refrigerator to far fewer logical qubits than those estimated to be required by factoring; second, the same check (running the same circuit on the same qubits) fails more often if the code around it is larger. Google expects this rise in physical error rate to saturate, but the rise, which appears in all three records, survives calibration by reinforcement learning on one side of the chip and shows no saturation up to 97 qubits. If it continues, enlarging the code stops lowering the logical error within the code distances used by estimates for factoring. I propose a simple rule for that limit from two measured numbers. Both problems can be studied on present and near-future hardware, and the paper lists measurements that would locate their causes.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-29",
+      "score": 0.6644347091305903,
+      "similar_to": [
+        {
+          "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+          "id": "2207.06431",
+          "similarity": 0.8645121455192566
+        },
+        {
+          "title": "Demonstrating real-time and low-latency quantum error correction with superconducting qubits",
+          "id": "2410.05202",
+          "similarity": 0.8418635129928589
+        }
+      ],
+      "summary": {
+        "summary": "I reanalyze three public records of error-correction runs on Google Quantum AI's Willow processors for guidance on how to build larger machines. All three runs protect idle qubits with a stream of microwave pulses (dynamical decoupling).",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.45463",
+      "title": "Adapting Quantum Codes to New Errors",
+      "authors": [
+        "Ning Bao",
+        "Christian Ferko",
+        "Jacob March"
+      ],
+      "abstract": "Quantum error correcting codes are typically designed to correct arbitrary errors acting on up to a specified number of qubits, a requirement which limits their rate via the quantum Singleton bound. In practice, however, only a few specific multi-qubit errors may occur frequently enough to warrant correction, and new ones may become important as a device is characterized and improved. We present an algorithm that adapts an existing quantum error correcting code to correct additional, possibly non-Pauli, errors while seeking to minimize the number of added physical qubits. We use machine learning to rank several specialized code construction procedures, with direct minimization of the Knill-Laflamme loss as a fallback. On a benchmark of 110 problems involving up to 32 physical qubits, our algorithm solves an average of 96.7 problems within five minutes per problem, compared with 80.0 for the strongest of three competing approaches.",
+      "categories": [
+        "quant-ph"
+      ],
+      "published": "2026-12-28",
+      "score": 0.652888169046948,
+      "similar_to": [
+        {
+          "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+          "id": "2207.06431",
+          "similarity": 0.89223313331604
+        },
+        {
+          "title": "Quantum error correction at ultra-low overhead",
+          "id": "2608.02773",
+          "similarity": 0.8872029781341553
+        }
+      ],
+      "summary": {
+        "summary": "Quantum error correcting codes are typically designed to correct arbitrary errors acting on up to a specified number of qubits, a requirement which limits their rate via the quantum Singleton bound. In practice, however, only a few specific multi-qubit errors may occur frequently enough to warrant correction, and new ones may become important as a device is characterized and improved.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.46369",
+      "title": "High-fidelity single-qubit gates for optical qubits",
+      "authors": [
+        "Alec Cao",
+        "Theodor Lukin Yelin",
+        "Alison Weiss",
+        "William J. Eckner",
+        "Nelson Darkwah Oppong",
+        "Adam M. Kaufman"
+      ],
+      "abstract": "Qubits encoded in atomic states separated by optical frequencies are an important resource in quantum science. However, the control of such optical qubits has lagged behind that of counterparts operating in radiofrequency regimes. Here we work to close this gap, demonstrating single-qubit Clifford gates on a register of over 100 strontium optical qubits with fidelity $\\mathcal{F}=0.9999606(14)$. We perform a detailed study of dominant error sources for optical qubit gates, finding reasonable agreement between experimentally characterized gate performance and analytic error modeling over a wide range of parameters. Crucially, we show that this performance does not require state-of-the-art frequency stability, demonstrating $\\mathcal{F}=0.9999509(18)$ with widely available, commercial laser technology. These results mark a major advance in the control of optical qubits and serve as a stepping stone towards more complex circuit-based state preparation with optical qubits.",
+      "categories": [
+        "quant-ph",
+        "physics.atom-ph"
+      ],
+      "published": "2026-12-29",
+      "score": 0.6385205848899482,
+      "similar_to": [
+        {
+          "title": "Above 99.9% Fidelity Single-Qubit Gates, Two-Qubit Gates, and Readout in a Single Superconducting Quantum Device",
+          "id": "2508.16437",
+          "similarity": 0.8486496806144714
+        },
+        {
+          "title": "Suppressing Counter-Rotating Errors for Fast Single-Qubit Gates with Fluxonium",
+          "id": "2406.08295",
+          "similarity": 0.8436011075973511
+        }
+      ],
+      "summary": {
+        "summary": "Qubits encoded in atomic states separated by optical frequencies are an important resource in quantum science. However, the control of such optical qubits has lagged behind that of counterparts operating in radiofrequency regimes.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    },
+    {
+      "id": "2612.46485",
+      "title": "Resonance Fluorescence and Autler-Townes Spectra of a Bichromatically Driven Artificial Atom",
+      "authors": [
+        "V. V. Voskresenskii",
+        "A. Yu. Dmitriev",
+        "A. N. Bolgar",
+        "O. V. Astafiev",
+        "A. V. Vasenin"
+      ],
+      "abstract": "We experimentally study the resonance fluorescence (RF) of a superconducting artificial atom under bichromatic excitation. Two near-resonant tones dress the quantum states of a two-level emitter into Floquet states. The incoherent RF spectra reveal two main regimes: a series of resolved sidebands when the tone separation exceeds the natural linewidth, and a continuous band when it is smaller. An Autler-Townes probe also shows the dressed level spreading into a band. A two-level model, with a third level for the probe, describes both regimes.",
+      "categories": [
+        "quant-ph",
+        "cond-mat.supr-con"
+      ],
+      "published": "2026-12-29",
+      "score": 0.5017042319069087,
+      "similar_to": [
+        {
+          "title": "Resonance Fluorescence of a Single Artificial Atom",
+          "id": "1002.4944",
+          "similarity": 0.8616870045661926
+        },
+        {
+          "title": "Controlling the spontaneous emission of a superconducting transmon qubit",
+          "id": "0803.4490",
+          "similarity": 0.807347297668457
+        }
+      ],
+      "summary": {
+        "summary": "We experimentally study the resonance fluorescence (RF) of a superconducting artificial atom under bichromatic excitation. Two near-resonant tones dress the quantum states of a two-level emitter into Floquet states.",
+        "motivation": "",
+        "method": "",
+        "result": "",
+        "source": "abstract",
+        "generated_by": "none (abstract excerpt)"
+      },
+      "emailed": true
+    }
+  ],
+  "all_scores": [
+    0.6644,
+    0.6529,
+    0.6385,
+    0.5017,
+    0.4321,
+    0.4316,
+    0.3385,
+    0.323,
+    0.3217,
+    0.2485,
+    0.2482,
+    0.2238,
+    0.221,
+    0.1943,
+    0.1878,
+    0.1795,
+    0.1769,
+    0.1736,
+    0.168,
+    0.1616,
+    0.1416,
+    0.1394,
+    0.1367,
+    0.1327,
+    0.1313,
+    0.1288,
+    0.1275,
+    0.1269,
+    0.1145,
+    0.1078,
+    0.1067,
+    0.103,
+    0.1026,
+    0.0993,
+    0.0973,
+    0.0919,
+    0.0915,
+    0.0868,
+    0.0855,
+    0.0842,
+    0.0837,
+    0.0829,
+    0.0814,
+    0.0802,
+    0.0789,
+    0.0788,
+    0.0783,
+    0.0772,
+    0.0741,
+    0.0736,
+    0.071,
+    0.0677,
+    0.065,
+    0.0625,
+    0.062,
+    0.0609,
+    0.0588,
+    0.0584,
+    0.0574,
+    0.057,
+    0.0568,
+    0.0563,
+    0.0552,
+    0.0511,
+    0.051,
+    0.0494,
+    0.048,
+    0.0463,
+    0.0451,
+    0.044,
+    0.0429,
+    0.0416,
+    0.0411,
+    0.041,
+    0.0399,
+    0.038,
+    0.0377,
+    0.0364,
+    0.0362,
+    0.0356,
+    0.0323,
+    0.0315,
+    0.0309,
+    0.0305,
+    0.0295,
+    0.0284,
+    0.0277,
+    0.0276,
+    0.0269,
+    0.025,
+    0.0246,
+    0.0239,
+    0.023,
+    0.0217,
+    0.0213,
+    0.0211,
+    0.0208,
+    0.0203,
+    0.0194,
+    0.0185,
+    0.0181,
+    0.0151,
+    0.0148,
+    0.0143,
+    0.0139,
+    0.0136,
+    0.0133,
+    0.0129,
+    0.0124,
+    0.0122,
+    0.0121,
+    0.0121,
+    0.0112,
+    0.0104,
+    0.0098,
+    0.0089,
+    0.0089,
+    0.0088,
+    0.0086,
+    0.0084,
+    0.0083,
+    0.0081,
+    0.008,
+    0.0076,
+    0.0073,
+    0.0073,
+    0.0059,
+    0.0056,
+    0.0056,
+    0.0049,
+    0.0047,
+    0.0043,
+    0.0042,
+    0.0039,
+    0.0038,
+    0.0036,
+    0.0031,
+    0.0027,
+    0.0022,
+    0.0015,
+    0.0011
+  ]
+}
